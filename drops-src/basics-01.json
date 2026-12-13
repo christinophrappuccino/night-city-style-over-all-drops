@@ -4,7 +4,7 @@
   "id": "basics-01",
   "name": "Night City Basics",
   "release": "1.0.0",
-  "note": "120 everyday pieces across all ten styles, accessories included: what people actually wear to work, the gym, the night market and the road. Three house labels (Kettle & Co., Bin Nine, Halfshift) and plenty of no-name gear, with shop recipes ready to stock.",
+  "note": "135 everyday pieces across all ten styles, accessories and band tees included: what people actually wear to work, the gym, the night market and the road. Three house labels (Kettle & Co., Bin Nine, Halfshift) and plenty of no-name gear, with shop recipes ready to stock.",
   "brands": {
     "kettle": {
       "label": "Kettle & Co.",
@@ -234,6 +234,32 @@
           "priceMin": null,
           "priceMax": 100,
           "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "basics-merch-table",
+      "name": "Merch Table",
+      "note": "A folding table by the stage door: band tees for whoever's playing tonight, and whoever played last week.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 6,
+        "manual": [],
+        "query": {
+          "sources": [
+            "night-city-style-over-all-drops.clothing-drops"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [],
+          "slots": [
+            "shirt"
+          ],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": "Band Tee"
         }
       }
     },
@@ -2507,6 +2533,301 @@
       "fit": "loose",
       "pattern": "plaid",
       "description": "<p>A heavy red check flannel worn open over a tee. It's been a shirt, a jacket, a pillow and a tourniquet.</p>"
+    },
+    {
+      "key": "tee-dead-channel-choir",
+      "name": "Dead Channel Choir Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#9fe7ff"
+      },
+      "vibe": {
+        "eerie": 1,
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "description": "<p>Industrial gospel: forty singers, one broken TV transmitter, and a sound like a cathedral being dragged down a street. The shirt is a test card with the choir's faces burned into it. Back print: the dates of a tour nobody finished.</p>"
+    },
+    {
+      "key": "tee-paper-lantern-riot",
+      "name": "Paper Lantern Riot Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#e5383b",
+        "accent": "#ffd166"
+      },
+      "vibe": {
+        "rebel": 1,
+        "cute": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "description": "<p>Night-market pop-punk with a brass section and a lead singer who plays a toy keyboard taped to her guitar. The shirt is a burning paper lantern with a smiley face. Fans buy two: one to wear, one to set on fire at the encore.</p>"
+    },
+    {
+      "key": "tee-mother-voltage",
+      "name": "Mother Voltage Band Tee",
+      "slot": "shirt",
+      "icon": "tank",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "flashy": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "description": "<p>Glam metal in platform boots and six-metre hair. The tank shows the band's mascot, a chrome matriarch with a lightning-bolt halo, and a tour list of every venue that banned them.</p>"
+    },
+    {
+      "key": "tee-overtime-ghosts",
+      "name": "The Overtime Ghosts Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 10,
+      "colors": {
+        "primary": "#5a6070",
+        "accent": "#e8e6e1"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "description": "<p>Quiet, sad guitar music for the night shift. Every song is about a train, a vending machine or someone you'll never see again. The shirt is a sheet ghost holding a punch card, printed small, like the band doesn't want to bother you.</p>"
+    },
+    {
+      "key": "tee-chromejaw",
+      "name": "Chromejaw Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#c1121f"
+      },
+      "vibe": {
+        "menacing": 2
+      },
+      "formality": 2,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "description": "<p>Hardcore so fast the drummer had his wrists replaced. The front is a steel jaw biting through the band's own name. Wearing one to their shows is how you say you know the words, and the floor.</p>"
+    },
+    {
+      "key": "tee-sugar-static",
+      "name": "Sugar Static Band Tee",
+      "slot": "shirt",
+      "icon": "top-crop",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffc0dc",
+        "accent": "#7bdff2"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "description": "<p>An idol trio with matching pastel wigs, a sponsored energy drink and a fan club bigger than some districts. The cropped tee has all three of them winking. Official merch has a hologram tag; the night-market ones have a sticker.</p>"
+    },
+    {
+      "key": "tee-rust-belt-hymnal",
+      "name": "Rust Belt Hymnal Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 10,
+      "colors": {
+        "primary": "#8b5a2b",
+        "accent": "#f2e8d5"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "condition": "worn",
+      "description": "<p>Road songs played on steel guitar and a dashboard. Nomad families sing the choruses at camp. The shirt is a cracked highway sign with the band's name stencilled over the town that used to be on it.</p>"
+    },
+    {
+      "key": "tee-velvet-flatline",
+      "name": "Velvet Flatline Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "highFashion",
+      "price": 50,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#6a1b9a"
+      },
+      "vibe": {
+        "eerie": 1,
+        "elegant": 1
+      },
+      "formality": 2,
+      "fit": "slim",
+      "pattern": "graphic",
+      "description": "<p>Darkwave for people who dress for funerals on purpose. A heart monitor line across the chest goes flat in violet. The band only sells them at shows and only in black, so they cost more than a tee should.</p>"
+    },
+    {
+      "key": "tee-landfill-orchestra",
+      "name": "Landfill Orchestra Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bagLadyChic",
+      "price": 10,
+      "colors": {
+        "primary": "#6b6b4f",
+        "accent": "#d9a441"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "distressed",
+      "condition": "worn",
+      "description": "<p>Thirty people banging on scrap: oil drums, car doors, a fridge they call The Bass. The shirts are screen-printed by hand on donated tees, so yours might be a stained work shirt with a drum kit made of trash on the front.</p>"
+    },
+    {
+      "key": "tee-null-route",
+      "name": "Null Route Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0d0d0d",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "circuit",
+      "description": "<p>A techno duo who never show their faces and play from behind a wall of dead monitors. The shirt is a green circuit trace that spells the name if you look for long enough. Some say it also spells a netrunner's password.</p>"
+    },
+    {
+      "key": "tee-pocket-apocalypse",
+      "name": "Pocket Apocalypse Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "leisurewear",
+      "price": 10,
+      "colors": {
+        "primary": "#ffd166",
+        "accent": "#1f4e9c"
+      },
+      "vibe": {
+        "cute": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "description": "<p>Pop-punk about skipping class during the end of the world. A cartoon mushroom cloud with a smile on the front, every song title on the back. Half the city's teenagers own one; the other half are lying.</p>"
+    },
+    {
+      "key": "tee-emergency-exit-only",
+      "name": "Emergency Exit Only Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 10,
+      "colors": {
+        "primary": "#2e7d32",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "description": "<p>Garage rock from a band that formed in a stairwell and still plays in them. The shirt copies the green running-man exit sign, with the man holding a guitar. Good for getting into fire doors you shouldn't.</p>"
+    },
+    {
+      "key": "tee-halogen-widow",
+      "name": "Halogen Widow Band Tee",
+      "slot": "shirt",
+      "icon": "top-crop",
+      "style": "highFashion",
+      "price": 20,
+      "colors": {
+        "primary": "#f4f1ea",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "elegant": 1,
+        "flashy": 1
+      },
+      "formality": 2,
+      "fit": "slim",
+      "pattern": "graphic",
+      "description": "<p>A synth-pop diva with three costume changes a song and a voice that's mostly hers. The cropped tee is her silhouette in a gold spotlight. Her fans dress like her, so at her shows the merch line is the dress code.</p>"
+    },
+    {
+      "key": "tee-bodega-cat",
+      "name": "Bodega Cat Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bohemian",
+      "price": 10,
+      "colors": {
+        "primary": "#e9dfc7",
+        "accent": "#b5651d"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "description": "<p>Lo-fi beats recorded in the back room of a corner shop, with the till and the door chime in every track. The shirt is the band's real cat, asleep on a stack of noodle cups. The cat has never been to a show.</p>"
+    },
+    {
+      "key": "tee-concrete-orchid",
+      "name": "Concrete Orchid Band Tee (Vintage)",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bohemian",
+      "price": 50,
+      "colors": {
+        "primary": "#3d3d4a",
+        "accent": "#c9a0dc"
+      },
+      "vibe": {
+        "elegant": 1,
+        "eerie": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "condition": "worn",
+      "description": "<p>Trip-hop from before most of this city was built: a slow bass, a sad trumpet, a singer who stopped recording decades ago. An original tour shirt, faded soft as tissue, with an orchid growing out of a crack in the pavement. Collectors pay more than this.</p>"
     }
   ]
 }
