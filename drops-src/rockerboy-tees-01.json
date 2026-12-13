@@ -1,0 +1,3076 @@
+{
+  "format": "ncsoa-drop",
+  "version": 1,
+  "id": "rockerboy-tees-01",
+  "name": "Night City Merch: The Rockerboy Index",
+  "release": "1.0.0",
+  "note": "A band tee for every act in R. Talsorian's free Rockerboy Index DLC: names and genres only, every word about the shirts our own. Unofficial fan content: Cyberpunk RED, its setting and these acts belong to R. Talsorian Games. Free distribution only; never part of a paid release.",
+  "shops": [
+    {
+      "id": "rockerboy-merch-stand",
+      "name": "Rockerboy Merch Stand",
+      "note": "Band tees from across the scene, hung on a chain-link fence by the venue door.",
+      "priceModifier": 1,
+      "stock": {
+        "count": 10,
+        "manual": [],
+        "query": {
+          "sources": [
+            "night-city-style-over-all-drops.clothing-drops"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [],
+          "slots": [
+            "shirt"
+          ],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": "Band Tee"
+        }
+      }
+    }
+  ],
+  "items": [
+    {
+      "key": "tee-access-denied",
+      "name": "Access Denied Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0d0d0d",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "soundwave",
+      "description": "<p>Merch for Access Denied (technoise). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+    },
+    {
+      "key": "tee-adam-dore",
+      "name": "Adam Dore Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#ff4fa3"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for Adam Dore (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+    },
+    {
+      "key": "tee-alienation-inc",
+      "name": "Alienation Inc Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "dagger",
+      "description": "<p>Merch for Alienation Inc (grindtek). Heavy cotton for heavy music; the print outlives the band most nights.</p>"
+    },
+    {
+      "key": "tee-anger",
+      "name": "Anger Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "wings",
+      "description": "<p>Merch for Anger (heavy metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+    },
+    {
+      "key": "tee-artificial-kids",
+      "name": "Artificial Kids Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#f2f2f2"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "crossbones",
+      "description": "<p>Merch for Artificial Kids (punk). The print is cracked from the pit. Safety pins included at no charge.</p>"
+    },
+    {
+      "key": "tee-avesta",
+      "name": "Avesta Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#7bdff2",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "heart",
+      "description": "<p>Merch for Avesta (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+    },
+    {
+      "key": "tee-azakuchi-toranoga",
+      "name": "Azakuchi Toranoga Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0d0d0d",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "soundwave",
+      "description": "<p>Merch for Azakuchi Toranoga (world techno). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+    },
+    {
+      "key": "tee-bag-of-broken-glass",
+      "name": "Bag of Broken Glass Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "guitar",
+      "description": "<p>Merch for Bag of Broken Glass (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-beached-tarantula",
+      "name": "Beached Tarantula Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "deadSmiley",
+      "description": "<p>Merch for Beached Tarantula (experimental rock / punk fusion). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+    },
+    {
+      "key": "tee-bilox",
+      "name": "Bilox Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "flame",
+      "description": "<p>Merch for Bilox (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-blackadders",
+      "name": "Blackadders Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for Blackadders (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-blackheart",
+      "name": "Blackheart Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for Blackheart (chromatic rock). Loud, black and a little too tight, like the music.</p>"
+    },
+    {
+      "key": "tee-blood-and-ice",
+      "name": "Blood and Ice Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "skull",
+      "description": "<p>Merch for Blood and Ice (chromatic punk). Screen-printed in somebody's kitchen, cut at the sleeves by its first owner.</p>"
+    },
+    {
+      "key": "tee-bloom-boingers",
+      "name": "Bloom Boingers Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#3b3f2e",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "print": "rose",
+      "description": "<p>Merch for Bloom Boingers (folk revival). Bought at a show in a field, a car park or a church hall, wherever they could play.</p>"
+    },
+    {
+      "key": "tee-breakfist",
+      "name": "Breakfist Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "crossbones",
+      "description": "<p>Merch for Breakfist (punk). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+    },
+    {
+      "key": "tee-bridget-bash",
+      "name": "Bridget Bash Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "wings",
+      "description": "<p>Merch for Bridget Bash (corporate pop / heavy metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+    },
+    {
+      "key": "tee-brown-brown-fox",
+      "name": "Brown Brown Fox Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#f2f2f2"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "fist",
+      "description": "<p>Merch for Brown Brown Fox (punk). The print is cracked from the pit. Safety pins included at no charge.</p>"
+    },
+    {
+      "key": "tee-brutus-backlash",
+      "name": "Brutus Backlash Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#d8c3a5",
+        "accent": "#7a1f2b"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "print": "peace",
+      "description": "<p>Merch for Brutus Backlash (blues rock). The kind of shirt you pass down; the print is fading in the right places.</p>"
+    },
+    {
+      "key": "tee-busted-flush",
+      "name": "Busted Flush Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "bolt",
+      "description": "<p>Merch for Busted Flush (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-cliff-richards",
+      "name": "Cliff Richards Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#ff4fa3"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "crown",
+      "description": "<p>Merch for Cliff Richards (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+    },
+    {
+      "key": "tee-clinically-sane",
+      "name": "Clinically Sane Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#7bdff2",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "heart",
+      "description": "<p>Merch for Clinically Sane (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+    },
+    {
+      "key": "tee-colorama",
+      "name": "Colorama Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bohemian",
+      "price": 20,
+      "colors": {
+        "primary": "#1c1c24",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "moon",
+      "description": "<p>Merch for Colorama (salsa). A tee classy enough to wear under a jacket to the club where they play.</p>"
+    },
+    {
+      "key": "tee-cosmic-thing",
+      "name": "Cosmic Thing Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#556b2f",
+        "accent": "#f2e8d5"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "sun",
+      "description": "<p>Merch for Cosmic Thing (new wave revival). Bought at the show, worn to the next one, and the one after that.</p>"
+    },
+    {
+      "key": "tee-cowboy-panzer",
+      "name": "Cowboy Panzer Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for Cowboy Panzer (chromatic rock). Loud, black and a little too tight, like the music.</p>"
+    },
+    {
+      "key": "tee-crimson-steel",
+      "name": "Crimson Steel Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffc0dc",
+        "accent": "#7b5cff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "crown",
+      "description": "<p>Merch for Crimson Steel (corporate pop). Official merch with a hologram tag; the fan club checks.</p>"
+    },
+    {
+      "key": "tee-cutthroat",
+      "name": "Cutthroat Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#f2f2f2",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "vinyl",
+      "description": "<p>Merch for Cutthroat (experimental). Bought at the show, worn to the next one, and the one after that.</p>"
+    },
+    {
+      "key": "tee-damned-nation",
+      "name": "Damned-Nation Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "print": "crown",
+      "description": "<p>Merch for Damned-Nation (rap). Limited run, numbered on the tag; this one is lower than you'd think.</p>"
+    },
+    {
+      "key": "tee-day-glo-brainwaves",
+      "name": "Day-Glo Brainwaves Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "flame",
+      "description": "<p>Merch for Day-Glo Brainwaves (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-dayz-of-men",
+      "name": "Dayz of Men Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for Dayz of Men (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-deathwheez",
+      "name": "Deathwheez Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "crossbones",
+      "description": "<p>Merch for Deathwheez (punk). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+    },
+    {
+      "key": "tee-demeter",
+      "name": "Demeter Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#8b5a2b",
+        "accent": "#f2e8d5"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "print": "roadSign",
+      "description": "<p>Merch for Demeter (folk rock). Soft from a hundred washes in a hundred different towns.</p>"
+    },
+    {
+      "key": "tee-demonseid",
+      "name": "Demonseid Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c1121f"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "fangs",
+      "description": "<p>Merch for Demonseid (death metal). The tour dates on the back include at least one city that isn't there any more.</p>"
+    },
+    {
+      "key": "tee-derelict-saints",
+      "name": "Derelict Saints Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#2c3440",
+        "accent": "#e8e6e1"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for Derelict Saints (indie rock). The print is simple. The people who know, know.</p>"
+    },
+    {
+      "key": "tee-destiny",
+      "name": "Destiny Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "flame",
+      "description": "<p>Merch for Destiny (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-the-digital-divas",
+      "name": "The Digital Divas Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#f2f2f2"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "crossbones",
+      "description": "<p>Merch for The Digital Divas (bratpunk). The print is cracked from the pit. Safety pins included at no charge.</p>"
+    },
+    {
+      "key": "tee-dj-nova",
+      "name": "DJ Nova Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#e040fb"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "crosshair",
+      "description": "<p>Merch for DJ Nova (edm). A design that loops like the music: stare at it long enough and it moves.</p>"
+    },
+    {
+      "key": "tee-dse",
+      "name": "DSE Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "bolt",
+      "description": "<p>Merch for DSE (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-dusty-fields",
+      "name": "Dusty Fields Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#3b3f2e",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "print": "peace",
+      "description": "<p>Merch for Dusty Fields (protest rock). Bought at a show in a field, a car park or a church hall, wherever they could play.</p>"
+    },
+    {
+      "key": "tee-eastern-wire",
+      "name": "Eastern Wire Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#e040fb"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "alien",
+      "description": "<p>Merch for Eastern Wire (electronic indie rock). A design that loops like the music: stare at it long enough and it moves.</p>"
+    },
+    {
+      "key": "tee-elvis-of-the-new-church",
+      "name": "Elvis of the New Church Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "flame",
+      "description": "<p>Merch for Elvis of the New Church (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-emil-death-johnson",
+      "name": "Emil \"Death\" Johnson Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c1121f"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "crossbones",
+      "description": "<p>Merch for Emil \"Death\" Johnson (heavy metal). The tour dates on the back include at least one city that isn't there any more.</p>"
+    },
+    {
+      "key": "tee-euro-k",
+      "name": "Euro K Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#7bdff2",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for Euro K (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+    },
+    {
+      "key": "tee-ez-8",
+      "name": "EZ-8 Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0d0d0d",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "soundwave",
+      "description": "<p>Merch for EZ-8 (improvisational technoise). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+    },
+    {
+      "key": "tee-face-boys",
+      "name": "Face Boys Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#3d3d4a",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "vinyl",
+      "description": "<p>Merch for Face Boys (glam jam). Bought at the show, worn to the next one, and the one after that.</p>"
+    },
+    {
+      "key": "tee-fingers-and-the-outlaws",
+      "name": "Fingers and the Outlaws Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#2c3440",
+        "accent": "#e8e6e1"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for Fingers and the Outlaws (experimental). The print is simple. The people who know, know.</p>"
+    },
+    {
+      "key": "tee-flashpoint-caracas",
+      "name": "Flashpoint Caracas Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#f2f2f2",
+        "accent": "#1d3557"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "print": "mic",
+      "description": "<p>Merch for Flashpoint Caracas (rap). Oversized and box-fresh, the way it was sold out of a car trunk after the show.</p>"
+    },
+    {
+      "key": "tee-forty",
+      "name": "Forty Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#556b2f",
+        "accent": "#f2e8d5"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "sun",
+      "description": "<p>Merch for Forty (indie rock). Bought at the show, worn to the next one, and the one after that.</p>"
+    },
+    {
+      "key": "tee-gender-division",
+      "name": "Gender Division Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#7bdff2",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "starburst",
+      "description": "<p>Merch for Gender Division (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+    },
+    {
+      "key": "tee-gewalt",
+      "name": "Gewalt Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "skull",
+      "description": "<p>Merch for Gewalt (speed metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+    },
+    {
+      "key": "tee-godhammer",
+      "name": "Godhammer Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "guitar",
+      "description": "<p>Merch for Godhammer (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-godziller",
+      "name": "Godziller Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#e040fb"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "alien",
+      "description": "<p>Merch for Godziller (techno). A design that loops like the music: stare at it long enough and it moves.</p>"
+    },
+    {
+      "key": "tee-gold",
+      "name": "Gold Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#f2f2f2",
+        "accent": "#1d3557"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "print": "crown",
+      "description": "<p>Merch for Gold (rap rock). Oversized and box-fresh, the way it was sold out of a car trunk after the show.</p>"
+    },
+    {
+      "key": "tee-grace-steel-and-the-distortions",
+      "name": "Grace Steel and the Distortions Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#3b3f2e",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "print": "peace",
+      "description": "<p>Merch for Grace Steel and the Distortions (chromatic blues / raggamuffin fusion). Bought at a show in a field, a car park or a church hall, wherever they could play.</p>"
+    },
+    {
+      "key": "tee-grooved-pavement",
+      "name": "Grooved Pavement Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#7bdff2",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "smiley",
+      "description": "<p>Merch for Grooved Pavement (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+    },
+    {
+      "key": "tee-hardtech",
+      "name": "Hardtech Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "skull",
+      "description": "<p>Merch for Hardtech (industrial metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+    },
+    {
+      "key": "tee-the-harrowers",
+      "name": "The Harrowers Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#f2f2f2"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "anarchy",
+      "description": "<p>Merch for The Harrowers (gothpunk). The print is cracked from the pit. Safety pins included at no charge.</p>"
+    },
+    {
+      "key": "tee-headless",
+      "name": "Headless Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "dagger",
+      "description": "<p>Merch for Headless (industrial thrash). Heavy cotton for heavy music; the print outlives the band most nights.</p>"
+    },
+    {
+      "key": "tee-high-society-fashion-band",
+      "name": "High Society Fashion Band Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0d0d0d",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for High Society Fashion Band (edm). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+    },
+    {
+      "key": "tee-hikaru-flash",
+      "name": "Hikaru Flash Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for Hikaru Flash (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-ibdy",
+      "name": "IBDY Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "print": "logoBox",
+      "description": "<p>Merch for IBDY (hip-hop / indie rock). Limited run, numbered on the tag; this one is lower than you'd think.</p>"
+    },
+    {
+      "key": "tee-internal-harmonix",
+      "name": "Internal Harmonix Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0d0d0d",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "soundwave",
+      "description": "<p>Merch for Internal Harmonix (nonsynchro digital). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+    },
+    {
+      "key": "tee-jack-entropy-inkerman",
+      "name": "Jack \"Entropy\" Inkerman Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "guitar",
+      "description": "<p>Merch for Jack \"Entropy\" Inkerman (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-jack-maxxximum",
+      "name": "Jack Maxxximum Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "print": "speaker",
+      "description": "<p>Merch for Jack Maxxximum (political hip-hop). Limited run, numbered on the tag; this one is lower than you'd think.</p>"
+    },
+    {
+      "key": "tee-james-rockerboy-manson",
+      "name": "James \"Rockerboy\" Manson Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#3d3d4a",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "wings",
+      "description": "<p>Merch for James \"Rockerboy\" Manson (rock). A plain band tee, the kind that turns up in every drawer in the city.</p>"
+    },
+    {
+      "key": "tee-johnny-ridden",
+      "name": "Johnny Ridden Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for Johnny Ridden (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-johnny-silverhand",
+      "name": "Johnny Silverhand Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for Johnny Silverhand (chromatic rock). Loud, black and a little too tight, like the music.</p>"
+    },
+    {
+      "key": "tee-julio-villareal-and-salsa-magica",
+      "name": "Julio Villareal and Salsa Magica Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bohemian",
+      "price": 20,
+      "colors": {
+        "primary": "#1c1c24",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "rose",
+      "description": "<p>Merch for Julio Villareal and Salsa Magica (latin dance). A tee classy enough to wear under a jacket to the club where they play.</p>"
+    },
+    {
+      "key": "tee-justifiable-homicide",
+      "name": "Justifiable Homicide Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "guitar",
+      "description": "<p>Merch for Justifiable Homicide (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-the-ks",
+      "name": "The Ks Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#7bdff2",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "smiley",
+      "description": "<p>Merch for The Ks (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+    },
+    {
+      "key": "tee-kerry-eurodyne",
+      "name": "Kerry Eurodyne Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "flame",
+      "description": "<p>Merch for Kerry Eurodyne (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-kidrok",
+      "name": "Kidrok Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#556b2f",
+        "accent": "#f2e8d5"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "sun",
+      "description": "<p>Merch for Kidrok (experimental). Bought at the show, worn to the next one, and the one after that.</p>"
+    },
+    {
+      "key": "tee-kilimanjaro",
+      "name": "Kilimanjaro Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#3d3d4a",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "speaker",
+      "description": "<p>Merch for Kilimanjaro (alternative rock). The print is simple. The people who know, know.</p>"
+    },
+    {
+      "key": "tee-kira",
+      "name": "Kira Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffc0dc",
+        "accent": "#7b5cff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "starburst",
+      "description": "<p>Merch for Kira (idol singer). Official merch with a hologram tag; the fan club checks.</p>"
+    },
+    {
+      "key": "tee-kirin",
+      "name": "Kirin Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bohemian",
+      "price": 20,
+      "colors": {
+        "primary": "#4b2e5c",
+        "accent": "#f2e8d5"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "moon",
+      "description": "<p>Merch for Kirin (torch songs). Printed like an old record sleeve, and about as hard to find.</p>"
+    },
+    {
+      "key": "tee-kittiyasu-rose",
+      "name": "Kittiyasu Rose Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#7bdff2",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "crown",
+      "description": "<p>Merch for Kittiyasu Rose (idol singer). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+    },
+    {
+      "key": "tee-kruschev-s-ghost",
+      "name": "Kruschev's Ghost Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "anarchy",
+      "description": "<p>Merch for Kruschev's Ghost (technoise punk). Screen-printed in somebody's kitchen, cut at the sleeves by its first owner.</p>"
+    },
+    {
+      "key": "tee-lazo-sumi-and-tenko",
+      "name": "Lazo, Sumi & Tenko Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1b1b2e",
+        "accent": "#2bf3ff"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "tv",
+      "description": "<p>Merch for Lazo, Sumi & Tenko (folk electronica). Sold at the door of a warehouse party you'll only half remember.</p>"
+    },
+    {
+      "key": "tee-lilayah",
+      "name": "Lilayah Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bagLadyChic",
+      "price": 20,
+      "colors": {
+        "primary": "#5a3d3d",
+        "accent": "#e8e0d0"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "distressed",
+      "condition": "worn",
+      "print": "ghost",
+      "description": "<p>Merch for Lilayah (cybergrunge). Bought at the merch table, slept in on the bus home, never washed since.</p>"
+    },
+    {
+      "key": "tee-llamaboys",
+      "name": "Llamaboys Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0d0d0d",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "soundwave",
+      "description": "<p>Merch for Llamaboys (technoise). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+    },
+    {
+      "key": "tee-lo-end",
+      "name": "Lo End Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#1d3557",
+        "accent": "#f1c40f"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "print": "logoBox",
+      "description": "<p>Merch for Lo End (rap). The logo is big enough to read across a block, which is the point.</p>"
+    },
+    {
+      "key": "tee-the-long-riders",
+      "name": "The Long Riders Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#d8c3a5",
+        "accent": "#7a1f2b"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "print": "roadSign",
+      "description": "<p>Merch for The Long Riders (protest rock). The kind of shirt you pass down; the print is fading in the right places.</p>"
+    },
+    {
+      "key": "tee-lost-boys",
+      "name": "Lost Boys Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "flame",
+      "description": "<p>Merch for Lost Boys (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-love-death-and-philosophy",
+      "name": "Love, Death, and Philosophy Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#556b2f",
+        "accent": "#f2e8d5"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "sun",
+      "description": "<p>Merch for Love, Death, and Philosophy (prog rock). Bought at the show, worn to the next one, and the one after that.</p>"
+    },
+    {
+      "key": "tee-m-c-squared",
+      "name": "M.C. Squared Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#7bdff2",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "smiley",
+      "description": "<p>Merch for M.C. Squared (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+    },
+    {
+      "key": "tee-master-of-disaster",
+      "name": "Master of Disaster Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "skull",
+      "description": "<p>Merch for Master of Disaster (speed metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+    },
+    {
+      "key": "tee-mastermind",
+      "name": "Mastermind Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "guitar",
+      "description": "<p>Merch for Mastermind (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-maz-despair",
+      "name": "Maz Despair Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#e040fb"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "alien",
+      "description": "<p>Merch for Maz Despair (technoise). A design that loops like the music: stare at it long enough and it moves.</p>"
+    },
+    {
+      "key": "tee-meat-grinder",
+      "name": "Meat Grinder Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffc0dc",
+        "accent": "#7b5cff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "starburst",
+      "description": "<p>Merch for Meat Grinder (corporate pop). Official merch with a hologram tag; the fan club checks.</p>"
+    },
+    {
+      "key": "tee-the-men-in-trenchcoats-and-sunglasses",
+      "name": "The Men in Trenchcoats and Sunglasses Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for The Men in Trenchcoats and Sunglasses (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-the-mighty-mighty-trio",
+      "name": "The Mighty Mighty Trio Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for The Mighty Mighty Trio (chromatic ska band). Loud, black and a little too tight, like the music.</p>"
+    },
+    {
+      "key": "tee-mike-fury-crosanti",
+      "name": "Mike \"Fury\" Crosanti Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "bolt",
+      "description": "<p>Merch for Mike \"Fury\" Crosanti (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-mokkori-power",
+      "name": "Mokkori Power Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#3d3d4a",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "vinyl",
+      "description": "<p>Merch for Mokkori Power (experimental). Bought at the show, worn to the next one, and the one after that.</p>"
+    },
+    {
+      "key": "tee-montana-blades",
+      "name": "Montana Blades Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#7bdff2",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "starburst",
+      "description": "<p>Merch for Montana Blades (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+    },
+    {
+      "key": "tee-netwerk",
+      "name": "Netwerk Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0d0d0d",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for Netwerk (technoise). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+    },
+    {
+      "key": "tee-the-night-children",
+      "name": "The Night Children Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for The Night Children (dark chromatic eurorock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-nightingale",
+      "name": "Nightingale Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bohemian",
+      "price": 20,
+      "colors": {
+        "primary": "#7a1f2b",
+        "accent": "#f1e6d8"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "mic",
+      "description": "<p>Merch for Nightingale (jazz). Sold from the coat check, between sets, by the drummer's cousin.</p>"
+    },
+    {
+      "key": "tee-nox",
+      "name": "Nox Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffc0dc",
+        "accent": "#7b5cff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for Nox (synth pop). Official merch with a hologram tag; the fan club checks.</p>"
+    },
+    {
+      "key": "tee-old-school-aliens",
+      "name": "Old School Aliens Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bagLadyChic",
+      "price": 20,
+      "colors": {
+        "primary": "#3d3d4a",
+        "accent": "#9fb4c8"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "distressed",
+      "condition": "worn",
+      "print": "flatline",
+      "description": "<p>Merch for Old School Aliens (cybergrunge). Faded print, frayed collar, and a smell of the venue that never leaves.</p>"
+    },
+    {
+      "key": "tee-perilous-futur",
+      "name": "Perilous Futur Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "deadSmiley",
+      "description": "<p>Merch for Perilous Futur (electropunk / technorap). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+    },
+    {
+      "key": "tee-persecution-complex",
+      "name": "Persecution Complex Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "flame",
+      "description": "<p>Merch for Persecution Complex (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-pervert-cupid",
+      "name": "Pervert Cupid Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for Pervert Cupid (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-phat-phrenzy",
+      "name": "Phat Phrenzy Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "print": "crown",
+      "description": "<p>Merch for Phat Phrenzy (hip-hop). Limited run, numbered on the tag; this one is lower than you'd think.</p>"
+    },
+    {
+      "key": "tee-pipin-hot",
+      "name": "Pipin' Hot Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#8b5a2b",
+        "accent": "#f2e8d5"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "print": "peace",
+      "description": "<p>Merch for Pipin' Hot (country). Soft from a hundred washes in a hundred different towns.</p>"
+    },
+    {
+      "key": "tee-platinum-wave",
+      "name": "Platinum Wave Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#3b3f2e",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "print": "rose",
+      "description": "<p>Merch for Platinum Wave (chromatic rock / workshack blues). Bought at a show in a field, a car park or a church hall, wherever they could play.</p>"
+    },
+    {
+      "key": "tee-protocon",
+      "name": "Protocon Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "crossbones",
+      "description": "<p>Merch for Protocon (electric punk). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+    },
+    {
+      "key": "tee-the-razor-squad",
+      "name": "The Razor Squad Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0d0d0d",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for The Razor Squad (chipwave). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+    },
+    {
+      "key": "tee-red-star-girls",
+      "name": "Red Star Girls Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#ff4fa3"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for Red Star Girls (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+    },
+    {
+      "key": "tee-renee-reynard",
+      "name": "Renee Reynard Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#3d3d4a",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "speaker",
+      "description": "<p>Merch for Renee Reynard (eurorock). The print is simple. The people who know, know.</p>"
+    },
+    {
+      "key": "tee-richard-playdomann",
+      "name": "Richard Playdomann Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffc0dc",
+        "accent": "#7b5cff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "smiley",
+      "description": "<p>Merch for Richard Playdomann (corporate pop). Official merch with a hologram tag; the fan club checks.</p>"
+    },
+    {
+      "key": "tee-roxanne-nova",
+      "name": "Roxanne Nova Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "guitar",
+      "description": "<p>Merch for Roxanne Nova (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-rph-metalhead",
+      "name": "RPH Metalhead Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "dagger",
+      "description": "<p>Merch for RPH Metalhead (grindtek). Heavy cotton for heavy music; the print outlives the band most nights.</p>"
+    },
+    {
+      "key": "tee-rubicones",
+      "name": "Rubicones Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "flame",
+      "description": "<p>Merch for Rubicones (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-sable-and-the-babies",
+      "name": "Sable and the Babies Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#3b3f2e",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "print": "peace",
+      "description": "<p>Merch for Sable and the Babies (eco-protest rock). Bought at a show in a field, a car park or a church hall, wherever they could play.</p>"
+    },
+    {
+      "key": "tee-sarah-o-conner",
+      "name": "Sarah O'Conner Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#7bdff2",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "smiley",
+      "description": "<p>Merch for Sarah O'Conner (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+    },
+    {
+      "key": "tee-samurai",
+      "name": "Samurai Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "bolt",
+      "description": "<p>Merch for Samurai (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-seppuku",
+      "name": "Seppuku Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c1121f"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "fangs",
+      "description": "<p>Merch for Seppuku (heavy metal technoise). The tour dates on the back include at least one city that isn't there any more.</p>"
+    },
+    {
+      "key": "tee-shatteredfax",
+      "name": "Shatteredfax Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#e040fb"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "alien",
+      "description": "<p>Merch for Shatteredfax (edm). A design that loops like the music: stare at it long enough and it moves.</p>"
+    },
+    {
+      "key": "tee-short-circuit-filkrunners",
+      "name": "Short Circuit Filkrunners Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#f2f2f2",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "wings",
+      "description": "<p>Merch for Short Circuit Filkrunners (filk). A plain band tee, the kind that turns up in every drawer in the city.</p>"
+    },
+    {
+      "key": "tee-silver-slash",
+      "name": "Silver Slash Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c1121f"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "crossbones",
+      "description": "<p>Merch for Silver Slash (chromatic metal). The tour dates on the back include at least one city that isn't there any more.</p>"
+    },
+    {
+      "key": "tee-sinners-n-saints",
+      "name": "Sinners n' Saints Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for Sinners n' Saints (chromatic rock). Loud, black and a little too tight, like the music.</p>"
+    },
+    {
+      "key": "tee-sinningtheteks",
+      "name": "Sinningtheteks Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "skull",
+      "description": "<p>Merch for Sinningtheteks (grindtek). Black, of course, with the logo nobody outside the scene can read.</p>"
+    },
+    {
+      "key": "tee-sir-max",
+      "name": "Sir Max Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#f2f2f2"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "fist",
+      "description": "<p>Merch for Sir Max (punk). The print is cracked from the pit. Safety pins included at no charge.</p>"
+    },
+    {
+      "key": "tee-skinblossom",
+      "name": "Skinblossom Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "skull",
+      "description": "<p>Merch for Skinblossom (post-hardcore). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+    },
+    {
+      "key": "tee-skyrider",
+      "name": "Skyrider Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffc0dc",
+        "accent": "#7b5cff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "smiley",
+      "description": "<p>Merch for Skyrider (corporate pop). Official merch with a hologram tag; the fan club checks.</p>"
+    },
+    {
+      "key": "tee-slaughtered-lambs",
+      "name": "Slaughtered Lambs Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bohemian",
+      "price": 20,
+      "colors": {
+        "primary": "#4b2e5c",
+        "accent": "#f2e8d5"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "vinyl",
+      "description": "<p>Merch for Slaughtered Lambs (r&b / reggae fusion). Printed like an old record sleeve, and about as hard to find.</p>"
+    },
+    {
+      "key": "tee-society",
+      "name": "Society Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#ff3cac"
+      },
+      "vibe": {
+        "rebel": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "anarchy",
+      "description": "<p>Merch for Society (punk rock). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+    },
+    {
+      "key": "tee-soul-rebels",
+      "name": "Soul Rebels Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "skull",
+      "description": "<p>Merch for Soul Rebels (chromatic metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+    },
+    {
+      "key": "tee-starthief-and-lady-shine",
+      "name": "Starthief and Lady Shine Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "guitar",
+      "description": "<p>Merch for Starthief and Lady Shine (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-starving-dogs",
+      "name": "Starving Dogs Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#d8c3a5",
+        "accent": "#7a1f2b"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "print": "rose",
+      "description": "<p>Merch for Starving Dogs (acid country). The kind of shirt you pass down; the print is fading in the right places.</p>"
+    },
+    {
+      "key": "tee-stiletto-feels",
+      "name": "Stiletto Feels Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#f2c400"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "flame",
+      "description": "<p>Merch for Stiletto Feels (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-stormrider",
+      "name": "Stormrider Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bagLadyChic",
+      "price": 20,
+      "colors": {
+        "primary": "#3d3d4a",
+        "accent": "#9fb4c8"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "distressed",
+      "condition": "worn",
+      "print": "flatline",
+      "description": "<p>Merch for Stormrider (cybergrunge). Faded print, frayed collar, and a smell of the venue that never leaves.</p>"
+    },
+    {
+      "key": "tee-stranger-inside-of-me",
+      "name": "Stranger Inside of Me Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for Stranger Inside of Me (chromatic rock). Loud, black and a little too tight, like the music.</p>"
+    },
+    {
+      "key": "tee-slurm-39",
+      "name": "Slurm 39 Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#2c3440",
+        "accent": "#e8e6e1"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "cassette",
+      "description": "<p>Merch for Slurm 39 (eurorock). A plain band tee, the kind that turns up in every drawer in the city.</p>"
+    },
+    {
+      "key": "tee-sweeney",
+      "name": "Sweeney Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#ff4fa3"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "smiley",
+      "description": "<p>Merch for Sweeney (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+    },
+    {
+      "key": "tee-takako-aoyama",
+      "name": "Takako Aoyama Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "bohemian",
+      "price": 20,
+      "colors": {
+        "primary": "#7a1f2b",
+        "accent": "#f1e6d8"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "rose",
+      "description": "<p>Merch for Takako Aoyama (jazz). Sold from the coat check, between sets, by the drummer's cousin.</p>"
+    },
+    {
+      "key": "tee-take-your-best-shot",
+      "name": "Take Your Best Shot Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffc0dc",
+        "accent": "#7b5cff"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "heart",
+      "description": "<p>Merch for Take Your Best Shot (chromatic idol). Official merch with a hologram tag; the fan club checks.</p>"
+    },
+    {
+      "key": "tee-talking-sticks",
+      "name": "Talking Sticks Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#ff4fa3"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for Talking Sticks (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+    },
+    {
+      "key": "tee-toby-the-hammer",
+      "name": "Toby the Hammer Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#d8c3a5",
+        "accent": "#7a1f2b"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "print": "peace",
+      "description": "<p>Merch for Toby the Hammer (chromatic country). The kind of shirt you pass down; the print is fading in the right places.</p>"
+    },
+    {
+      "key": "tee-total-anarchy",
+      "name": "Total Anarchy Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "bolt",
+      "description": "<p>Merch for Total Anarchy (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+    },
+    {
+      "key": "tee-uma-angell",
+      "name": "Uma Angell Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#ff4fa3"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "slim",
+      "pattern": "graphic",
+      "print": "crown",
+      "description": "<p>Merch for Uma Angell (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+    },
+    {
+      "key": "tee-unreliable-narrators",
+      "name": "Unreliable Narrators Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#2c3440",
+        "accent": "#e8e6e1"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for Unreliable Narrators (alternative). The print is simple. The people who know, know.</p>"
+    },
+    {
+      "key": "tee-urbis",
+      "name": "Urbis Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0d0d0d",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "eye",
+      "description": "<p>Merch for Urbis (edm). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+    },
+    {
+      "key": "tee-vengeance-word",
+      "name": "Vengeance Word Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "rebel": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "star",
+      "description": "<p>Merch for Vengeance Word (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+    },
+    {
+      "key": "tee-watchmen",
+      "name": "Watchmen Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#3d3d4a",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "pattern": "graphic",
+      "print": "speaker",
+      "description": "<p>Merch for Watchmen (christian rock). The print is simple. The people who know, know.</p>"
+    },
+    {
+      "key": "tee-wet-szn",
+      "name": "Wet Szn Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#0d0d0d",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "soundwave",
+      "description": "<p>Merch for Wet Szn (chipwave). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+    },
+    {
+      "key": "tee-wirebrain",
+      "name": "Wirebrain Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1b1b2e",
+        "accent": "#2bf3ff"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "barcode",
+      "description": "<p>Merch for Wirebrain (technoise). Sold at the door of a warehouse party you'll only half remember.</p>"
+    },
+    {
+      "key": "tee-wobblehead",
+      "name": "Wobblehead Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#e040fb"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "graphic",
+      "print": "alien",
+      "description": "<p>Merch for Wobblehead (chipwave). A design that loops like the music: stare at it long enough and it moves.</p>"
+    },
+    {
+      "key": "tee-xerzex",
+      "name": "Xerzex Band Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#f2f2f2",
+        "accent": "#1d3557"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "print": "speaker",
+      "description": "<p>Merch for Xerzex (rap). Oversized and box-fresh, the way it was sold out of a car trunk after the show.</p>"
+    }
+  ]
+}

@@ -20,6 +20,7 @@ Needs Night City: Style Over All 0.2.0 or later. Works on Foundry v12 (Cyberpunk
 |---|---|---|---|
 | Night City Basics | 1.0.0 | 135 (12 per style, accessories included, plus 15 band tees) | Kettle & Co., Bin Nine, Halfshift, and no-name gear; 7 shop recipes |
 | Hollow Saint: First Mass | 1.0.0 | 5 | Hollow Saint |
+| Night City Merch: The Rockerboy Index | 1.0.0 | 148 band tees, one per act in R. Talsorian's free Rockerboy Index (names and genres only; fan content, never in a paid release) | Rockerboy Merch Stand recipe |
 
 ## Making a drop
 

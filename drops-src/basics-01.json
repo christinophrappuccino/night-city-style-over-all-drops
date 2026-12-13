@@ -1216,7 +1216,8 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "description": "<p>An oversized tee with a pastel cartoon cat holding a knife. The cat has a name, its own show and a fan club that will fight you.</p>"
+      "description": "<p>An oversized tee with a pastel cartoon cat holding a knife. The cat has a name, its own show and a fan club that will fight you.</p>",
+      "print": "cat"
     },
     {
       "key": "pleated-mini",
@@ -1342,7 +1343,8 @@
       },
       "formality": 1,
       "pattern": "graphic",
-      "description": "<p>A black cloth mask printed with a cartoon fanged grin. It filters the smog a bit, and hides your face from the cameras a bit more.</p>"
+      "description": "<p>A black cloth mask printed with a cartoon fanged grin. It filters the smog a bit, and hides your face from the cameras a bit more.</p>",
+      "print": "fangs"
     },
     {
       "key": "souvenir-bomber",
@@ -1362,7 +1364,8 @@
       "formality": 2,
       "pattern": "graphic",
       "material": "silk",
-      "description": "<p>A reversible satin bomber with an embroidered tiger on one side and a dragon on the other. Pick which one you are tonight.</p>"
+      "description": "<p>A reversible satin bomber with an embroidered tiger on one side and a dragon on the other. Pick which one you are tonight.</p>",
+      "print": "dragon"
     },
     {
       "key": "hakama-trousers",
@@ -2214,7 +2217,8 @@
       },
       "formality": 2,
       "pattern": "graphic",
-      "description": "<p>A half-face filter mask with a jaw of teeth painted across it. Good against smog, and good for making people cross the street.</p>"
+      "description": "<p>A half-face filter mask with a jaw of teeth painted across it. Good against smog, and good for making people cross the street.</p>",
+      "print": "fangs"
     },
     {
       "key": "crew-hoodie",
@@ -2234,7 +2238,8 @@
       "formality": 2,
       "fit": "oversized",
       "material": "knit",
-      "description": "<p>A red hoodie with a bare panel across the back for a crew's mark. Spray it yourself, or leave it blank and let people wonder.</p>"
+      "description": "<p>A red hoodie with a bare panel across the back for a crew's mark. Spray it yourself, or leave it blank and let people wonder.</p>",
+      "print": "logoBox"
     },
     {
       "key": "knuckle-ring",
@@ -2552,7 +2557,8 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "description": "<p>Industrial gospel: forty singers, one broken TV transmitter, and a sound like a cathedral being dragged down a street. The shirt is a test card with the choir's faces burned into it. Back print: the dates of a tour nobody finished.</p>"
+      "description": "<p>Industrial gospel: forty singers, one broken TV transmitter, and a sound like a cathedral being dragged down a street. The shirt is a test card with the choir's faces burned into it. Back print: the dates of a tour nobody finished.</p>",
+      "print": "tv"
     },
     {
       "key": "tee-paper-lantern-riot",
@@ -2572,7 +2578,8 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "description": "<p>Night-market pop-punk with a brass section and a lead singer who plays a toy keyboard taped to her guitar. The shirt is a burning paper lantern with a smiley face. Fans buy two: one to wear, one to set on fire at the encore.</p>"
+      "description": "<p>Night-market pop-punk with a brass section and a lead singer who plays a toy keyboard taped to her guitar. The shirt is a burning paper lantern with a smiley face. Fans buy two: one to wear, one to set on fire at the encore.</p>",
+      "print": "lantern"
     },
     {
       "key": "tee-mother-voltage",
@@ -2592,7 +2599,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "description": "<p>Glam metal in platform boots and six-metre hair. The tank shows the band's mascot, a chrome matriarch with a lightning-bolt halo, and a tour list of every venue that banned them.</p>"
+      "description": "<p>Glam metal in platform boots and six-metre hair. The tank shows the band's mascot, a chrome matriarch with a lightning-bolt halo, and a tour list of every venue that banned them.</p>",
+      "print": "bolt"
     },
     {
       "key": "tee-overtime-ghosts",
@@ -2611,7 +2619,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "description": "<p>Quiet, sad guitar music for the night shift. Every song is about a train, a vending machine or someone you'll never see again. The shirt is a sheet ghost holding a punch card, printed small, like the band doesn't want to bother you.</p>"
+      "description": "<p>Quiet, sad guitar music for the night shift. Every song is about a train, a vending machine or someone you'll never see again. The shirt is a sheet ghost holding a punch card, printed small, like the band doesn't want to bother you.</p>",
+      "print": "ghost"
     },
     {
       "key": "tee-chromejaw",
@@ -2630,7 +2639,8 @@
       "formality": 2,
       "fit": "oversized",
       "pattern": "graphic",
-      "description": "<p>Hardcore so fast the drummer had his wrists replaced. The front is a steel jaw biting through the band's own name. Wearing one to their shows is how you say you know the words, and the floor.</p>"
+      "description": "<p>Hardcore so fast the drummer had his wrists replaced. The front is a steel jaw biting through the band's own name. Wearing one to their shows is how you say you know the words, and the floor.</p>",
+      "print": "fangs"
     },
     {
       "key": "tee-sugar-static",
@@ -2649,7 +2659,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "description": "<p>An idol trio with matching pastel wigs, a sponsored energy drink and a fan club bigger than some districts. The cropped tee has all three of them winking. Official merch has a hologram tag; the night-market ones have a sticker.</p>"
+      "description": "<p>An idol trio with matching pastel wigs, a sponsored energy drink and a fan club bigger than some districts. The cropped tee has all three of them winking. Official merch has a hologram tag; the night-market ones have a sticker.</p>",
+      "print": "heart"
     },
     {
       "key": "tee-rust-belt-hymnal",
@@ -2669,7 +2680,8 @@
       "fit": "loose",
       "pattern": "distressed",
       "condition": "worn",
-      "description": "<p>Road songs played on steel guitar and a dashboard. Nomad families sing the choruses at camp. The shirt is a cracked highway sign with the band's name stencilled over the town that used to be on it.</p>"
+      "description": "<p>Road songs played on steel guitar and a dashboard. Nomad families sing the choruses at camp. The shirt is a cracked highway sign with the band's name stencilled over the town that used to be on it.</p>",
+      "print": "roadSign"
     },
     {
       "key": "tee-velvet-flatline",
@@ -2689,7 +2701,8 @@
       "formality": 2,
       "fit": "slim",
       "pattern": "graphic",
-      "description": "<p>Darkwave for people who dress for funerals on purpose. A heart monitor line across the chest goes flat in violet. The band only sells them at shows and only in black, so they cost more than a tee should.</p>"
+      "description": "<p>Darkwave for people who dress for funerals on purpose. A heart monitor line across the chest goes flat in violet. The band only sells them at shows and only in black, so they cost more than a tee should.</p>",
+      "print": "flatline"
     },
     {
       "key": "tee-landfill-orchestra",
@@ -2709,7 +2722,8 @@
       "fit": "oversized",
       "pattern": "distressed",
       "condition": "worn",
-      "description": "<p>Thirty people banging on scrap: oil drums, car doors, a fridge they call The Bass. The shirts are screen-printed by hand on donated tees, so yours might be a stained work shirt with a drum kit made of trash on the front.</p>"
+      "description": "<p>Thirty people banging on scrap: oil drums, car doors, a fridge they call The Bass. The shirts are screen-printed by hand on donated tees, so yours might be a stained work shirt with a drum kit made of trash on the front.</p>",
+      "print": "speaker"
     },
     {
       "key": "tee-null-route",
@@ -2748,7 +2762,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "description": "<p>Pop-punk about skipping class during the end of the world. A cartoon mushroom cloud with a smile on the front, every song title on the back. Half the city's teenagers own one; the other half are lying.</p>"
+      "description": "<p>Pop-punk about skipping class during the end of the world. A cartoon mushroom cloud with a smile on the front, every song title on the back. Half the city's teenagers own one; the other half are lying.</p>",
+      "print": "mushroomCloud"
     },
     {
       "key": "tee-emergency-exit-only",
@@ -2767,7 +2782,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "description": "<p>Garage rock from a band that formed in a stairwell and still plays in them. The shirt copies the green running-man exit sign, with the man holding a guitar. Good for getting into fire doors you shouldn't.</p>"
+      "description": "<p>Garage rock from a band that formed in a stairwell and still plays in them. The shirt copies the green running-man exit sign, with the man holding a guitar. Good for getting into fire doors you shouldn't.</p>",
+      "print": "arrow"
     },
     {
       "key": "tee-halogen-widow",
@@ -2787,7 +2803,8 @@
       "formality": 2,
       "fit": "slim",
       "pattern": "graphic",
-      "description": "<p>A synth-pop diva with three costume changes a song and a voice that's mostly hers. The cropped tee is her silhouette in a gold spotlight. Her fans dress like her, so at her shows the merch line is the dress code.</p>"
+      "description": "<p>A synth-pop diva with three costume changes a song and a voice that's mostly hers. The cropped tee is her silhouette in a gold spotlight. Her fans dress like her, so at her shows the merch line is the dress code.</p>",
+      "print": "starburst"
     },
     {
       "key": "tee-bodega-cat",
@@ -2806,7 +2823,8 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "description": "<p>Lo-fi beats recorded in the back room of a corner shop, with the till and the door chime in every track. The shirt is the band's real cat, asleep on a stack of noodle cups. The cat has never been to a show.</p>"
+      "description": "<p>Lo-fi beats recorded in the back room of a corner shop, with the till and the door chime in every track. The shirt is the band's real cat, asleep on a stack of noodle cups. The cat has never been to a show.</p>",
+      "print": "cat"
     },
     {
       "key": "tee-concrete-orchid",
@@ -2827,7 +2845,8 @@
       "fit": "loose",
       "pattern": "distressed",
       "condition": "worn",
-      "description": "<p>Trip-hop from before most of this city was built: a slow bass, a sad trumpet, a singer who stopped recording decades ago. An original tour shirt, faded soft as tissue, with an orchid growing out of a crack in the pavement. Collectors pay more than this.</p>"
+      "description": "<p>Trip-hop from before most of this city was built: a slow bass, a sad trumpet, a singer who stopped recording decades ago. An original tour shirt, faded soft as tissue, with an orchid growing out of a crack in the pavement. Collectors pay more than this.</p>",
+      "print": "rose"
     }
   ]
 }
