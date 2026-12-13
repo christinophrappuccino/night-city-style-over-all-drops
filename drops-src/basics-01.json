@@ -1,0 +1,2512 @@
+{
+  "format": "ncsoa-drop",
+  "version": 1,
+  "id": "basics-01",
+  "name": "Night City Basics",
+  "release": "1.0.0",
+  "note": "120 everyday pieces across all ten styles, accessories included: what people actually wear to work, the gym, the night market and the road. Three house labels (Kettle & Co., Bin Nine, Halfshift) and plenty of no-name gear, with shop recipes ready to stock.",
+  "brands": {
+    "kettle": {
+      "label": "Kettle & Co.",
+      "tier": "massMarket",
+      "recognition": "known",
+      "heatProfile": 1,
+      "styleAffinity": {
+        "genericChic": 6,
+        "leisurewear": 5,
+        "businesswear": 2
+      },
+      "counterfeit": {
+        "exists": false
+      },
+      "vibe": {
+        "cool": 1,
+        "cute": 1
+      },
+      "motto": "Fits fine.",
+      "lore": "A mall chain with a storefront at every transit stop, selling the same twelve shirts in sixty colours. Sizes are set by an algorithm that has never met a person; the staff are paid to say it looks great.",
+      "signaturePieces": [
+        "the Daily Tee",
+        "the Commuter Jacket"
+      ]
+    },
+    "bin_nine": {
+      "label": "Bin Nine",
+      "tier": "street",
+      "recognition": "niche",
+      "heatProfile": 1,
+      "styleAffinity": {
+        "bagLadyChic": 6,
+        "bohemian": 4,
+        "nomadLeathers": 3
+      },
+      "counterfeit": {
+        "exists": false
+      },
+      "vibe": {
+        "scrappy": 3,
+        "rebel": 1
+      },
+      "motto": "Somebody's old life. Your new look.",
+      "lore": "A resale co-op that buys clothes by the kilo from evictions, lost-and-found bins and house clearances, washes them twice and hand-stamps a 9 inside the collar. No two racks match, and prices go by weight.",
+      "signaturePieces": [
+        "the Kilo Coat",
+        "the Second Life Cardigan"
+      ]
+    },
+    "halfshift": {
+      "label": "Halfshift",
+      "tier": "massMarket",
+      "recognition": "known",
+      "heatProfile": 1,
+      "styleAffinity": {
+        "nomadLeathers": 4,
+        "businesswear": 3,
+        "genericChic": 3
+      },
+      "counterfeit": {
+        "exists": false
+      },
+      "vibe": {
+        "rugged": 2,
+        "sharp": 1
+      },
+      "motto": "Built for the shift after the shift.",
+      "lore": "Workwear for the people who keep the city running at 3 a.m.: couriers, cleaners, shift techs, night-desk clerks. Every seam is double-stitched and every pocket fits a phone, a multitool or a sandwich. Halfshift is proud that it doesn't know which.",
+      "signaturePieces": [
+        "the Graveyard Jacket",
+        "the Double-Knee Pants"
+      ]
+    }
+  },
+  "shops": [
+    {
+      "id": "basics-kettle",
+      "name": "Kettle & Co. (mall store)",
+      "note": "Bright, clean, the same in every mall. Everything at list price.",
+      "priceModifier": 1,
+      "stock": {
+        "count": null,
+        "manual": [],
+        "query": {
+          "sources": [
+            "night-city-style-over-all-drops.clothing-drops"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "kettle"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "basics-bin-nine",
+      "name": "Bin Nine Resale",
+      "note": "Racks sold by the kilo. Worn, cheap, nothing matches.",
+      "priceModifier": 0.8,
+      "stock": {
+        "count": 15,
+        "manual": [],
+        "query": {
+          "sources": [
+            "night-city-style-over-all-drops.clothing-drops"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [
+            "bagLadyChic",
+            "bohemian",
+            "nomadLeathers"
+          ],
+          "brands": [],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": 100,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "basics-halfshift",
+      "name": "Halfshift Workwear Depot",
+      "note": "Open all night for the night shift.",
+      "priceModifier": 1,
+      "stock": {
+        "count": null,
+        "manual": [],
+        "query": {
+          "sources": [
+            "night-city-style-over-all-drops.clothing-drops"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [
+            "halfshift"
+          ],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "basics-kiosk",
+      "name": "Corner Kiosk",
+      "note": "Shades, hats, charms and socks, hung on a rack by the train stairs.",
+      "priceModifier": 1.1,
+      "stock": {
+        "count": 12,
+        "manual": [],
+        "query": {
+          "sources": [
+            "night-city-style-over-all-drops.clothing-drops"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [],
+          "brands": [],
+          "slots": [
+            "hat",
+            "glasses",
+            "mirrorshades",
+            "mask",
+            "respirator",
+            "piercing",
+            "necklace",
+            "choker",
+            "chain",
+            "scarf",
+            "tie",
+            "gloves",
+            "wristband",
+            "watch",
+            "ring",
+            "nails",
+            "belt",
+            "bag",
+            "backpack",
+            "pin",
+            "badge",
+            "patch",
+            "charm",
+            "socks"
+          ],
+          "priceMin": null,
+          "priceMax": 50,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "basics-night-market",
+      "name": "Night Market Stall",
+      "note": "Whatever came in on the last truck, under a tarp and a string of lights.",
+      "priceModifier": 0.9,
+      "stock": {
+        "count": 12,
+        "manual": [],
+        "query": {
+          "sources": [
+            "night-city-style-over-all-drops.clothing-drops"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [
+            "asiaPop",
+            "urbanFlash",
+            "gangColors"
+          ],
+          "brands": [],
+          "slots": [],
+          "priceMin": null,
+          "priceMax": 100,
+          "nameContains": ""
+        }
+      }
+    },
+    {
+      "id": "basics-outlet",
+      "name": "Uptown Outlet",
+      "note": "Last season's office and evening wear, marked down.",
+      "priceModifier": 0.9,
+      "stock": {
+        "count": null,
+        "manual": [],
+        "query": {
+          "sources": [
+            "night-city-style-over-all-drops.clothing-drops"
+          ],
+          "types": [
+            "clothing"
+          ],
+          "styles": [
+            "businesswear",
+            "highFashion"
+          ],
+          "brands": [],
+          "slots": [],
+          "priceMin": 20,
+          "priceMax": null,
+          "nameContains": ""
+        }
+      }
+    }
+  ],
+  "items": [
+    {
+      "key": "daily-tee",
+      "name": "Kettle & Co. Daily Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "genericChic",
+      "price": 10,
+      "brand": "kettle",
+      "colors": {
+        "primary": "#e8e6e1",
+        "accent": "#3a6ea5"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "description": "<p>The shirt everyone owns three of. Kettle sells it in sixty colours and the algorithm stocks the forty you don't want. It survives the wash, which is more than most things in this city do.</p>"
+    },
+    {
+      "key": "commuter-jacket",
+      "name": "Kettle & Co. Commuter Jacket",
+      "slot": "jacket",
+      "icon": "jacket-bomber",
+      "style": "genericChic",
+      "price": 50,
+      "brand": "kettle",
+      "colors": {
+        "primary": "#2f3b45",
+        "accent": "#d9a441"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "material": "ripstop",
+      "description": "<p>A light bomber with a transit-card pocket on the sleeve and a hood that rolls into the collar. Waterproof for exactly one commute. Kettle advertises it on every train it drips on.</p>"
+    },
+    {
+      "key": "straight-jeans",
+      "name": "Kettle & Co. Straight Jeans",
+      "slot": "pants",
+      "icon": "pants",
+      "style": "genericChic",
+      "price": 20,
+      "brand": "kettle",
+      "colors": {
+        "primary": "#34495e",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "offTheRack",
+      "material": "denim",
+      "description": "<p>Mid-blue, mid-rise, mid-everything. Nobody has ever been stopped at a door for wearing them, which is the whole appeal.</p>"
+    },
+    {
+      "key": "pullover-hoodie",
+      "name": "Pullover Hoodie",
+      "slot": "jacket",
+      "icon": "hoodie",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#6d6f73",
+        "accent": "#4a4c50"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "material": "knit",
+      "description": "<p>Grey, heavy, a pocket in front and a hood that actually covers your head. Sold by the bale at every market stall. Nobody remembers the label because there never was one.</p>"
+    },
+    {
+      "key": "court-sneakers",
+      "name": "Kettle & Co. Court Sneakers",
+      "slot": "shoes",
+      "icon": "shoes",
+      "style": "genericChic",
+      "price": 20,
+      "brand": "kettle",
+      "colors": {
+        "primary": "#f2f2f2",
+        "accent": "#3a6ea5"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "description": "<p>Clean white low-tops that stay clean for about a block. Kettle sells a whitening pen at the till for a reason.</p>"
+    },
+    {
+      "key": "crew-socks",
+      "name": "Crew Socks (Five-Pack)",
+      "slot": "socks",
+      "icon": "socks",
+      "style": "genericChic",
+      "price": 10,
+      "colors": {
+        "primary": "#fafafa",
+        "accent": "#c43c3c"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 1,
+      "pattern": "stripes",
+      "material": "knit",
+      "description": "<p>Five pairs, white with a red stripe. Four will be lost to the laundry within the month, and nobody has ever found out where they go.</p>"
+    },
+    {
+      "key": "knit-beanie",
+      "name": "Knit Beanie",
+      "slot": "hat",
+      "icon": "hat-beanie",
+      "style": "genericChic",
+      "price": 10,
+      "colors": {
+        "primary": "#3d4a3d",
+        "accent": "#2a332a"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "material": "knit",
+      "description": "<p>A ribbed cuff beanie in dark green. Warm when it's cold, and good cover on days you didn't do your hair.</p>"
+    },
+    {
+      "key": "canvas-tote",
+      "name": "Kettle & Co. Canvas Tote",
+      "slot": "bag",
+      "icon": "bag-tote",
+      "style": "genericChic",
+      "price": 10,
+      "brand": "kettle",
+      "colors": {
+        "primary": "#e9dfc7",
+        "accent": "#3a6ea5"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 1,
+      "description": "<p>A free-with-purchase tote that now costs ten eddies. It holds groceries, a deck and a change of shirt, and advertises Kettle the whole way home.</p>"
+    },
+    {
+      "key": "basic-smartwatch",
+      "name": "Basic Smartwatch",
+      "slot": "watch",
+      "icon": "watch-smart",
+      "style": "genericChic",
+      "price": 50,
+      "colors": {
+        "primary": "#1c1c1c",
+        "accent": "#39c5bb"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 1,
+      "material": "smart",
+      "description": "<p>Tells the time, counts your steps and pings when the rent is due. The battery lasts two days; the ads on the lock screen last forever.</p>"
+    },
+    {
+      "key": "clear-frames",
+      "name": "Kettle & Co. Clear Frames",
+      "slot": "glasses",
+      "icon": "glasses",
+      "style": "genericChic",
+      "price": 20,
+      "brand": "kettle",
+      "colors": {
+        "primary": "#d8e3ea",
+        "accent": "#3a6ea5"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 2,
+      "description": "<p>Clear acetate frames with plain lenses, for people who don't need glasses and want to look like they read. Prescription lenses cost extra and take two weeks.</p>"
+    },
+    {
+      "key": "chinos",
+      "name": "Kettle & Co. Chinos",
+      "slot": "pants",
+      "icon": "pants-slacks",
+      "style": "genericChic",
+      "price": 20,
+      "brand": "kettle",
+      "colors": {
+        "primary": "#b49b72",
+        "accent": "#8a7656"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 2,
+      "fit": "slim",
+      "description": "<p>Khaki chinos with a crease that lasts until lunch. Good enough for an interview, and good enough for the job you get instead.</p>"
+    },
+    {
+      "key": "puffer-vest",
+      "name": "Puffer Vest",
+      "slot": "vest",
+      "icon": "vest-puffer",
+      "style": "genericChic",
+      "price": 20,
+      "colors": {
+        "primary": "#273043",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "material": "ripstop",
+      "description": "<p>A quilted vest that keeps your core warm and leaves your arms free. The stuffing is recycled from something; the tag won't say what.</p>"
+    },
+    {
+      "key": "track-jacket",
+      "name": "Kettle & Co. Track Jacket",
+      "slot": "jacket",
+      "icon": "jacket-track",
+      "style": "leisurewear",
+      "price": 20,
+      "brand": "kettle",
+      "colors": {
+        "primary": "#1f4e9c",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "pattern": "stripes",
+      "description": "<p>Three stripes down each sleeve, because Kettle is legally allowed one more than last year. Zips to the chin for when the gym is cold or the landlord is at the door.</p>"
+    },
+    {
+      "key": "joggers",
+      "name": "Kettle & Co. Joggers",
+      "slot": "pants",
+      "icon": "pants-joggers",
+      "style": "leisurewear",
+      "price": 20,
+      "brand": "kettle",
+      "colors": {
+        "primary": "#4a4a4a",
+        "accent": "#7a7a7a"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "material": "knit",
+      "description": "<p>Soft, cuffed and acceptable in public as long as nobody looks closely. Half the city wears them under the desk at work.</p>"
+    },
+    {
+      "key": "racerback-top",
+      "name": "Racerback Sports Top",
+      "slot": "bra",
+      "icon": "bra-sports",
+      "style": "leisurewear",
+      "price": 20,
+      "colors": {
+        "primary": "#e0447a",
+        "accent": "#1b1b1b"
+      },
+      "vibe": {
+        "sexy": 1
+      },
+      "formality": 1,
+      "fit": "skinTight",
+      "description": "<p>A compression top with a racerback and a hidden key pocket. It holds up through a run, a fight or a long night of dancing.</p>"
+    },
+    {
+      "key": "bike-shorts",
+      "name": "Bike Shorts",
+      "slot": "shorts",
+      "icon": "shorts-bike",
+      "style": "leisurewear",
+      "price": 10,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#39c5bb"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "skinTight",
+      "material": "reflective",
+      "description": "<p>Black, knee-length, with a reflective strip down each side so the delivery drones see you. Probably.</p>"
+    },
+    {
+      "key": "pool-slides",
+      "name": "Pool Slides",
+      "slot": "shoes",
+      "icon": "shoes-sandals",
+      "style": "leisurewear",
+      "price": 10,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#1f4e9c"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 1,
+      "description": "<p>Moulded foam slides for the pool, the shower or a lazy shuffle to the corner store. Wear them with socks and somebody will say something.</p>"
+    },
+    {
+      "key": "runners",
+      "name": "Kettle & Co. Runners",
+      "slot": "shoes",
+      "icon": "shoes",
+      "style": "leisurewear",
+      "price": 50,
+      "brand": "kettle",
+      "colors": {
+        "primary": "#ff5a36",
+        "accent": "#222222"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "material": "mesh",
+      "description": "<p>Mesh trainers with a foam sole that makes running feel slightly less like punishment. Kettle says an AI designed the tread. It does look like it.</p>"
+    },
+    {
+      "key": "sports-cap",
+      "name": "Sports Cap",
+      "slot": "hat",
+      "icon": "hat-cap",
+      "style": "leisurewear",
+      "price": 10,
+      "colors": {
+        "primary": "#1f4e9c",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "description": "<p>A curved-brim cap with the logo of a team that folded decades ago. Nobody remembers the team, but the cap is still everywhere.</p>"
+    },
+    {
+      "key": "sweatbands",
+      "name": "Terry Sweatbands",
+      "slot": "wristband",
+      "icon": "wristband",
+      "style": "leisurewear",
+      "price": 10,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#e0447a"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 1,
+      "pattern": "stripes",
+      "material": "knit",
+      "description": "<p>A matching wrist-and-head set in terry cloth. Retro, useful, and exactly what an aerobics instructor wore in an ad forty years ago.</p>"
+    },
+    {
+      "key": "gym-duffel",
+      "name": "Gym Duffel",
+      "slot": "bag",
+      "icon": "bag-duffel",
+      "style": "leisurewear",
+      "price": 20,
+      "colors": {
+        "primary": "#2b2b2b",
+        "accent": "#ff5a36"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "description": "<p>A big zip bag with a separate pocket for wet things and a smell no amount of washing removes. Holds a change of clothes or a broken-down rifle, no questions asked.</p>"
+    },
+    {
+      "key": "wireless-headphones",
+      "name": "Wireless Headphones",
+      "slot": "hat",
+      "icon": "headphones",
+      "style": "leisurewear",
+      "price": 50,
+      "colors": {
+        "primary": "#f4f4f4",
+        "accent": "#39c5bb"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "material": "smart",
+      "description": "<p>Over-ear cans with noise cancelling good enough to drown out the trains. Round your neck, you look busy; on your ears, you are.</p>"
+    },
+    {
+      "key": "zip-hoodie",
+      "name": "Kettle & Co. Zip Hoodie",
+      "slot": "jacket",
+      "icon": "hoodie-zip",
+      "style": "leisurewear",
+      "price": 20,
+      "brand": "kettle",
+      "colors": {
+        "primary": "#9aa5b1",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "material": "knit",
+      "description": "<p>A soft zip hoodie with thumb holes, made for sofas and long nights in. The zip is plastic and the hood strings went missing in the first wash.</p>"
+    },
+    {
+      "key": "muscle-tank",
+      "name": "Muscle Tank",
+      "slot": "shirt",
+      "icon": "tank",
+      "style": "leisurewear",
+      "price": 10,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#1b1b1b"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "description": "<p>Cut-off sleeves and deep armholes. For the gym, the heat, or showing off chrome you paid good money for.</p>"
+    },
+    {
+      "key": "office-blazer",
+      "name": "Halfshift Office Blazer",
+      "slot": "jacket",
+      "icon": "jacket-blazer",
+      "style": "businesswear",
+      "price": 100,
+      "brand": "halfshift",
+      "colors": {
+        "primary": "#2c3440",
+        "accent": "#8a9bb0"
+      },
+      "vibe": {
+        "sharp": 2
+      },
+      "formality": 3,
+      "fit": "tailored",
+      "description": "<p>A charcoal blazer cut for desk jobs and long rides, with a stretch panel in the back so you can reach the overhead rail. From across a room it passes for a suit.</p>"
+    },
+    {
+      "key": "button-down",
+      "name": "Button-Down Shirt",
+      "slot": "shirt",
+      "icon": "shirt",
+      "style": "businesswear",
+      "price": 20,
+      "colors": {
+        "primary": "#e7eef5",
+        "accent": "#7a8ca5"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 3,
+      "fit": "slim",
+      "description": "<p>Pale blue, button-down collar, and a pocket for a pen nobody uses. Iron it every morning or live with the consequences.</p>"
+    },
+    {
+      "key": "office-slacks",
+      "name": "Halfshift Office Slacks",
+      "slot": "pants",
+      "icon": "pants-slacks",
+      "style": "businesswear",
+      "price": 50,
+      "brand": "halfshift",
+      "colors": {
+        "primary": "#2c3440",
+        "accent": "#4a5466"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 3,
+      "fit": "tailored",
+      "description": "<p>Wool-blend trousers with a hidden phone pocket at the waist and a crease that holds. Halfshift tests them on sixteen-hour shifts; the knees still give out first.</p>"
+    },
+    {
+      "key": "pencil-skirt",
+      "name": "Pencil Skirt",
+      "slot": "skirt",
+      "icon": "skirt-pencil",
+      "style": "businesswear",
+      "price": 20,
+      "colors": {
+        "primary": "#1c1c24",
+        "accent": "#3a3a48"
+      },
+      "vibe": {
+        "sharp": 1,
+        "elegant": 1
+      },
+      "formality": 3,
+      "fit": "slim",
+      "description": "<p>A knee-length black pencil skirt with a back slit wide enough to run for a train. Standard office issue from the corporate tower to the strip-mall dentist.</p>"
+    },
+    {
+      "key": "office-oxfords",
+      "name": "Office Oxfords",
+      "slot": "shoes",
+      "icon": "shoes-dress",
+      "style": "businesswear",
+      "price": 50,
+      "colors": {
+        "primary": "#3b2416",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 3,
+      "material": "leather",
+      "description": "<p>Polished brown lace-ups with rubber soles that don't squeak on lobby marble. The leather is real; the shine comes from a can.</p>"
+    },
+    {
+      "key": "skinny-tie",
+      "name": "Skinny Tie",
+      "slot": "tie",
+      "icon": "tie",
+      "style": "businesswear",
+      "price": 10,
+      "colors": {
+        "primary": "#6b1f2a",
+        "accent": "#3a1016"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 3,
+      "pattern": "stripes",
+      "material": "silk",
+      "description": "<p>A narrow burgundy tie, clip-on for everyone who never learned the knot. Nobody can tell from more than a metre away.</p>"
+    },
+    {
+      "key": "briefcase",
+      "name": "Halfshift Briefcase",
+      "slot": "bag",
+      "icon": "bag-briefcase",
+      "style": "businesswear",
+      "price": 100,
+      "brand": "halfshift",
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#b08d57"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 3,
+      "material": "leather",
+      "description": "<p>A hard-sided case with a combination lock, a slot for a deck and a padded sleeve for anything else. It says you have a meeting, even when you don't.</p>"
+    },
+    {
+      "key": "commuter-trench",
+      "name": "Commuter Trench",
+      "slot": "coat",
+      "icon": "coat",
+      "style": "businesswear",
+      "price": 100,
+      "colors": {
+        "primary": "#a08b6a",
+        "accent": "#3a2e22"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 3,
+      "fit": "tailored",
+      "description": "<p>A belted beige trench that keeps acid rain off a suit. The lining is printed with a knock-off designer check; flash it and nobody looks twice.</p>"
+    },
+    {
+      "key": "dress-watch",
+      "name": "Steel Dress Watch",
+      "slot": "watch",
+      "icon": "watch",
+      "style": "businesswear",
+      "price": 100,
+      "colors": {
+        "primary": "#c0c0c0",
+        "accent": "#1a1a1a"
+      },
+      "vibe": {
+        "sharp": 1,
+        "elegant": 1
+      },
+      "formality": 3,
+      "material": "chrome",
+      "description": "<p>A plain steel watch with a black face and real hands. In a city of smartwatches, a dumb one says you don't need to be reachable.</p>"
+    },
+    {
+      "key": "corporate-lanyard",
+      "name": "Corporate Lanyard",
+      "slot": "badge",
+      "icon": "badge",
+      "style": "businesswear",
+      "price": 10,
+      "colors": {
+        "primary": "#2c6fb0",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "sharp": 1
+      },
+      "formality": 3,
+      "description": "<p>A blank ID card on a blue lanyard. Clip it on and walk briskly: guards wave through anyone who looks late for a meeting.</p>"
+    },
+    {
+      "key": "silk-look-blouse",
+      "name": "Silk-Look Blouse",
+      "slot": "shirt",
+      "icon": "top-blouse",
+      "style": "businesswear",
+      "price": 50,
+      "colors": {
+        "primary": "#f1e6d8",
+        "accent": "#c9b79c"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 3,
+      "material": "silk",
+      "description": "<p>A cream blouse in a synthetic that drapes like silk and washes like plastic. Pin a brooch at the collar and it passes for corporate.</p>"
+    },
+    {
+      "key": "office-cardigan",
+      "name": "Office Cardigan",
+      "slot": "overshirt",
+      "icon": "top-cardigan",
+      "style": "businesswear",
+      "price": 20,
+      "colors": {
+        "primary": "#5a6070",
+        "accent": "#3e4350"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 2,
+      "material": "knit",
+      "description": "<p>A thin grey cardigan for the air-conditioning on the fortieth floor. It lives on the back of a desk chair until somebody steals it.</p>"
+    },
+    {
+      "key": "statement-shades",
+      "name": "Oversized Statement Shades",
+      "slot": "mirrorshades",
+      "icon": "mirrorshades",
+      "style": "highFashion",
+      "price": 100,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "flashy": 1,
+        "elegant": 1
+      },
+      "formality": 3,
+      "description": "<p>Huge black frames with gold hinges, a fair copy of a runway pair that cost forty times as much. Wear them at night and people assume you're someone.</p>"
+    },
+    {
+      "key": "satin-slip-dress",
+      "name": "Satin Slip Dress",
+      "slot": "dress",
+      "icon": "dress-slip",
+      "style": "highFashion",
+      "price": 100,
+      "colors": {
+        "primary": "#6a1b9a",
+        "accent": "#3d0f59"
+      },
+      "vibe": {
+        "sexy": 1,
+        "elegant": 1
+      },
+      "formality": 3,
+      "fit": "slim",
+      "material": "silk",
+      "description": "<p>A bias-cut slip dress in deep violet satin. It moves when you do and photographs well under club lights.</p>"
+    },
+    {
+      "key": "bodycon-dress",
+      "name": "Bodycon Dress",
+      "slot": "dress",
+      "icon": "dress-bodycon",
+      "style": "highFashion",
+      "price": 50,
+      "colors": {
+        "primary": "#c2185b",
+        "accent": "#7a0f3a"
+      },
+      "vibe": {
+        "sexy": 2
+      },
+      "formality": 3,
+      "fit": "skinTight",
+      "description": "<p>A stretch-knit dress that hugs everything and forgives nothing. Club doors open a little faster for it.</p>"
+    },
+    {
+      "key": "patent-boots",
+      "name": "Patent Heeled Boots",
+      "slot": "boots",
+      "icon": "boots-heeled",
+      "style": "highFashion",
+      "price": 100,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "sexy": 1,
+        "sharp": 1
+      },
+      "formality": 3,
+      "material": "latex",
+      "description": "<p>Black patent ankle boots on a block heel you can actually walk in. Mostly.</p>"
+    },
+    {
+      "key": "faux-fur-crop",
+      "name": "Cropped Faux-Fur Jacket",
+      "slot": "jacket",
+      "icon": "jacket-cropped",
+      "style": "highFashion",
+      "price": 100,
+      "colors": {
+        "primary": "#e8d5c4",
+        "accent": "#b89c86"
+      },
+      "vibe": {
+        "flashy": 1
+      },
+      "formality": 3,
+      "material": "fur",
+      "description": "<p>A cropped jacket in blush synthetic fur that stops just above the waist. Warm on top, cold everywhere else, and worth it.</p>"
+    },
+    {
+      "key": "chain-clutch",
+      "name": "Chain Clutch",
+      "slot": "bag",
+      "icon": "bag-clutch",
+      "style": "highFashion",
+      "price": 50,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 3,
+      "material": "leather",
+      "description": "<p>A small structured clutch on a gold chain strap. It holds lipstick, a credchip and a small pistol, in that order of importance.</p>"
+    },
+    {
+      "key": "big-hoops",
+      "name": "Gold-Tone Hoops",
+      "slot": "piercing",
+      "icon": "earrings",
+      "style": "highFashion",
+      "price": 20,
+      "colors": {
+        "primary": "#d4af37",
+        "accent": "#a8862a"
+      },
+      "vibe": {
+        "flashy": 1
+      },
+      "formality": 3,
+      "material": "chrome",
+      "description": "<p>Hoops big enough to put a fist through. The plating rubs off in a month; the attitude lasts.</p>"
+    },
+    {
+      "key": "velvet-choker",
+      "name": "Velvet Choker",
+      "slot": "choker",
+      "icon": "choker",
+      "style": "highFashion",
+      "price": 10,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "sexy": 1
+      },
+      "formality": 2,
+      "description": "<p>A thin black velvet band with a small silver charm at the throat. Cheap, timeless, and not as innocent as it looks.</p>"
+    },
+    {
+      "key": "wide-leg-trousers",
+      "name": "Wide-Leg Trousers",
+      "slot": "pants",
+      "icon": "pants",
+      "style": "highFashion",
+      "price": 100,
+      "colors": {
+        "primary": "#f4f1ea",
+        "accent": "#d6cfc0"
+      },
+      "vibe": {
+        "elegant": 2
+      },
+      "formality": 3,
+      "fit": "loose",
+      "description": "<p>High-waisted cream trousers so wide they swish. They need a long stride and somebody else to do the dry cleaning.</p>"
+    },
+    {
+      "key": "opera-gloves",
+      "name": "Opera Gloves",
+      "slot": "gloves",
+      "icon": "gloves-long",
+      "style": "highFashion",
+      "price": 50,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#2a2a2a"
+      },
+      "vibe": {
+        "elegant": 2
+      },
+      "formality": 4,
+      "fit": "skinTight",
+      "material": "silk",
+      "description": "<p>Elbow-length black satin gloves. They hide fingerprints and chrome knuckles, and turn any outfit into an evening.</p>"
+    },
+    {
+      "key": "platform-heels",
+      "name": "Platform Heels",
+      "slot": "shoes",
+      "icon": "shoes-platform",
+      "style": "highFashion",
+      "price": 100,
+      "colors": {
+        "primary": "#e0447a",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "flashy": 1,
+        "sexy": 1
+      },
+      "formality": 3,
+      "description": "<p>Ten centimetres of hot-pink platform. You'll be taller than the bouncer, and you'll want to sit down by midnight.</p>"
+    },
+    {
+      "key": "printed-silk-scarf",
+      "name": "Printed Silk Scarf",
+      "slot": "scarf",
+      "icon": "scarf",
+      "style": "highFashion",
+      "price": 50,
+      "colors": {
+        "primary": "#d4af37",
+        "accent": "#1f4e9c"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 3,
+      "pattern": "floral",
+      "material": "silk",
+      "description": "<p>A square scarf in a gilded floral print. Wear it at the neck, in the hair or knotted to a bag strap, the way everyone did last season.</p>"
+    },
+    {
+      "key": "haori-jacket",
+      "name": "Crane Haori",
+      "slot": "jacket",
+      "icon": "robe-kimono",
+      "style": "asiaPop",
+      "price": 50,
+      "colors": {
+        "primary": "#1b2a4a",
+        "accent": "#e5383b"
+      },
+      "vibe": {
+        "elegant": 1,
+        "cool": 1
+      },
+      "formality": 2,
+      "fit": "loose",
+      "pattern": "floral",
+      "material": "silk",
+      "description": "<p>A short kimono-cut jacket printed with red cranes, worn open over a tee. Night-market stalls sell them by the rack; the good ones have hand-sewn hems.</p>"
+    },
+    {
+      "key": "mascot-tee",
+      "name": "Mascot Graphic Tee",
+      "slot": "shirt",
+      "icon": "tee",
+      "style": "asiaPop",
+      "price": 10,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#ff4fa3"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "graphic",
+      "description": "<p>An oversized tee with a pastel cartoon cat holding a knife. The cat has a name, its own show and a fan club that will fight you.</p>"
+    },
+    {
+      "key": "pleated-mini",
+      "name": "Pleated Mini Skirt",
+      "slot": "skirt",
+      "icon": "skirt-mini",
+      "style": "asiaPop",
+      "price": 20,
+      "colors": {
+        "primary": "#2a2a72",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 1,
+      "pattern": "plaid",
+      "description": "<p>A navy plaid skirt in a school-uniform cut, from a school that never existed. Wear it with thigh-highs and platforms, or with anything.</p>"
+    },
+    {
+      "key": "thigh-highs",
+      "name": "Thigh-High Socks",
+      "slot": "socks",
+      "icon": "socks-thighhigh",
+      "style": "asiaPop",
+      "price": 10,
+      "colors": {
+        "primary": "#ffffff",
+        "accent": "#ff4fa3"
+      },
+      "vibe": {
+        "cute": 1,
+        "sexy": 1
+      },
+      "formality": 1,
+      "pattern": "stripes",
+      "material": "knit",
+      "description": "<p>White over-the-knee socks with a pink stripe at the top. They slide down by the end of the night, every night.</p>"
+    },
+    {
+      "key": "platform-sneakers",
+      "name": "Platform Sneakers",
+      "slot": "shoes",
+      "icon": "shoes-platform",
+      "style": "asiaPop",
+      "price": 50,
+      "colors": {
+        "primary": "#fdfdfd",
+        "accent": "#7b5cff"
+      },
+      "vibe": {
+        "cute": 1,
+        "flashy": 1
+      },
+      "formality": 1,
+      "description": "<p>Chunky white sneakers on a five-centimetre platform, with pastel panels. Tall, bright and hard to run in.</p>"
+    },
+    {
+      "key": "hair-clips",
+      "name": "Hair Clip Set",
+      "slot": "hat",
+      "icon": "hat-hairclip",
+      "style": "asiaPop",
+      "price": 10,
+      "colors": {
+        "primary": "#ff4fa3",
+        "accent": "#7bdff2"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "description": "<p>A dozen plastic clips shaped like stars, hearts and tiny skulls. Pin them all in at once for the full effect.</p>"
+    },
+    {
+      "key": "cat-ear-headphones",
+      "name": "Cat-Ear Headphones",
+      "slot": "hat",
+      "icon": "headphones",
+      "style": "asiaPop",
+      "price": 50,
+      "colors": {
+        "primary": "#ffc0dc",
+        "accent": "#7bdff2"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "material": "smart",
+      "description": "<p>Over-ear headphones with glowing cat ears that pulse to the beat. The volume is limited by law. The ears aren't.</p>"
+    },
+    {
+      "key": "phone-charm",
+      "name": "Phone Charm Strap",
+      "slot": "charm",
+      "icon": "charm",
+      "style": "asiaPop",
+      "price": 10,
+      "colors": {
+        "primary": "#ff4fa3",
+        "accent": "#ffd166"
+      },
+      "vibe": {
+        "cute": 2
+      },
+      "formality": 1,
+      "description": "<p>A beaded strap of tiny charms (a dumpling, a lucky cat, a skull in a bow) that clips to a phone, a bag or a belt loop. Most people have three.</p>"
+    },
+    {
+      "key": "fanged-mask",
+      "name": "Fanged Cloth Mask",
+      "slot": "mask",
+      "icon": "mask",
+      "style": "asiaPop",
+      "price": 10,
+      "colors": {
+        "primary": "#1b1b1b",
+        "accent": "#ff4fa3"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "pattern": "graphic",
+      "description": "<p>A black cloth mask printed with a cartoon fanged grin. It filters the smog a bit, and hides your face from the cameras a bit more.</p>"
+    },
+    {
+      "key": "souvenir-bomber",
+      "name": "Souvenir Bomber",
+      "slot": "jacket",
+      "icon": "jacket-bomber",
+      "style": "asiaPop",
+      "price": 100,
+      "colors": {
+        "primary": "#0d1b2a",
+        "accent": "#d4af37"
+      },
+      "vibe": {
+        "flashy": 1,
+        "cool": 1
+      },
+      "formality": 2,
+      "pattern": "graphic",
+      "material": "silk",
+      "description": "<p>A reversible satin bomber with an embroidered tiger on one side and a dragon on the other. Pick which one you are tonight.</p>"
+    },
+    {
+      "key": "hakama-trousers",
+      "name": "Hakama-Cut Trousers",
+      "slot": "hakama",
+      "icon": "hakama",
+      "style": "asiaPop",
+      "price": 50,
+      "colors": {
+        "primary": "#222222",
+        "accent": "#444444"
+      },
+      "vibe": {
+        "cool": 1,
+        "sharp": 1
+      },
+      "formality": 2,
+      "fit": "loose",
+      "description": "<p>Wide pleated trousers cut like a hakama, in black twill with an elastic waist. They swish like a swordsman's and wear like sweatpants.</p>"
+    },
+    {
+      "key": "heart-crop-top",
+      "name": "Heart Crop Top",
+      "slot": "shirt",
+      "icon": "top-crop",
+      "style": "asiaPop",
+      "price": 10,
+      "colors": {
+        "primary": "#7bdff2",
+        "accent": "#ff4fa3"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 1,
+      "fit": "slim",
+      "description": "<p>A pastel-blue crop top with a tiny embroidered heart. It shows off a stomach, a tattoo or a cyberware port.</p>"
+    },
+    {
+      "key": "holo-windbreaker",
+      "name": "Holo Windbreaker",
+      "slot": "jacket",
+      "icon": "jacket-track",
+      "style": "urbanFlash",
+      "price": 100,
+      "colors": {
+        "primary": "#b8c6db",
+        "accent": "#e040fb"
+      },
+      "vibe": {
+        "flashy": 2
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "holo",
+      "description": "<p>An iridescent shell that shifts from silver to violet to green as you pass under the neon. Smog washes off it. So does anonymity.</p>"
+    },
+    {
+      "key": "led-sneakers",
+      "name": "Light-Up Sneakers",
+      "slot": "shoes",
+      "icon": "shoes",
+      "style": "urbanFlash",
+      "price": 50,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "flashy": 2
+      },
+      "formality": 1,
+      "material": "smart",
+      "description": "<p>High-tops with programmable LED soles that flash on every step. The default pattern is a strobe. The second pattern is worse.</p>"
+    },
+    {
+      "key": "chain-belt",
+      "name": "Chain Belt",
+      "slot": "belt",
+      "icon": "belt-studded",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#1a1a1a",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "flashy": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "material": "chrome",
+      "description": "<p>A studded black belt with a loop of chrome chain swagged across the hip. It jingles, so everyone knows you're coming.</p>"
+    },
+    {
+      "key": "neon-rim-shades",
+      "name": "Neon-Rim Mirrorshades",
+      "slot": "mirrorshades",
+      "icon": "mirrorshades",
+      "style": "urbanFlash",
+      "price": 50,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1,
+        "flashy": 1
+      },
+      "formality": 2,
+      "material": "chrome",
+      "description": "<p>Wraparound mirrorshades with a thin glowing rim in acid green. Cheap, loud, and the first thing anyone notices about you.</p>"
+    },
+    {
+      "key": "vinyl-pants",
+      "name": "Vinyl Pants",
+      "slot": "pants",
+      "icon": "pants",
+      "style": "urbanFlash",
+      "price": 50,
+      "colors": {
+        "primary": "#0b0b0b",
+        "accent": "#e040fb"
+      },
+      "vibe": {
+        "sexy": 1,
+        "flashy": 1
+      },
+      "formality": 2,
+      "fit": "skinTight",
+      "material": "latex",
+      "description": "<p>Glossy black vinyl that squeaks when you sit and shines under every light. Hot in summer, and worse in a fight.</p>"
+    },
+    {
+      "key": "mesh-turtleneck",
+      "name": "Mesh Turtleneck",
+      "slot": "shirt",
+      "icon": "top-turtleneck",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#333333"
+      },
+      "vibe": {
+        "sexy": 1
+      },
+      "formality": 2,
+      "fit": "skinTight",
+      "material": "mesh",
+      "description": "<p>A sheer black mesh turtleneck, worn alone if you're brave or under a jacket if you're not.</p>"
+    },
+    {
+      "key": "link-chain",
+      "name": "Gold-Plated Link Chain",
+      "slot": "chain",
+      "icon": "chain",
+      "style": "urbanFlash",
+      "price": 50,
+      "colors": {
+        "primary": "#d4af37",
+        "accent": "#a8862a"
+      },
+      "vibe": {
+        "flashy": 2
+      },
+      "formality": 2,
+      "material": "chrome",
+      "description": "<p>A thick link chain that could moor a boat. The plating is thin; the swagger isn't.</p>"
+    },
+    {
+      "key": "stacking-rings",
+      "name": "Stacking Rings (Set of Five)",
+      "slot": "ring",
+      "icon": "ring",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#c0c0c0",
+        "accent": "#e040fb"
+      },
+      "vibe": {
+        "flashy": 1
+      },
+      "formality": 2,
+      "material": "chrome",
+      "description": "<p>Five chunky steel rings with coloured resin stones. Wear them all on one hand: they double as knuckles when it counts.</p>"
+    },
+    {
+      "key": "gloss-puffer",
+      "name": "Gloss Puffer Jacket",
+      "slot": "jacket",
+      "icon": "jacket-puffer",
+      "style": "urbanFlash",
+      "price": 100,
+      "colors": {
+        "primary": "#ff6b00",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "flashy": 2
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "description": "<p>A high-gloss orange puffer the size of a sleeping bag. Visible from orbit, and warm all the way down to your knees.</p>"
+    },
+    {
+      "key": "holo-brim-cap",
+      "name": "Holo-Brim Cap",
+      "slot": "hat",
+      "icon": "hat-cap",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#e040fb"
+      },
+      "vibe": {
+        "flashy": 1,
+        "cool": 1
+      },
+      "formality": 1,
+      "pattern": "holo",
+      "description": "<p>A black snapback with a holographic brim that throws rainbows on the ceiling. Wear it backwards and the rainbows run down your neck.</p>"
+    },
+    {
+      "key": "press-on-nails",
+      "name": "Neon Press-On Nails",
+      "slot": "nails",
+      "icon": "nails",
+      "style": "urbanFlash",
+      "price": 10,
+      "colors": {
+        "primary": "#e040fb",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "flashy": 1,
+        "cute": 1
+      },
+      "formality": 2,
+      "description": "<p>Long coffin-shape press-ons in a neon gradient. Fifteen minutes to put on, two weeks until you lose one in a car door.</p>"
+    },
+    {
+      "key": "reflective-belt-bag",
+      "name": "Reflective Belt Bag",
+      "slot": "bag",
+      "icon": "bag-beltbag",
+      "style": "urbanFlash",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#39ff14"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "material": "reflective",
+      "description": "<p>A belt bag worn across the chest, where pickpockets can't reach it and everyone can see it. It flares white in headlights.</p>"
+    },
+    {
+      "key": "second-life-cardigan",
+      "name": "Bin Nine Second Life Cardigan",
+      "slot": "overshirt",
+      "icon": "top-cardigan",
+      "style": "bohemian",
+      "price": 20,
+      "brand": "bin_nine",
+      "colors": {
+        "primary": "#8c6e4f",
+        "accent": "#d9a441"
+      },
+      "vibe": {
+        "scrappy": 1,
+        "cute": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "material": "knit",
+      "description": "<p>A hand-knitted cardigan somebody's grandmother made for somebody else. Bin Nine darned the elbows in three colours and stitched a nine on the cuff.</p>"
+    },
+    {
+      "key": "patchwork-maxi",
+      "name": "Bin Nine Patchwork Maxi Skirt",
+      "slot": "skirt",
+      "icon": "skirt-maxi",
+      "style": "bohemian",
+      "price": 20,
+      "brand": "bin_nine",
+      "colors": {
+        "primary": "#b5651d",
+        "accent": "#2e8b57"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "floral",
+      "description": "<p>A floor-length skirt pieced together from at least six different dresses. Every panel has a story, and Bin Nine made most of them up.</p>"
+    },
+    {
+      "key": "woven-poncho",
+      "name": "Woven Poncho",
+      "slot": "cloak",
+      "icon": "cloak-poncho",
+      "style": "bohemian",
+      "price": 50,
+      "colors": {
+        "primary": "#a0522d",
+        "accent": "#f4e1c1"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "stripes",
+      "material": "knit",
+      "description": "<p>A heavy striped poncho that works as a coat, a blanket and a curtain. It smells faintly of woodsmoke however often it's washed.</p>"
+    },
+    {
+      "key": "felt-beret",
+      "name": "Felt Beret",
+      "slot": "hat",
+      "icon": "hat-beret",
+      "style": "bohemian",
+      "price": 20,
+      "colors": {
+        "primary": "#7a1f2b",
+        "accent": "#4d1219"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 2,
+      "description": "<p>A wine-red felt beret, worn tilted. It says painter, poet or revolutionary, depending on how you hold your cigarette.</p>"
+    },
+    {
+      "key": "leather-sandals",
+      "name": "Leather Sandals",
+      "slot": "shoes",
+      "icon": "shoes-sandals",
+      "style": "bohemian",
+      "price": 20,
+      "colors": {
+        "primary": "#8b5a2b",
+        "accent": "#5e3b1a"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "material": "leather",
+      "description": "<p>Flat leather sandals with ankle straps, resoled with tyre rubber. They'll outlast you.</p>"
+    },
+    {
+      "key": "brass-bangles",
+      "name": "Brass Bangles (Stack)",
+      "slot": "wristband",
+      "icon": "wristband-bracelet",
+      "style": "bohemian",
+      "price": 10,
+      "colors": {
+        "primary": "#b08d57",
+        "accent": "#8a6d40"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 1,
+      "material": "chrome",
+      "description": "<p>Seven thin brass bangles that clink with every gesture. Talk with your hands and they'll drown you out.</p>"
+    },
+    {
+      "key": "fringed-shawl",
+      "name": "Bin Nine Fringed Shawl",
+      "slot": "scarf",
+      "icon": "scarf-shawl",
+      "style": "bohemian",
+      "price": 20,
+      "brand": "bin_nine",
+      "colors": {
+        "primary": "#4b2e5c",
+        "accent": "#d9a441"
+      },
+      "vibe": {
+        "elegant": 1
+      },
+      "formality": 2,
+      "pattern": "floral",
+      "material": "knit",
+      "description": "<p>A big embroidered shawl with long fringes that catch on everything. Bin Nine found it in an eviction box and charged by the gram.</p>"
+    },
+    {
+      "key": "painters-smock",
+      "name": "Bin Nine Painter's Smock",
+      "slot": "overshirt",
+      "icon": "shirt",
+      "style": "bohemian",
+      "price": 20,
+      "brand": "bin_nine",
+      "colors": {
+        "primary": "#e8e0d0",
+        "accent": "#3a6ea5"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "distressed",
+      "description": "<p>A loose linen smock spattered with paint by its last owner, who was apparently very bad at painting. Bin Nine calls it pre-loved art.</p>"
+    },
+    {
+      "key": "canvas-satchel",
+      "name": "Canvas Satchel",
+      "slot": "bag",
+      "icon": "bag-messenger",
+      "style": "bohemian",
+      "price": 20,
+      "colors": {
+        "primary": "#6b5b3e",
+        "accent": "#8b5a2b"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "description": "<p>A waxed canvas satchel with a leather flap and more pockets inside than out. Fits a sketchbook, a deck and lunch.</p>"
+    },
+    {
+      "key": "bead-necklace",
+      "name": "Bead Necklace",
+      "slot": "necklace",
+      "icon": "necklace",
+      "style": "bohemian",
+      "price": 10,
+      "colors": {
+        "primary": "#2e8b57",
+        "accent": "#b5651d"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 1,
+      "description": "<p>Long strings of glass and clay beads, knotted by hand at a market stall. The seller swears every bead came from a different country.</p>"
+    },
+    {
+      "key": "wire-glasses",
+      "name": "Round Wire Glasses",
+      "slot": "glasses",
+      "icon": "glasses",
+      "style": "bohemian",
+      "price": 20,
+      "colors": {
+        "primary": "#b08d57",
+        "accent": "#8a6d40"
+      },
+      "vibe": {
+        "cute": 1
+      },
+      "formality": 2,
+      "description": "<p>Small round frames in brass wire. Plain glass, unless you pay extra, and nobody does.</p>"
+    },
+    {
+      "key": "kilo-pants",
+      "name": "Bin Nine Kilo Pants",
+      "slot": "pants",
+      "icon": "pants-baggy",
+      "style": "bohemian",
+      "price": 10,
+      "brand": "bin_nine",
+      "colors": {
+        "primary": "#556b2f",
+        "accent": "#3b4a20"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "description": "<p>Loose drawstring pants sold by weight off the Bin Nine racks. This pair came in at four hundred grams, so ten eddies.</p>"
+    },
+    {
+      "key": "kilo-coat",
+      "name": "Bin Nine Kilo Coat",
+      "slot": "coat",
+      "icon": "coat",
+      "style": "bagLadyChic",
+      "price": 50,
+      "brand": "bin_nine",
+      "colors": {
+        "primary": "#5a5245",
+        "accent": "#8b0000"
+      },
+      "vibe": {
+        "scrappy": 2
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "distressed",
+      "material": "tweed",
+      "condition": "worn",
+      "description": "<p>An overcoat sold by the kilo, heavy enough to cost fifty eddies. The lining is pieced from three other coats, and one pocket still holds a bus ticket from before the war.</p>"
+    },
+    {
+      "key": "moth-sweater",
+      "name": "Moth-Eaten Sweater",
+      "slot": "overshirt",
+      "icon": "top-sweater",
+      "style": "bagLadyChic",
+      "price": 10,
+      "colors": {
+        "primary": "#6b6b4f",
+        "accent": "#4a4a36"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "fit": "oversized",
+      "pattern": "distressed",
+      "material": "knit",
+      "condition": "worn",
+      "description": "<p>A thick wool sweater with holes at the elbows and one more where the moths had dinner. Warm all the same.</p>"
+    },
+    {
+      "key": "fingerless-gloves",
+      "name": "Fingerless Gloves",
+      "slot": "gloves",
+      "icon": "gloves-fingerless",
+      "style": "bagLadyChic",
+      "price": 10,
+      "colors": {
+        "primary": "#3d3d3d",
+        "accent": "#5a5a5a"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "material": "knit",
+      "condition": "worn",
+      "description": "<p>Knit gloves with the fingertips cut off, so you can work a deck, count change or light a fire.</p>"
+    },
+    {
+      "key": "long-knit-scarf",
+      "name": "Bin Nine Long Knit Scarf",
+      "slot": "scarf",
+      "icon": "scarf",
+      "style": "bagLadyChic",
+      "price": 10,
+      "brand": "bin_nine",
+      "colors": {
+        "primary": "#8b0000",
+        "accent": "#d9a441"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "pattern": "stripes",
+      "material": "knit",
+      "description": "<p>A two-metre striped scarf, wrapped three times and still trailing. Bin Nine stitched a nine near one end in case you lose it.</p>"
+    },
+    {
+      "key": "earflap-hat",
+      "name": "Earflap Hat",
+      "slot": "hat",
+      "icon": "hat-beanie",
+      "style": "bagLadyChic",
+      "price": 10,
+      "colors": {
+        "primary": "#4b3b2f",
+        "accent": "#6b5543"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "material": "knit",
+      "condition": "worn",
+      "description": "<p>A knitted hat with earflaps and ties, pilled from years of use. Nobody looks good in it, and nobody wearing it cares.</p>"
+    },
+    {
+      "key": "tiered-skirt",
+      "name": "Tiered Plaid Skirt",
+      "slot": "skirt",
+      "icon": "skirt-maxi",
+      "style": "bagLadyChic",
+      "price": 10,
+      "colors": {
+        "primary": "#6b5b3e",
+        "accent": "#8b0000"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "plaid",
+      "condition": "worn",
+      "description": "<p>A tiered plaid skirt worn over leggings for warmth. It used to be a tablecloth, and still has the stain to prove it.</p>"
+    },
+    {
+      "key": "resoled-boots",
+      "name": "Bin Nine Resoled Work Boots",
+      "slot": "boots",
+      "icon": "boots",
+      "style": "bagLadyChic",
+      "price": 20,
+      "brand": "bin_nine",
+      "colors": {
+        "primary": "#3e2f23",
+        "accent": "#5e4836"
+      },
+      "vibe": {
+        "rugged": 1,
+        "scrappy": 1
+      },
+      "formality": 1,
+      "material": "leather",
+      "condition": "worn",
+      "description": "<p>Old leather work boots, resoled twice and laced with mismatched cord. Bin Nine guarantees them for one more winter.</p>"
+    },
+    {
+      "key": "check-shopper",
+      "name": "Check Shopper Bag",
+      "slot": "bag",
+      "icon": "bag-tote",
+      "style": "bagLadyChic",
+      "price": 10,
+      "colors": {
+        "primary": "#2e6fb0",
+        "accent": "#e0e0e0"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "pattern": "plaid",
+      "description": "<p>A woven plastic carryall in blue-and-white check, big enough to move house in. Unbreakable, and seen everywhere.</p>"
+    },
+    {
+      "key": "thermal-leggings",
+      "name": "Thermal Leggings",
+      "slot": "leggings",
+      "icon": "leggings",
+      "style": "bagLadyChic",
+      "price": 10,
+      "colors": {
+        "primary": "#333333",
+        "accent": "#4a4a4a"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "fit": "skinTight",
+      "material": "knit",
+      "condition": "worn",
+      "description": "<p>Grey thermal leggings worn under everything from October to April. Holes at the knees; nobody sees them.</p>"
+    },
+    {
+      "key": "paste-brooch",
+      "name": "Bin Nine Paste Brooch",
+      "slot": "pin",
+      "icon": "pin",
+      "style": "bagLadyChic",
+      "price": 10,
+      "brand": "bin_nine",
+      "colors": {
+        "primary": "#b08d57",
+        "accent": "#7a1f2b"
+      },
+      "vibe": {
+        "elegant": 1,
+        "scrappy": 1
+      },
+      "formality": 1,
+      "description": "<p>A paste-jewel brooch missing two stones, from a jewellery box nobody came back for. Pinned to a ragged coat, it's the classiest thing in the room.</p>"
+    },
+    {
+      "key": "patched-denim",
+      "name": "Bin Nine Patched Denim Jacket",
+      "slot": "jacket",
+      "icon": "jacket-denim",
+      "style": "bagLadyChic",
+      "price": 20,
+      "brand": "bin_nine",
+      "colors": {
+        "primary": "#4a6a8a",
+        "accent": "#d9a441"
+      },
+      "vibe": {
+        "scrappy": 1,
+        "rebel": 1
+      },
+      "formality": 1,
+      "pattern": "distressed",
+      "material": "denim",
+      "condition": "worn",
+      "description": "<p>A faded jean jacket with patches over the patches. Bin Nine found it this way and only added the nine.</p>"
+    },
+    {
+      "key": "taped-glasses",
+      "name": "Taped Reading Glasses",
+      "slot": "glasses",
+      "icon": "glasses",
+      "style": "bagLadyChic",
+      "price": 10,
+      "colors": {
+        "primary": "#3e2f23",
+        "accent": "#d8d8d8"
+      },
+      "vibe": {
+        "scrappy": 1
+      },
+      "formality": 1,
+      "condition": "damaged",
+      "description": "<p>Plastic reading glasses with a cracked lens held in with tape. They still work for small print and long stares.</p>"
+    },
+    {
+      "key": "colour-bandana",
+      "name": "Colour Bandana",
+      "slot": "hat",
+      "icon": "hat-bandana",
+      "style": "gangColors",
+      "price": 10,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#ffffff"
+      },
+      "vibe": {
+        "menacing": 1,
+        "rebel": 1
+      },
+      "formality": 2,
+      "description": "<p>A square bandana in solid red, the cheapest way to say who you run with. Wear it on the wrong block and it says it very loudly.</p>"
+    },
+    {
+      "key": "crew-varsity",
+      "name": "Crew Varsity Jacket",
+      "slot": "jacket",
+      "icon": "jacket-varsity",
+      "style": "gangColors",
+      "price": 50,
+      "colors": {
+        "primary": "#1d3557",
+        "accent": "#f1c40f"
+      },
+      "vibe": {
+        "rebel": 1,
+        "cool": 1
+      },
+      "formality": 2,
+      "material": "leather",
+      "description": "<p>A wool-and-leather varsity jacket with blank chenille patches, ready for your crew's letters. Sewing them on is a promise.</p>"
+    },
+    {
+      "key": "numbered-jersey",
+      "name": "Numbered Jersey",
+      "slot": "shirt",
+      "icon": "top-jersey",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#f1c40f",
+        "accent": "#1d3557"
+      },
+      "vibe": {
+        "rebel": 1
+      },
+      "formality": 2,
+      "fit": "oversized",
+      "pattern": "stripes",
+      "description": "<p>An oversized sports jersey with a number that means something to the people who need to know. To everyone else it's just 13.</p>"
+    },
+    {
+      "key": "low-cargos",
+      "name": "Halfshift Low Cargos",
+      "slot": "pants",
+      "icon": "pants-cargo",
+      "style": "gangColors",
+      "price": 20,
+      "brand": "halfshift",
+      "colors": {
+        "primary": "#2b2b2b",
+        "accent": "#c1121f"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "material": "ripstop",
+      "description": "<p>Halfshift work cargos, two sizes too big and worn low. Six pockets, and the cops know about four of them.</p>"
+    },
+    {
+      "key": "steel-toe-hightops",
+      "name": "Steel-Toe High-Tops",
+      "slot": "shoes",
+      "icon": "boots",
+      "style": "gangColors",
+      "price": 50,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#c1121f"
+      },
+      "vibe": {
+        "menacing": 1
+      },
+      "formality": 2,
+      "description": "<p>Black high-top sneakers with a steel toe hidden under the canvas. They look like basketball shoes until they kick you.</p>"
+    },
+    {
+      "key": "wallet-chain",
+      "name": "Wallet Chain",
+      "slot": "chain",
+      "icon": "chain",
+      "style": "gangColors",
+      "price": 10,
+      "colors": {
+        "primary": "#c0c0c0",
+        "accent": "#8a8a8a"
+      },
+      "vibe": {
+        "rebel": 1
+      },
+      "formality": 2,
+      "material": "chrome",
+      "description": "<p>A chrome chain from belt loop to back pocket. It keeps your wallet, and tells the world you have something worth keeping.</p>"
+    },
+    {
+      "key": "teeth-respirator",
+      "name": "Painted-Teeth Respirator",
+      "slot": "respirator",
+      "icon": "respirator",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#111111",
+        "accent": "#c1121f"
+      },
+      "vibe": {
+        "menacing": 2
+      },
+      "formality": 2,
+      "pattern": "graphic",
+      "description": "<p>A half-face filter mask with a jaw of teeth painted across it. Good against smog, and good for making people cross the street.</p>"
+    },
+    {
+      "key": "crew-hoodie",
+      "name": "Crew Hoodie",
+      "slot": "jacket",
+      "icon": "hoodie",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#111111"
+      },
+      "vibe": {
+        "rebel": 1,
+        "menacing": 1
+      },
+      "formality": 2,
+      "fit": "oversized",
+      "material": "knit",
+      "description": "<p>A red hoodie with a bare panel across the back for a crew's mark. Spray it yourself, or leave it blank and let people wonder.</p>"
+    },
+    {
+      "key": "knuckle-ring",
+      "name": "Four-Finger Ring",
+      "slot": "ring",
+      "icon": "ring",
+      "style": "gangColors",
+      "price": 20,
+      "colors": {
+        "primary": "#c0c0c0",
+        "accent": "#8a8a8a"
+      },
+      "vibe": {
+        "menacing": 1
+      },
+      "formality": 2,
+      "material": "chrome",
+      "description": "<p>A four-finger ring that spells a word across the knuckles. Pick the word carefully; you'll be saying it a lot.</p>"
+    },
+    {
+      "key": "dog-tags",
+      "name": "Dog Tags",
+      "slot": "necklace",
+      "icon": "dogtags",
+      "style": "gangColors",
+      "price": 10,
+      "colors": {
+        "primary": "#a0a0a0",
+        "accent": "#6e6e6e"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 2,
+      "material": "chrome",
+      "description": "<p>Two stamped steel tags on a ball chain. Real ones belonged to a soldier; these give a name, a crew and a blood type, just in case.</p>"
+    },
+    {
+      "key": "crew-patch",
+      "name": "Blank Crew Patch",
+      "slot": "patch",
+      "icon": "patch",
+      "style": "gangColors",
+      "price": 10,
+      "colors": {
+        "primary": "#c1121f",
+        "accent": "#f1c40f"
+      },
+      "vibe": {
+        "rebel": 1
+      },
+      "formality": 2,
+      "description": "<p>An embroidered blank, ready for a crew's symbol, in a dozen colours. Iron it on, sew it on, earn it.</p>"
+    },
+    {
+      "key": "mesh-shorts",
+      "name": "Mesh Basketball Shorts",
+      "slot": "shorts",
+      "icon": "shorts",
+      "style": "gangColors",
+      "price": 10,
+      "colors": {
+        "primary": "#1d3557",
+        "accent": "#f1c40f"
+      },
+      "vibe": {
+        "cool": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "material": "mesh",
+      "description": "<p>Long mesh shorts in team colours, worn over leggings in winter and over nothing in summer.</p>"
+    },
+    {
+      "key": "graveyard-jacket",
+      "name": "Halfshift Graveyard Jacket",
+      "slot": "jacket",
+      "icon": "jacket",
+      "style": "nomadLeathers",
+      "price": 100,
+      "brand": "halfshift",
+      "colors": {
+        "primary": "#3b3f2e",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "rugged": 2
+      },
+      "formality": 2,
+      "material": "ripstop",
+      "description": "<p>Halfshift's best seller: a canvas work jacket with a reflective band across the shoulders and eleven pockets. Built for the shift after the shift, and the one after that.</p>"
+    },
+    {
+      "key": "double-knee-pants",
+      "name": "Halfshift Double-Knee Pants",
+      "slot": "pants",
+      "icon": "pants-cargo",
+      "style": "nomadLeathers",
+      "price": 50,
+      "brand": "halfshift",
+      "colors": {
+        "primary": "#6b5b3e",
+        "accent": "#3b3f2e"
+      },
+      "vibe": {
+        "rugged": 2
+      },
+      "formality": 1,
+      "material": "ripstop",
+      "description": "<p>Heavy canvas work pants with doubled knees and a hammer loop nobody uses for a hammer. Wear them in, not out.</p>"
+    },
+    {
+      "key": "hi-vis-vest",
+      "name": "Halfshift Hi-Vis Vest",
+      "slot": "vest",
+      "icon": "vest-hivis",
+      "style": "nomadLeathers",
+      "price": 10,
+      "brand": "halfshift",
+      "colors": {
+        "primary": "#d7ff00",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "pattern": "hazard",
+      "material": "reflective",
+      "description": "<p>A hi-vis vest with reflective strips. Wear it and you can walk into almost any building site, warehouse or crash scene without a question.</p>"
+    },
+    {
+      "key": "road-leather",
+      "name": "Road Leather Jacket",
+      "slot": "jacket",
+      "icon": "jacket-biker",
+      "style": "nomadLeathers",
+      "price": 500,
+      "colors": {
+        "primary": "#3e2723",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "rugged": 1,
+        "rebel": 1
+      },
+      "formality": 2,
+      "material": "leather",
+      "condition": "worn",
+      "description": "<p>A heavy cowhide riding jacket with zipped vents and a scuffed shoulder from somebody else's crash. Patched, oiled and good for a thousand more kilometres.</p>"
+    },
+    {
+      "key": "waxed-duster",
+      "name": "Waxed Duster",
+      "slot": "coat",
+      "icon": "coat-duster",
+      "style": "nomadLeathers",
+      "price": 100,
+      "colors": {
+        "primary": "#8b7355",
+        "accent": "#5e4c37"
+      },
+      "vibe": {
+        "rugged": 2
+      },
+      "formality": 2,
+      "fit": "loose",
+      "description": "<p>A long waxed duster with a split back for riding. It keeps off rain, dust and most opinions.</p>"
+    },
+    {
+      "key": "riding-goggles",
+      "name": "Riding Goggles",
+      "slot": "glasses",
+      "icon": "glasses-goggles",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#3e2723",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "material": "leather",
+      "description": "<p>Leather-strapped goggles with tinted lenses for the open road. Push them up on your forehead in town so everyone knows you've been out there.</p>"
+    },
+    {
+      "key": "desert-scarf",
+      "name": "Desert Scarf",
+      "slot": "scarf",
+      "icon": "scarf-shemagh",
+      "style": "nomadLeathers",
+      "price": 10,
+      "colors": {
+        "primary": "#d8c3a5",
+        "accent": "#8b0000"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "pattern": "stripes",
+      "description": "<p>A cotton scarf in sand and red that wraps over face and head when the dust kicks up. In town it hangs loose around the neck.</p>"
+    },
+    {
+      "key": "riding-boots",
+      "name": "Riding Boots",
+      "slot": "boots",
+      "icon": "boots-cowboy",
+      "style": "nomadLeathers",
+      "price": 100,
+      "colors": {
+        "primary": "#5d4037",
+        "accent": "#3e2a24"
+      },
+      "vibe": {
+        "rugged": 1,
+        "sharp": 1
+      },
+      "formality": 2,
+      "material": "leather",
+      "description": "<p>Tall leather boots with a slanted heel and scuffs from a hundred stirrups and footpegs. They look right on a bike and wrong almost everywhere else.</p>"
+    },
+    {
+      "key": "tool-belt",
+      "name": "Halfshift Tool Belt",
+      "slot": "belt",
+      "icon": "belt-utility",
+      "style": "nomadLeathers",
+      "price": 20,
+      "brand": "halfshift",
+      "colors": {
+        "primary": "#4b3b2f",
+        "accent": "#c0c0c0"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "material": "leather",
+      "description": "<p>A leather belt with loops and pouches for a multitool, a torch and a roll of tape. Halfshift throws in the tape.</p>"
+    },
+    {
+      "key": "work-gloves",
+      "name": "Halfshift Work Gloves",
+      "slot": "gloves",
+      "icon": "gloves",
+      "style": "nomadLeathers",
+      "price": 10,
+      "brand": "halfshift",
+      "colors": {
+        "primary": "#c9a227",
+        "accent": "#3b3f2e"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "material": "leather",
+      "description": "<p>Split-leather gloves with a grip palm. They've handled engines, crates and at least one argument.</p>"
+    },
+    {
+      "key": "rolltop-pack",
+      "name": "Rolltop Backpack",
+      "slot": "backpack",
+      "icon": "backpack",
+      "style": "nomadLeathers",
+      "price": 50,
+      "colors": {
+        "primary": "#3b3f2e",
+        "accent": "#f2a541"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "material": "ripstop",
+      "description": "<p>A waterproof rolltop pack that seals against rain and river crossings. Strap a bedroll underneath and it's a home.</p>"
+    },
+    {
+      "key": "flannel-overshirt",
+      "name": "Flannel Overshirt",
+      "slot": "overshirt",
+      "icon": "shirt",
+      "style": "nomadLeathers",
+      "price": 20,
+      "colors": {
+        "primary": "#8b0000",
+        "accent": "#1b1b1b"
+      },
+      "vibe": {
+        "rugged": 1
+      },
+      "formality": 1,
+      "fit": "loose",
+      "pattern": "plaid",
+      "description": "<p>A heavy red check flannel worn open over a tee. It's been a shirt, a jacket, a pillow and a tourniquet.</p>"
+    }
+  ]
+}

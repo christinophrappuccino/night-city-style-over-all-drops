@@ -18,6 +18,7 @@ Needs Night City: Style Over All 0.2.0 or later. Works on Foundry v12 (Cyberpunk
 
 | Drop | Release | Pieces | Brand |
 |---|---|---|---|
+| Night City Basics | 1.0.0 | 120 (12 per style, accessories included) | Kettle & Co., Bin Nine, Halfshift, and no-name gear; 6 shop recipes |
 | Hollow Saint: First Mass | 1.0.0 | 5 | Hollow Saint |
 
 ## Making a drop
