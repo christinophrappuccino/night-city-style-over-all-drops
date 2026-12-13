@@ -53,7 +53,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "soundwave",
-      "description": "<p>Merch for Access Denied (technoise). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+      "description": "<p>Two club hits in 2019 and not one word of lyrics between them, so the front is just a waveform. Everyone who owns one says they were in that basement in Rotterdam. Most of them weren't.</p>"
     },
     {
       "key": "tee-adam-dore",
@@ -73,7 +73,7 @@
       "fit": "slim",
       "pattern": "graphic",
       "print": "star",
-      "description": "<p>Merch for Adam Dore (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+      "description": "<p>Adam Dore's jawline, printed eight inches wide. DMS sold millions of these in the thirties, and they've only gone up since he died in a car crash in '39. People find one in a thrift bin and go quiet for a second.</p>"
     },
     {
       "key": "tee-alienation-inc",
@@ -94,7 +94,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "dagger",
-      "description": "<p>Merch for Alienation Inc (grindtek). Heavy cotton for heavy music; the print outlives the band most nights.</p>"
+      "description": "<p>Berkeley grindtek nobody remembers for the music. Somebody took a sledgehammer to the drummer's hands, and his chrome replacements never kept time the same. The back reads 300 BPM. Fans argue about whether that was him before the sledgehammer or after.</p>"
     },
     {
       "key": "tee-anger",
@@ -115,7 +115,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "wings",
-      "description": "<p>Merch for Anger (heavy metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+      "description": "<p>Anger started as an ad campaign for guitar strings, and the shirt still looks like one: the sponsor's logo is bigger than the band's. When the money stopped, so did Anger.</p>"
     },
     {
       "key": "tee-artificial-kids",
@@ -134,8 +134,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "crossbones",
-      "description": "<p>Merch for Artificial Kids (punk). The print is cracked from the pit. Safety pins included at no charge.</p>"
+      "print": "deadSmiley",
+      "description": "<p>Seattle punk that began as group therapy for musicians going cyberpsycho. Wear it into a ripperdoc's and you'll get a longer look than usual.</p>"
     },
     {
       "key": "tee-avesta",
@@ -155,7 +155,7 @@
       "fit": "slim",
       "pattern": "graphic",
       "print": "heart",
-      "description": "<p>Merch for Avesta (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+      "description": "<p>Avesta's face, the logo of the teen TV show she starred in and a hologram sticker that says it's official. Bought for a twelve-year-old in 2020. That twelve-year-old is a fixer now and still won't throw it out.</p>"
     },
     {
       "key": "tee-azakuchi-toranoga",
@@ -175,8 +175,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "soundwave",
-      "description": "<p>Merch for Azakuchi Toranoga (world techno). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+      "print": "guitar",
+      "description": "<p>From the 2020 tour, when Azakuchi Toranoga walked out of J-pop with a guitar and nobody could keep up. The back says I AM NOT A SAMURAI in big letters, which fans of the band Samurai took personally.</p>"
     },
     {
       "key": "tee-bag-of-broken-glass",
@@ -196,8 +196,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "guitar",
-      "description": "<p>Merch for Bag of Broken Glass (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "flame",
+      "description": "<p>One hit, then a studio fire with the band still inside. Arson was never proven. The shirt has a flame on it anyway, because whoever does the merch has no shame.</p>"
     },
     {
       "key": "tee-beached-tarantula",
@@ -217,7 +217,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "deadSmiley",
-      "description": "<p>Merch for Beached Tarantula (experimental rock / punk fusion). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+      "description": "<p>A supergroup that got together for one night, jammed until sunrise and never did it again. The back lists all three bands they came from, which takes up most of the shirt.</p>"
     },
     {
       "key": "tee-bilox",
@@ -237,8 +237,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "flame",
-      "description": "<p>Merch for Bilox (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "crossbones",
+      "description": "<p>Chromatic rock best remembered for the AV-7 crash a rival label paid for. The tour shirt lists twelve dates. They played four.</p>"
     },
     {
       "key": "tee-blackadders",
@@ -258,8 +258,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "star",
-      "description": "<p>Merch for Blackadders (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "barcode",
+      "description": "<p>Club band merch from 2021. Their bassist was a better netrunner than a bassist, and there are a few lines of code hidden in the logo. Nobody has worked out what they do.</p>"
     },
     {
       "key": "tee-blackheart",
@@ -279,8 +279,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for Blackheart (chromatic rock). Loud, black and a little too tight, like the music.</p>"
+      "print": "brokenHeart",
+      "description": "<p>Blackheart were on the charts for two weeks in 2013, then gone. Florida thrift stores are still full of these. Somebody ordered far too many.</p>"
     },
     {
       "key": "tee-blood-and-ice",
@@ -299,8 +299,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "skull",
-      "description": "<p>Merch for Blood and Ice (chromatic punk). Screen-printed in somebody's kitchen, cut at the sleeves by its first owner.</p>"
+      "print": "fist",
+      "description": "<p>Ice Waxman has been screaming at DMS, the media giant that killed his father, since 2011, and they still can't shut him up. Plain black and sold at cost, because the first album was called Music Isn't Money and he meant it.</p>"
     },
     {
       "key": "tee-bloom-boingers",
@@ -319,8 +319,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "distressed",
-      "print": "rose",
-      "description": "<p>Merch for Bloom Boingers (folk revival). Bought at a show in a field, a car park or a church hall, wherever they could play.</p>"
+      "print": "sun",
+      "description": "<p>Night City bar folk from 2020, remembered for a singer called Lola Granola and not much else. Brown ink on oatmeal cotton. It smells of patchouli however often you wash it.</p>"
     },
     {
       "key": "tee-breakfist",
@@ -339,8 +339,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "crossbones",
-      "description": "<p>Merch for Breakfist (punk). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+      "print": "fist",
+      "description": "<p>2040s punk with one house rule: nobody plays high. They run a juice bar called the XX, and the tee comes free with a large carrot and ginger. Wear it in a pit and someone will hand you water.</p>"
     },
     {
       "key": "tee-bridget-bash",
@@ -360,8 +360,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "wings",
-      "description": "<p>Merch for Bridget Bash (corporate pop / heavy metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+      "print": "crown",
+      "description": "<p>Pop-diva Bridget from the teens on the front, full-body-conversion Bridget screaming over metal on the back. She'd sign either side.</p>"
     },
     {
       "key": "tee-brown-brown-fox",
@@ -380,8 +380,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "fist",
-      "description": "<p>Merch for Brown Brown Fox (punk). The print is cracked from the pit. Safety pins included at no charge.</p>"
+      "print": "paw",
+      "description": "<p>Chemnitz punk with a famous fan: the legendary netrunner Rache Bartmoss supposedly had them on repeat. Half the people wearing this are netrunners who've never heard a song.</p>"
     },
     {
       "key": "tee-brutus-backlash",
@@ -400,8 +400,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "distressed",
-      "print": "peace",
-      "description": "<p>Merch for Brutus Backlash (blues rock). The kind of shirt you pass down; the print is fading in the right places.</p>"
+      "print": "roadSign",
+      "description": "<p>Blues rock from a band that swapped guitars for assault rifles and hit a Kentucky racetrack with a nomad convoy. Nomads still wear these. So do people who had money on the fourth race.</p>"
     },
     {
       "key": "tee-busted-flush",
@@ -421,8 +421,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "bolt",
-      "description": "<p>Merch for Busted Flush (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "eye",
+      "description": "<p>New York chromatic rock that refused to sign with DMS, and the media giant put two of them in the morgue for it. The band never got round to official merch, so this is a bootleg. They all are.</p>"
     },
     {
       "key": "tee-cliff-richards",
@@ -441,8 +441,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "crown",
-      "description": "<p>Merch for Cliff Richards (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+      "print": "star",
+      "description": "<p>Ninety years old in 2020 and still touring on biosculpt and chrome. The face on the shirt looks younger than whoever's wearing it.</p>"
     },
     {
       "key": "tee-clinically-sane",
@@ -461,8 +461,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "heart",
-      "description": "<p>Merch for Clinically Sane (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+      "print": "logoBox",
+      "description": "<p>A band built by focus group, and so was the shirt: a tested logo, a tested colour and a slogan that almost means something.</p>"
     },
     {
       "key": "tee-colorama",
@@ -481,8 +481,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "moon",
-      "description": "<p>Merch for Colorama (salsa). A tee classy enough to wear under a jacket to the club where they play.</p>"
+      "print": "sun",
+      "description": "<p>Retired musicians from Santo Domingo who play birthdays and block parties. The shirt is a party favour. Your tía has three.</p>"
     },
     {
       "key": "tee-cosmic-thing",
@@ -501,8 +501,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "sun",
-      "description": "<p>Merch for Cosmic Thing (new wave revival). Bought at the show, worn to the next one, and the one after that.</p>"
+      "print": "alien",
+      "description": "<p>New-wave revival for people who dress like a 1950s idea of Mars. The band tells fans to make it weirder, so by now most of these have been cut up, studded or dyed.</p>"
     },
     {
       "key": "tee-cowboy-panzer",
@@ -522,8 +522,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for Cowboy Panzer (chromatic rock). Loud, black and a little too tight, like the music.</p>"
+      "print": "star",
+      "description": "<p>Chromatic rock about democracy and justice. In 2010 that was close enough to treason that the band split up before the charges landed. People got fined for selling this shirt.</p>"
     },
     {
       "key": "tee-crimson-steel",
@@ -542,8 +542,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "crown",
-      "description": "<p>Merch for Crimson Steel (corporate pop). Official merch with a hologram tag; the fan club checks.</p>"
+      "print": "logoBox",
+      "description": "<p>This was Ice Waxman's band until DMS signed it, renamed it and sanded it smooth, and he quit in disgust to start Blood and Ice. This is the smooth version: shiny, square and a bit embarrassing to wear.</p>"
     },
     {
       "key": "tee-cutthroat",
@@ -562,8 +562,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "vinyl",
-      "description": "<p>Merch for Cutthroat (experimental). Bought at the show, worn to the next one, and the one after that.</p>"
+      "print": "dagger",
+      "description": "<p>A band that doubled as an edgerunner crew. The singer got arrested, the roadies broke him out, and the album went to number one. Crew shirts are rarer and come with stories.</p>"
     },
     {
       "key": "tee-damned-nation",
@@ -584,7 +584,7 @@
       "fit": "oversized",
       "pattern": "graphic",
       "print": "crown",
-      "description": "<p>Merch for Damned-Nation (rap). Limited run, numbered on the tag; this one is lower than you'd think.</p>"
+      "description": "<p>West Coast rap from the man who told the press yes, he was selling out, because he was sick of eating kibble. Gold on black and twice what it should cost. He'd be proud.</p>"
     },
     {
       "key": "tee-day-glo-brainwaves",
@@ -604,8 +604,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "flame",
-      "description": "<p>Merch for Day-Glo Brainwaves (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "smiley",
+      "description": "<p>Chromatic rock with bodily noises mixed into the tracks. The lyrics only make sense if you're very high. So does the shirt: a day-glo swirl that turns into a face after your second hit.</p>"
     },
     {
       "key": "tee-dayz-of-men",
@@ -625,8 +625,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "star",
-      "description": "<p>Merch for Dayz of Men (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "speaker",
+      "description": "<p>Underground chromatic rock with jokes in the lyrics and a rhythm section that could flatten a car. The shirt has them posing like a boy band, which is the joke.</p>"
     },
     {
       "key": "tee-deathwheez",
@@ -645,8 +645,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "crossbones",
-      "description": "<p>Merch for Deathwheez (punk). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+      "print": "anarchy",
+      "description": "<p>A Deathwheez show ended when the cops kicked the doors in, usually around the third song. The tee has a bootprint on the back. A few came with a real one.</p>"
     },
     {
       "key": "tee-demeter",
@@ -665,8 +665,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "distressed",
-      "print": "roadSign",
-      "description": "<p>Merch for Demeter (folk rock). Soft from a hundred washes in a hundred different towns.</p>"
+      "print": "wave",
+      "description": "<p>Folk rock for the Mississippi from a singer who was an activist or a terrorist, depending on whose report you read. Hemp shirt, river-green ink. Possibly on a watchlist.</p>"
     },
     {
       "key": "tee-demonseid",
@@ -686,8 +686,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "fangs",
-      "description": "<p>Merch for Demonseid (death metal). The tour dates on the back include at least one city that isn't there any more.</p>"
+      "print": "skull",
+      "description": "<p>Death metal whose songs DMS stole with one bribe and some lost paperwork. Every shirt sold since has paid a corp, this one included.</p>"
     },
     {
       "key": "tee-derelict-saints",
@@ -706,8 +706,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for Derelict Saints (indie rock). The print is simple. The people who know, know.</p>"
+      "print": "roadSign",
+      "description": "<p>Indie rock one album away from big when the singer's car met a telephone pole, with help from the NCPD if you believe the street. Fans tie one of these to a pole every year.</p>"
     },
     {
       "key": "tee-destiny",
@@ -727,8 +727,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "flame",
-      "description": "<p>Merch for Destiny (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "radiation",
+      "description": "<p>Political chromatic rock that got a whole album banned across half of Europe. Smuggling this shirt over a border used to be something people did for fun.</p>"
     },
     {
       "key": "tee-the-digital-divas",
@@ -747,8 +747,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "crossbones",
-      "description": "<p>Merch for The Digital Divas (bratpunk). The print is cracked from the pit. Safety pins included at no charge.</p>"
+      "print": "flame",
+      "description": "<p>Bratpunk that blew up after some firebug took their song Burn It Down literally. Their manager keeps the band on a short leash and the merch on a long markup.</p>"
     },
     {
       "key": "tee-dj-nova",
@@ -768,8 +768,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "crosshair",
-      "description": "<p>Merch for DJ Nova (edm). A design that loops like the music: stare at it long enough and it moves.</p>"
+      "print": "speaker",
+      "description": "<p>A different club every night and a media feed on the side. The back lists this week's sets, and it's out of date by Thursday.</p>"
     },
     {
       "key": "tee-dse",
@@ -789,8 +789,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "bolt",
-      "description": "<p>Merch for DSE (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "eye",
+      "description": "<p>All-woman chromatic rock from the East Coast. DSE meant death, sex, eternity, and also the hallucinogen passed round the pit. Don't lick the print.</p>"
     },
     {
       "key": "tee-dusty-fields",
@@ -809,8 +809,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "distressed",
-      "print": "peace",
-      "description": "<p>Merch for Dusty Fields (protest rock). Bought at a show in a field, a car park or a church hall, wherever they could play.</p>"
+      "print": "sun",
+      "description": "<p>Protest songs about dead farmland and the vanishing middle class, sung with more heart than skill. He died at a protest outside a Petrochem farm, and the shirt sold better afterwards than it ever did while he was alive.</p>"
     },
     {
       "key": "tee-eastern-wire",
@@ -830,8 +830,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "alien",
-      "description": "<p>Merch for Eastern Wire (electronic indie rock). A design that loops like the music: stare at it long enough and it moves.</p>"
+      "print": "wave",
+      "description": "<p>Three synth players and a taiko drummer out of California. Soft, plain and made for long trips, like the music.</p>"
     },
     {
       "key": "tee-elvis-of-the-new-church",
@@ -851,8 +851,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "flame",
-      "description": "<p>Merch for Elvis of the New Church (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "wings",
+      "description": "<p>Austrian chromatic rock whose singer was blackmailed into a ten-year contract. The label went down for tax fraud first, which is about as happy as endings get in this business.</p>"
     },
     {
       "key": "tee-emil-death-johnson",
@@ -872,8 +872,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "crossbones",
-      "description": "<p>Merch for Emil \"Death\" Johnson (heavy metal). The tour dates on the back include at least one city that isn't there any more.</p>"
+      "print": "skull",
+      "description": "<p>Heavy metal from a man who spent his whole career calling his fans idiots. They bought the shirt anyway. The back says, in big letters, that you suck and you know it.</p>"
     },
     {
       "key": "tee-euro-k",
@@ -892,8 +892,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "star",
-      "description": "<p>Merch for Euro K (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+      "print": "starburst",
+      "description": "<p>Pretty, interchangeable Euro club pop from the early twenties. Five faces on the front, and nobody can name more than two.</p>"
     },
     {
       "key": "tee-ez-8",
@@ -913,8 +913,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "soundwave",
-      "description": "<p>Merch for EZ-8 (improvisational technoise). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+      "print": "barcode",
+      "description": "<p>Nobody has seen EZ-8's face, and some say there isn't one, just a drone and an AI. No name on the shirt, only a line of hex that spells something, if you read hex.</p>"
     },
     {
       "key": "tee-face-boys",
@@ -933,8 +933,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "vinyl",
-      "description": "<p>Merch for Face Boys (glam jam). Bought at the show, worn to the next one, and the one after that.</p>"
+      "print": "smiley",
+      "description": "<p>One hit, one summer, gone. The shirt says DO THIS PARTY YA, and you still don't know what that means.</p>"
     },
     {
       "key": "tee-fingers-and-the-outlaws",
@@ -953,8 +953,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for Fingers and the Outlaws (experimental). The print is simple. The people who know, know.</p>"
+      "print": "dagger",
+      "description": "<p>Canada's biggest band of the 2010s, fronted by a former corporate ninja. It sold well with people who couldn't say what they did for a living.</p>"
     },
     {
       "key": "tee-flashpoint-caracas",
@@ -975,7 +975,7 @@
       "fit": "oversized",
       "pattern": "graphic",
       "print": "mic",
-      "description": "<p>Merch for Flashpoint Caracas (rap). Oversized and box-fresh, the way it was sold out of a car trunk after the show.</p>"
+      "description": "<p>Venezuelan rap that toured with a travelling circus run by the Blood Nation nomads. There's a clown on the front, and the clown has had a very bad night.</p>"
     },
     {
       "key": "tee-forty",
@@ -994,8 +994,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "sun",
-      "description": "<p>Merch for Forty (indie rock). Bought at the show, worn to the next one, and the one after that.</p>"
+      "print": "logoBox",
+      "description": "<p>Indie rock from Adam Dore's daughter, who would like you to stop bringing that up. The shirt doesn't mention it. It barely mentions anything. It's mostly just the number.</p>"
     },
     {
       "key": "tee-gender-division",
@@ -1014,8 +1014,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "starburst",
-      "description": "<p>Merch for Gender Division (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+      "print": "smiley",
+      "description": "<p>Corporate pop that's somehow hard to hate. Algebra on the front, a joke on the back and a chorus you'll be humming for a week.</p>"
     },
     {
       "key": "tee-gewalt",
@@ -1035,8 +1035,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "skull",
-      "description": "<p>Merch for Gewalt (speed metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+      "print": "fist",
+      "description": "<p>German speed metal whose shows ended rougher than a football riot. Heavyweight cotton, which helps.</p>"
     },
     {
       "key": "tee-godhammer",
@@ -1056,8 +1056,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "guitar",
-      "description": "<p>Merch for Godhammer (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "brokenHeart",
+      "description": "<p>Chromatic rock with the worst contract in the business. Their label shelved the album and let an idol singer put out their best song first. You've definitely heard it. You think it's hers.</p>"
     },
     {
       "key": "tee-godziller",
@@ -1077,8 +1077,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "alien",
-      "description": "<p>Merch for Godziller (techno). A design that loops like the music: stare at it long enough and it moves.</p>"
+      "print": "dragon",
+      "description": "<p>One album of San Francisco techno, deep in love with Japanese pop culture, and a giant monster on the shirt. The band's long gone, but Night City's G3 crowd picked the music back up, and the shirt with it.</p>"
     },
     {
       "key": "tee-gold",
@@ -1099,7 +1099,7 @@
       "fit": "oversized",
       "pattern": "graphic",
       "print": "crown",
-      "description": "<p>Merch for Gold (rap rock). Oversized and box-fresh, the way it was sold out of a car trunk after the show.</p>"
+      "description": "<p>Rap rock from the Garden's first big star of the forties, who has her own show now. The shirt is gold, obviously. Bring sunglasses.</p>"
     },
     {
       "key": "tee-grace-steel-and-the-distortions",
@@ -1118,8 +1118,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "distressed",
-      "print": "peace",
-      "description": "<p>Merch for Grace Steel and the Distortions (chromatic blues / raggamuffin fusion). Bought at a show in a field, a car park or a church hall, wherever they could play.</p>"
+      "print": "wings",
+      "description": "<p>Grace Steel's second band, after a fire killed the rest of the Soul Rebels. They play The Forlorn Hope, a Night City bar, most weeks, and the shirt's sold behind it.</p>"
     },
     {
       "key": "tee-grooved-pavement",
@@ -1138,8 +1138,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "smiley",
-      "description": "<p>Merch for Grooved Pavement (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+      "print": "crosshair",
+      "description": "<p>Corporate pop remembered for one song, and only because Militech used it in a recruiting ad. People who own this shirt usually signed up.</p>"
     },
     {
       "key": "tee-hardtech",
@@ -1159,8 +1159,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "skull",
-      "description": "<p>Merch for Hardtech (industrial metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+      "print": "bolt",
+      "description": "<p>Industrial metal fast enough to rattle your pelvis. Play the last single backwards and you hear the singer's last words. The shirt prints them backwards too.</p>"
     },
     {
       "key": "tee-the-harrowers",
@@ -1179,8 +1179,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "anarchy",
-      "description": "<p>Merch for The Harrowers (gothpunk). The print is cracked from the pit. Safety pins included at no charge.</p>"
+      "print": "skull",
+      "description": "<p>House band for the Sinful Adams, goth posers who know it and don't care. Glitter in the ink, and a skeleton in a ballgown dancing across the front.</p>"
     },
     {
       "key": "tee-headless",
@@ -1200,8 +1200,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "dagger",
-      "description": "<p>Merch for Headless (industrial thrash). Heavy cotton for heavy music; the print outlives the band most nights.</p>"
+      "print": "crossbones",
+      "description": "<p>British industrial thrash with one heavy debut and an argument over whether it was a tribute or a rip-off. The shirt looks a bit familiar too.</p>"
     },
     {
       "key": "tee-high-society-fashion-band",
@@ -1221,8 +1221,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for High Society Fashion Band (edm). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+      "print": "starburst",
+      "description": "<p>Japanese club music, mostly instrumental, with vocals on a few tracks. Cut slim and priced high, like the clubs they play.</p>"
     },
     {
       "key": "tee-hikaru-flash",
@@ -1242,8 +1242,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "star",
-      "description": "<p>Merch for Hikaru Flash (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "tv",
+      "description": "<p>East Coast chromatic rock that scored half the video games of the 2010s and was one of the first bands to record a show as a braindance. The print is 8-bit.</p>"
     },
     {
       "key": "tee-ibdy",
@@ -1263,8 +1263,8 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "print": "logoBox",
-      "description": "<p>Merch for IBDY (hip-hop / indie rock). Limited run, numbered on the tag; this one is lower than you'd think.</p>"
+      "print": "mic",
+      "description": "<p>Decades of switching between indie and hip-hop, and blending the two when nobody was looking. Nobody can date the tour this shirt is from. IBDY has been touring forever.</p>"
     },
     {
       "key": "tee-internal-harmonix",
@@ -1284,8 +1284,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "soundwave",
-      "description": "<p>Merch for Internal Harmonix (nonsynchro digital). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+      "print": "eye",
+      "description": "<p>Random noise that a few fans swear has messages hidden in it, made by a person or by an AI. Stare at the print long enough and you'll start seeing them too.</p>"
     },
     {
       "key": "tee-jack-entropy-inkerman",
@@ -1305,8 +1305,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "guitar",
-      "description": "<p>Merch for Jack \"Entropy\" Inkerman (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "eye",
+      "description": "<p>The bad boy of 2020s chromatic rock, the next Silverhand according to everyone who never met Silverhand. His eyes are on the front, and they follow you round the room.</p>"
     },
     {
       "key": "tee-jack-maxxximum",
@@ -1326,8 +1326,8 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "print": "speaker",
-      "description": "<p>Merch for Jack Maxxximum (political hip-hop). Limited run, numbered on the tag; this one is lower than you'd think.</p>"
+      "print": "fist",
+      "description": "<p>Political hip-hop from an activist killed by Biotechnica troops, right after a vigil for the anniversary of Rockerboy Manson's murder. Wearing it past a Biotechnica office still gets you looked at.</p>"
     },
     {
       "key": "tee-james-rockerboy-manson",
@@ -1346,8 +1346,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "wings",
-      "description": "<p>Merch for James \"Rockerboy\" Manson (rock). A plain band tee, the kind that turns up in every drawer in the city.</p>"
+      "print": "mic",
+      "description": "<p>The original. Police beat him to death on stage in 1997, and every rockerboy since carries his name. It's reprinted every year. A real one from the nineties is worth a car.</p>"
     },
     {
       "key": "tee-johnny-ridden",
@@ -1367,8 +1367,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "star",
-      "description": "<p>Merch for Johnny Ridden (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "brokenHeart",
+      "description": "<p>Chromatic rock from a man his label kept hooked on a drug made for his DNA. The back says LIFE IS OVERRATED, which hits differently once you know.</p>"
     },
     {
       "key": "tee-johnny-silverhand",
@@ -1388,8 +1388,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for Johnny Silverhand (chromatic rock). Loud, black and a little too tight, like the music.</p>"
+      "print": "skull",
+      "description": "<p>Nobody agrees which songs are Silverhand's and which are Samurai's, and this shirt doesn't help. It's a bootleg with the wrong album on the back. They all are, and every owner swears theirs is real.</p>"
     },
     {
       "key": "tee-julio-villareal-and-salsa-magica",
@@ -1408,8 +1408,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "rose",
-      "description": "<p>Merch for Julio Villareal and Salsa Magica (latin dance). A tee classy enough to wear under a jacket to the club where they play.</p>"
+      "print": "sun",
+      "description": "<p>Latin dance music the corps tried and failed to water down for American radio. A loud tropical print, and it's only polite to dance in it.</p>"
     },
     {
       "key": "tee-justifiable-homicide",
@@ -1429,8 +1429,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "guitar",
-      "description": "<p>Merch for Justifiable Homicide (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "roadSign",
+      "description": "<p>Chromatic rock that fled the country over its first album, then turned up years later with six stolen trucks of food for the soldiers walking home from Central America. Olive drab. Veterans don't sell theirs.</p>"
     },
     {
       "key": "tee-the-ks",
@@ -1449,8 +1449,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "smiley",
-      "description": "<p>Merch for The Ks (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+      "print": "starburst",
+      "description": "<p>A corp-built boy band that plays malls up and down the East Coast: Randi, Babyface, Noir and Crazi K. Check the date on the tag. The first Crazi K overdosed, so there's been more than one.</p>"
     },
     {
       "key": "tee-kerry-eurodyne",
@@ -1470,8 +1470,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "flame",
-      "description": "<p>Merch for Kerry Eurodyne (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "star",
+      "description": "<p>Samurai's guitarist went solo, kept the message and stayed alive, which in this business takes skill. He lives in the Philippines now, where his money keeps a fair bit of the local economy going. This shirt helped.</p>"
     },
     {
       "key": "tee-kidrok",
@@ -1490,8 +1490,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "sun",
-      "description": "<p>Merch for Kidrok (experimental). Bought at the show, worn to the next one, and the one after that.</p>"
+      "print": "flatline",
+      "description": "<p>Kidrok's Bleeding Soul was an eighteen-minute braindance that put you inside the musician's head, nightmare and all. Plain black with a small flatline on the chest. People who've played it don't need more.</p>"
     },
     {
       "key": "tee-kilimanjaro",
@@ -1510,8 +1510,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "speaker",
-      "description": "<p>Merch for Kilimanjaro (alternative rock). The print is simple. The people who know, know.</p>"
+      "print": "sun",
+      "description": "<p>T.C. McBride's band mixed classic rock with African and Latin sounds, and Highriders still play it in orbit. Plenty of these have been to space and back.</p>"
     },
     {
       "key": "tee-kira",
@@ -1530,8 +1530,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "starburst",
-      "description": "<p>Merch for Kira (idol singer). Official merch with a hologram tag; the fan club checks.</p>"
+      "print": "heart",
+      "description": "<p>The first full-body-conversion idol to reach number one, and the first idol since the war to tour the Americas. Pastel pink with a heart on the front, and a queue at every merch table.</p>"
     },
     {
       "key": "tee-kirin",
@@ -1551,7 +1551,7 @@
       "fit": "slim",
       "pattern": "graphic",
       "print": "moon",
-      "description": "<p>Merch for Kirin (torch songs). Printed like an old record sleeve, and about as hard to find.</p>"
+      "description": "<p>Torch songs about queer love, lust and loss, huge across the Pacifica Confederation. Soft, cut close, and worn to her shows by women who came with somebody else's wife.</p>"
     },
     {
       "key": "tee-kittiyasu-rose",
@@ -1570,8 +1570,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "crown",
-      "description": "<p>Merch for Kittiyasu Rose (idol singer). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+      "print": "rose",
+      "description": "<p>An idol from early-2010s Japan whose one big hit abroad was a song her label took off the band Godhammer. Godhammer fans have opinions about this shirt, and they will share them.</p>"
     },
     {
       "key": "tee-kruschev-s-ghost",
@@ -1590,8 +1590,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "anarchy",
-      "description": "<p>Merch for Kruschev's Ghost (technoise punk). Screen-printed in somebody's kitchen, cut at the sleeves by its first owner.</p>"
+      "print": "ghost",
+      "description": "<p>Technoise punk with an eighties edge. The shirt looks like it was printed in 1985, which is the idea.</p>"
     },
     {
       "key": "tee-lazo-sumi-and-tenko",
@@ -1611,8 +1611,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "tv",
-      "description": "<p>Merch for Lazo, Sumi & Tenko (folk electronica). Sold at the door of a warehouse party you'll only half remember.</p>"
+      "print": "lantern",
+      "description": "<p>Japanese folk over electronica, the background music of half the anime of the 2020s. You'll recognise the tune before you recognise the shirt.</p>"
     },
     {
       "key": "tee-lilayah",
@@ -1632,8 +1632,8 @@
       "fit": "oversized",
       "pattern": "distressed",
       "condition": "worn",
-      "print": "ghost",
-      "description": "<p>Merch for Lilayah (cybergrunge). Bought at the merch table, slept in on the bus home, never washed since.</p>"
+      "print": "guitar",
+      "description": "<p>Seattle cybergrunge between gigs with her edgerunner crew, the Cyber6. She's the one who found Silverhand's last single and put it out, and this shirt sold out that week.</p>"
     },
     {
       "key": "tee-llamaboys",
@@ -1653,8 +1653,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "soundwave",
-      "description": "<p>Merch for Llamaboys (technoise). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+      "print": "wave",
+      "description": "<p>They invented technoise in 2005 by laying sixties surf rock over Tibetan monks chanting. A llama surfing on the front. It made sense at the time.</p>"
     },
     {
       "key": "tee-lo-end",
@@ -1674,8 +1674,8 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "print": "logoBox",
-      "description": "<p>Merch for Lo End (rap). The logo is big enough to read across a block, which is the point.</p>"
+      "print": "mic",
+      "description": "<p>A hard-core rapper who turned out to be lip-syncing to tracks stolen from a dead man. The shirt is still on sale. Nobody knows who gets the money.</p>"
     },
     {
       "key": "tee-the-long-riders",
@@ -1695,7 +1695,7 @@
       "fit": "loose",
       "pattern": "distressed",
       "print": "roadSign",
-      "description": "<p>Merch for The Long Riders (protest rock). The kind of shirt you pass down; the print is fading in the right places.</p>"
+      "description": "<p>UK protest rock that stayed two steps ahead of the cops and the corporate killers until it vanished in 2021. A band, a movement or a corp front, depending who you ask. The shirt doesn't say who printed it either.</p>"
     },
     {
       "key": "tee-lost-boys",
@@ -1715,8 +1715,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "flame",
-      "description": "<p>Merch for Lost Boys (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "fangs",
+      "description": "<p>Horror-revival chromatic rock with a theremin in every song. The print glows faintly in the dark, so you can find it in your coffin.</p>"
     },
     {
       "key": "tee-love-death-and-philosophy",
@@ -1735,8 +1735,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "sun",
-      "description": "<p>Merch for Love, Death, and Philosophy (prog rock). Bought at the show, worn to the next one, and the one after that.</p>"
+      "print": "eye",
+      "description": "<p>Mid-nineties British prog revival, and a 2020 compilation people still put on when they're high on blue glass. The art on the front goes on for a while. So do the songs.</p>"
     },
     {
       "key": "tee-m-c-squared",
@@ -1755,8 +1755,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "smiley",
-      "description": "<p>Merch for M.C. Squared (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+      "print": "logoBox",
+      "description": "<p>Sounds like a club DJ. Was a singer-songwriter making educational music. The quadratic formula is on the front, and at least one kid learned it that way.</p>"
     },
     {
       "key": "tee-master-of-disaster",
@@ -1776,8 +1776,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "skull",
-      "description": "<p>Merch for Master of Disaster (speed metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+      "print": "hazardSign",
+      "description": "<p>Speed metal famous for album covers with the band wearing nothing at all. The shirt prints the cover, with a small black bar the label paid extra for.</p>"
     },
     {
       "key": "tee-mastermind",
@@ -1798,7 +1798,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "guitar",
-      "description": "<p>Merch for Mastermind (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "description": "<p>The band Denny started after Samurai broke up, with a run of hits through the late 2010s. Never as famous as the old one. The shirt has more fans than you'd think.</p>"
     },
     {
       "key": "tee-maz-despair",
@@ -1818,8 +1818,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "alien",
-      "description": "<p>Merch for Maz Despair (technoise). A design that loops like the music: stare at it long enough and it moves.</p>"
+      "print": "mic",
+      "description": "<p>A political comedian's one record, spoken word over technoise, and it was good. The joke on the back still gets people thrown out of corp bars.</p>"
     },
     {
       "key": "tee-meat-grinder",
@@ -1838,8 +1838,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "starburst",
-      "description": "<p>Merch for Meat Grinder (corporate pop). Official merch with a hologram tag; the fan club checks.</p>"
+      "print": "logoBox",
+      "description": "<p>Focus-tested \"industrial grunge\" with every rough edge sanded off. The shirt comes pre-ripped, in the approved places, by a machine.</p>"
     },
     {
       "key": "tee-the-men-in-trenchcoats-and-sunglasses",
@@ -1859,8 +1859,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "star",
-      "description": "<p>Merch for The Men in Trenchcoats and Sunglasses (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "crosshair",
+      "description": "<p>Swedes playing American chromatic rock, badly, with a name doing most of the work. Wear the shirt with a trenchcoat and sunglasses and you've got the whole act.</p>"
     },
     {
       "key": "tee-the-mighty-mighty-trio",
@@ -1880,8 +1880,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for The Mighty Mighty Trio (chromatic ska band). Loud, black and a little too tight, like the music.</p>"
+      "print": "ghost",
+      "description": "<p>Chromatic ska paid for by edgerunning on the side. They died in an AV crash on Halloween, then walked out on stage at the Short Circuit club anyway. The shirt has a question mark on it.</p>"
     },
     {
       "key": "tee-mike-fury-crosanti",
@@ -1901,8 +1901,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "bolt",
-      "description": "<p>Merch for Mike \"Fury\" Crosanti (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "speaker",
+      "description": "<p>His records never went anywhere, but his shop sold the best speakers in Night City in 2020. The shirt came free with a pair. The speakers are still going.</p>"
     },
     {
       "key": "tee-mokkori-power",
@@ -1921,8 +1921,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "vinyl",
-      "description": "<p>Merch for Mokkori Power (experimental). Bought at the show, worn to the next one, and the one after that.</p>"
+      "print": "alien",
+      "description": "<p>One song that appeared on every music player in the UK at midnight on New Year's 2020. Nobody downloaded it, nobody owns up to it, and nobody knows who made this shirt either.</p>"
     },
     {
       "key": "tee-montana-blades",
@@ -1941,8 +1941,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "starburst",
-      "description": "<p>Merch for Montana Blades (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+      "print": "heart",
+      "description": "<p>A pop star turned producer who bought an island and married at least thirty-two people on it at once. The shirt was the wedding favour.</p>"
     },
     {
       "key": "tee-netwerk",
@@ -1962,8 +1962,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for Netwerk (technoise). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+      "print": "barcode",
+      "description": "<p>The German band that made technoise mainstream by turning old-Net data into sound. The print is a data signal too. There's probably something in it.</p>"
     },
     {
       "key": "tee-the-night-children",
@@ -1983,8 +1983,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "star",
-      "description": "<p>Merch for The Night Children (dark chromatic eurorock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "moon",
+      "description": "<p>Goth eurorock that broke up almost as fast as it got famous. Rico Rico still plays combat-zone clubs and still sells these out of his guitar case.</p>"
     },
     {
       "key": "tee-nightingale",
@@ -2003,8 +2003,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "mic",
-      "description": "<p>Merch for Nightingale (jazz). Sold from the coat check, between sets, by the drummer's cousin.</p>"
+      "print": "vinyl",
+      "description": "<p>A jazz violinist who runs gigs on the side, or the other way round. Best known for her duet album with Takako Aoyama. Black, quiet, and it hides a holster well.</p>"
     },
     {
       "key": "tee-nox",
@@ -2023,8 +2023,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "star",
-      "description": "<p>Merch for Nox (synth pop). Official merch with a hologram tag; the fan club checks.</p>"
+      "print": "alien",
+      "description": "<p>Extraterrestrial synth pop from a singer who runs gigs with her crew, Team Monster, between shows. Subversive and cheerful at the same time, like the shirt.</p>"
     },
     {
       "key": "tee-old-school-aliens",
@@ -2044,8 +2044,8 @@
       "fit": "oversized",
       "pattern": "distressed",
       "condition": "worn",
-      "print": "flatline",
-      "description": "<p>Merch for Old School Aliens (cybergrunge). Faded print, frayed collar, and a smell of the venue that never leaves.</p>"
+      "print": "alien",
+      "description": "<p>Seattle cybergrunge that pays tribute to the old sound on one album and blows it apart on the next. An alien on the front, wearing flannel.</p>"
     },
     {
       "key": "tee-perilous-futur",
@@ -2064,8 +2064,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "deadSmiley",
-      "description": "<p>Merch for Perilous Futur (electropunk / technorap). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+      "print": "fist",
+      "description": "<p>German electropunk crossed with technorap, the soundtrack to a lot of young Europeans going out to vote the fascists down. Still turns up at protests.</p>"
     },
     {
       "key": "tee-persecution-complex",
@@ -2085,8 +2085,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "flame",
-      "description": "<p>Merch for Persecution Complex (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "flatline",
+      "description": "<p>Droning wall-of-noise chromatic rock, heavier than metal. Grey on grey, for days that go the way the music sounds.</p>"
     },
     {
       "key": "tee-pervert-cupid",
@@ -2106,8 +2106,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "star",
-      "description": "<p>Merch for Pervert Cupid (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "brokenHeart",
+      "description": "<p>Three chords, fast licks and one good year, 2012, before the singer overdosed on black lace. A cupid on the front, holding a syringe where the arrow should be.</p>"
     },
     {
       "key": "tee-phat-phrenzy",
@@ -2127,8 +2127,8 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "print": "crown",
-      "description": "<p>Merch for Phat Phrenzy (hip-hop). Limited run, numbered on the tag; this one is lower than you'd think.</p>"
+      "print": "eye",
+      "description": "<p>Hip-hop caught hiding subliminal messages in its tracks, aimed at label execs to get a better deal. The album finally came out on The Garden in 2044, clean, supposedly. Wear it and see if you feel like signing anything.</p>"
     },
     {
       "key": "tee-pipin-hot",
@@ -2147,8 +2147,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "distressed",
-      "print": "peace",
-      "description": "<p>Merch for Pipin' Hot (country). Soft from a hundred washes in a hundred different towns.</p>"
+      "print": "paw",
+      "description": "<p>Nashville country with one crossover hit, and a rumour that angry fans killed him over an upbeat song. There's a dog drinking beer on the front.</p>"
     },
     {
       "key": "tee-platinum-wave",
@@ -2167,8 +2167,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "distressed",
-      "print": "rose",
-      "description": "<p>Merch for Platinum Wave (chromatic rock / workshack blues). Bought at a show in a field, a car park or a church hall, wherever they could play.</p>"
+      "print": "moon",
+      "description": "<p>Rock from the Highriders who live in orbit, mixed with the space-station sound they call workshack blues. Nobody on Earth has heard of them; up there they're huge. This one has been to zero-g and smells of recycled air.</p>"
     },
     {
       "key": "tee-protocon",
@@ -2187,8 +2187,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "crossbones",
-      "description": "<p>Merch for Protocon (electric punk). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+      "print": "bolt",
+      "description": "<p>The newest thing in Night City punk, with a rave review from Bes Isis herself. PRO, TO and CON, one member's name each across the back. You need all three for it to read.</p>"
     },
     {
       "key": "tee-the-razor-squad",
@@ -2208,8 +2208,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for The Razor Squad (chipwave). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+      "print": "bolt",
+      "description": "<p>A small Night City chipwave act whose singer, Capo, splits her week between the band and her roller derby team. The sleeves are printed like skate wheels, and there's a scuff on the back that came free.</p>"
     },
     {
       "key": "tee-red-star-girls",
@@ -2229,7 +2229,7 @@
       "fit": "slim",
       "pattern": "graphic",
       "print": "star",
-      "description": "<p>Merch for Red Star Girls (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+      "description": "<p>Five corporate-made Neo-Soviet pop stars, Spooky, Snarky, Sassy, Sloppy and Soldier, and the biggest thing out of the old Eastern Bloc since the war. Everyone has a favourite Star. It's never Sloppy.</p>"
     },
     {
       "key": "tee-renee-reynard",
@@ -2248,8 +2248,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "speaker",
-      "description": "<p>Merch for Renee Reynard (eurorock). The print is simple. The people who know, know.</p>"
+      "print": "mic",
+      "description": "<p>A French rockergirl who sang her vocal cords out, hated the chrome replacement and became a Night City radio DJ instead. She was on the air when the nuke hit the city. This is the old station promo shirt.</p>"
     },
     {
       "key": "tee-richard-playdomann",
@@ -2268,8 +2268,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "smiley",
-      "description": "<p>Merch for Richard Playdomann (corporate pop). Official merch with a hologram tag; the fan club checks.</p>"
+      "print": "vinyl",
+      "description": "<p>Easy-listening granny pop from a man who played piano on Blood and Ice, Silverhand and Destiny records. The shirt is pastel. Rockers buy it as a joke and then actually listen.</p>"
     },
     {
       "key": "tee-roxanne-nova",
@@ -2289,8 +2289,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "guitar",
-      "description": "<p>Merch for Roxanne Nova (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "fangs",
+      "description": "<p>An Australian rockergirl loved at home for cynical lyrics and a sharp tongue. A pair of fangs on the front, from the song about finding them in her sock drawer.</p>"
     },
     {
       "key": "tee-rph-metalhead",
@@ -2310,8 +2310,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "dagger",
-      "description": "<p>Merch for RPH Metalhead (grindtek). Heavy cotton for heavy music; the print outlives the band most nights.</p>"
+      "print": "crosshair",
+      "description": "<p>Grindtek that let veterans in free, corporate or national. Solos loved them for it, and plenty of these have done a tour somewhere the band never played.</p>"
     },
     {
       "key": "tee-rubicones",
@@ -2331,8 +2331,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "flame",
-      "description": "<p>Merch for Rubicones (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "radiation",
+      "description": "<p>A Brooklyn duo who grew up in the wreck left by the '93 dirty bomb, and supposedly knew Adam Smasher back when he was still meat. Ask them about it and they change the subject.</p>"
     },
     {
       "key": "tee-sable-and-the-babies",
@@ -2351,8 +2351,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "distressed",
-      "print": "peace",
-      "description": "<p>Merch for Sable and the Babies (eco-protest rock). Bought at a show in a field, a car park or a church hall, wherever they could play.</p>"
+      "print": "wave",
+      "description": "<p>Eco-protest rock that told fans to do whatever it takes, and some fans went further than others. Organic cotton, plant-dyed, a bit scorched round the hem.</p>"
     },
     {
       "key": "tee-sarah-o-conner",
@@ -2371,8 +2371,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "smiley",
-      "description": "<p>Merch for Sarah O'Conner (corporate pop). Comes in the colour of this season's album. Last season's is already out of fashion.</p>"
+      "print": "flame",
+      "description": "<p>The biggest pop diva of the teens and twenties, officially dead of spontaneous combustion in 2022 and still spotted out with Elvis and Johnny. The shirt is fire-retardant. That's the joke.</p>"
     },
     {
       "key": "tee-samurai",
@@ -2392,8 +2392,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "bolt",
-      "description": "<p>Merch for Samurai (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "dagger",
+      "description": "<p>Three studio albums and a breakup, and out of it came Silverhand, Eurodyne, Bes Isis and Denny. The most bootlegged logo in rock. This one might even be real.</p>"
     },
     {
       "key": "tee-seppuku",
@@ -2413,8 +2413,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "fangs",
-      "description": "<p>Merch for Seppuku (heavy metal technoise). The tour dates on the back include at least one city that isn't there any more.</p>"
+      "print": "starburst",
+      "description": "<p>Heavy-metal technoise with a rhythm section built out of fractal maths. The pattern on the front keeps going the closer you look, which is not relaxing.</p>"
     },
     {
       "key": "tee-shatteredfax",
@@ -2434,8 +2434,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "alien",
-      "description": "<p>Merch for Shatteredfax (edm). A design that loops like the music: stare at it long enough and it moves.</p>"
+      "print": "hazardSign",
+      "description": "<p>EDM that called out the DMS CEO by name in 2008. DMS bought their contract and never released another note. This shirt is most of the discography.</p>"
     },
     {
       "key": "tee-short-circuit-filkrunners",
@@ -2454,8 +2454,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "wings",
-      "description": "<p>Merch for Short Circuit Filkrunners (filk). A plain band tee, the kind that turns up in every drawer in the city.</p>"
+      "print": "dragon",
+      "description": "<p>Netrunners and techs singing sci-fi and horror songs at the Short Circuit club on the second Friday of the month. Leslie Shark sells these at the door. There's a dragon on it, and an argument about the dragon.</p>"
     },
     {
       "key": "tee-silver-slash",
@@ -2475,8 +2475,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "crossbones",
-      "description": "<p>Merch for Silver Slash (chromatic metal). The tour dates on the back include at least one city that isn't there any more.</p>"
+      "print": "wings",
+      "description": "<p>One hit, Stand For Your World, and guardian gangs rose up around the world to protect their streets. None of those gangs made it through the war. The shirts did.</p>"
     },
     {
       "key": "tee-sinners-n-saints",
@@ -2496,8 +2496,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for Sinners n' Saints (chromatic rock). Loud, black and a little too tight, like the music.</p>"
+      "print": "crossbones",
+      "description": "<p>Chromatic rock with a hit a small Night City gang named itself after. One artillery strike in the war took the band and the gang together. Both logos are on the back.</p>"
     },
     {
       "key": "tee-sinningtheteks",
@@ -2518,7 +2518,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "skull",
-      "description": "<p>Merch for Sinningtheteks (grindtek). Black, of course, with the logo nobody outside the scene can read.</p>"
+      "description": "<p>The first grindtek band. The early albums were gang violence and technohumanism; the later ones went softer after a lot of therapy. The gang called the Enhanced still wears the early shirts. This is an early shirt.</p>"
     },
     {
       "key": "tee-sir-max",
@@ -2537,8 +2537,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "fist",
-      "description": "<p>Merch for Sir Max (punk). The print is cracked from the pit. Safety pins included at no charge.</p>"
+      "print": "crown",
+      "description": "<p>A rockerboy who calls himself the rusted knight guarding punk's true legacy, and one of the UK's biggest exports. The crown on the front is made of safety pins.</p>"
     },
     {
       "key": "tee-skinblossom",
@@ -2557,8 +2557,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "skull",
-      "description": "<p>Merch for Skinblossom (post-hardcore). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+      "print": "rose",
+      "description": "<p>Dutch post-hardcore trying to shake off the ghost of old punk and find a new sound, at least in 2020. Red roses on the front, and not the romantic kind.</p>"
     },
     {
       "key": "tee-skyrider",
@@ -2577,8 +2577,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "smiley",
-      "description": "<p>Merch for Skyrider (corporate pop). Official merch with a hologram tag; the fan club checks.</p>"
+      "print": "heart",
+      "description": "<p>Keyword-optimised lyrics over overbuilt music. Two hits: Streets of Passion, and Passion on the Street. The shirt just says PASSION.</p>"
     },
     {
       "key": "tee-slaughtered-lambs",
@@ -2597,8 +2597,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "vinyl",
-      "description": "<p>Merch for Slaughtered Lambs (r&b / reggae fusion). Printed like an old record sleeve, and about as hard to find.</p>"
+      "print": "sun",
+      "description": "<p>The house band at The Forlorn Hope bar in the 2020s, who spent as much time behind the bar as on the stage. Order a drink and you might get one of these as change.</p>"
     },
     {
       "key": "tee-society",
@@ -2618,7 +2618,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "anarchy",
-      "description": "<p>Merch for Society (punk rock). Wear it to a show and you'll come home with somebody else's blood on it.</p>"
+      "description": "<p>British punk that toured against the Martial Law Authority, vanished in 2020 and reappeared in Vancouver eleven years later. QUEEN SAVE THE GOD across the back.</p>"
     },
     {
       "key": "tee-soul-rebels",
@@ -2638,8 +2638,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "skull",
-      "description": "<p>Merch for Soul Rebels (chromatic metal). Black, of course, with the logo nobody outside the scene can read.</p>"
+      "print": "guitar",
+      "description": "<p>The house band at The Forlorn Hope bar in 2045, until a fire there killed all of them but Grace Steel. The bar still sells these, and nobody haggles.</p>"
     },
     {
       "key": "tee-starthief-and-lady-shine",
@@ -2659,8 +2659,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "guitar",
-      "description": "<p>Merch for Starthief and Lady Shine (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "star",
+      "description": "<p>A chromatic duo from Salem taking the East Coast by storm. Two stars on the front, one of them nicking something off the other.</p>"
     },
     {
       "key": "tee-starving-dogs",
@@ -2679,8 +2679,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "distressed",
-      "print": "rose",
-      "description": "<p>Merch for Starving Dogs (acid country). The kind of shirt you pass down; the print is fading in the right places.</p>"
+      "print": "paw",
+      "description": "<p>Underground acid country from Perry Garcia, played all over the South in the 2020s. A skinny dog under a huge sun, and the colours have run.</p>"
     },
     {
       "key": "tee-stiletto-feels",
@@ -2700,8 +2700,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "flame",
-      "description": "<p>Merch for Stiletto Feels (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "dagger",
+      "description": "<p>The UK's first chromatic rock band. They played right before Rockerboy Manson at the 1997 show where police beat him to death, and barely got out. Now it's reunion tours and greatest hits. This is the reunion shirt. The original costs a lot more.</p>"
     },
     {
       "key": "tee-stormrider",
@@ -2721,8 +2721,8 @@
       "fit": "oversized",
       "pattern": "distressed",
       "condition": "worn",
-      "print": "flatline",
-      "description": "<p>Merch for Stormrider (cybergrunge). Faded print, frayed collar, and a smell of the venue that never leaves.</p>"
+      "print": "bolt",
+      "description": "<p>Cybergrunge that signed its record deal in the middle of the Collapse, which was the end of that. The singer opened The Slammer, a Night City bar named after their best song, and sells these there.</p>"
     },
     {
       "key": "tee-stranger-inside-of-me",
@@ -2742,8 +2742,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for Stranger Inside of Me (chromatic rock). Loud, black and a little too tight, like the music.</p>"
+      "print": "hazardSign",
+      "description": "<p>Protest rock against corporate biotech. On the 2017 tour all four of them were killed or maimed, and nobody was ever charged. A biohazard sign on the front, cut through.</p>"
     },
     {
       "key": "tee-slurm-39",
@@ -2762,8 +2762,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "cassette",
-      "description": "<p>Merch for Slurm 39 (eurorock). A plain band tee, the kind that turns up in every drawer in the city.</p>"
+      "print": "fist",
+      "description": "<p>German eurorock that hit as hard as anything in the 2020s. Every show became a riot, and the shirt has been through a few.</p>"
     },
     {
       "key": "tee-sweeney",
@@ -2783,7 +2783,7 @@
       "fit": "slim",
       "pattern": "graphic",
       "print": "smiley",
-      "description": "<p>Merch for Sweeney (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+      "description": "<p>Mellow rock so smooth it ended up under half the ads you've ever sat through. There were cannibalism rumours. He never brings them up, and neither does the shirt.</p>"
     },
     {
       "key": "tee-takako-aoyama",
@@ -2802,8 +2802,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "rose",
-      "description": "<p>Merch for Takako Aoyama (jazz). Sold from the coat check, between sets, by the drummer's cousin.</p>"
+      "print": "vinyl",
+      "description": "<p>A celebrated jazz pianist who owns the radio station 91.9 Royal Blue. It's the station's shirt, royal blue of course, and it smells faintly of good coffee.</p>"
     },
     {
       "key": "tee-take-your-best-shot",
@@ -2823,7 +2823,7 @@
       "fit": "slim",
       "pattern": "graphic",
       "print": "heart",
-      "description": "<p>Merch for Take Your Best Shot (chromatic idol). Official merch with a hologram tag; the fan club checks.</p>"
+      "description": "<p>J-pop idols crossed with an American boy band, and number one everywhere. Choose your member's shirt carefully. The fandom has fought over less.</p>"
     },
     {
       "key": "tee-talking-sticks",
@@ -2842,8 +2842,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "star",
-      "description": "<p>Merch for Talking Sticks (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+      "print": "logoBox",
+      "description": "<p>Manchester corporate pop that takes old folk tunes and squeezes the meaning out of them. Dependable and inoffensive, and the shirt goes with everything.</p>"
     },
     {
       "key": "tee-toby-the-hammer",
@@ -2862,8 +2862,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "distressed",
-      "print": "peace",
-      "description": "<p>Merch for Toby the Hammer (chromatic country). The kind of shirt you pass down; the print is fading in the right places.</p>"
+      "print": "paw",
+      "description": "<p>A Russian cybermerc who moved to America and started mixing chromatic rock with country. There's a truck on the front, and his dog is driving it.</p>"
     },
     {
       "key": "tee-total-anarchy",
@@ -2883,8 +2883,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "bolt",
-      "description": "<p>Merch for Total Anarchy (chromatic rock). Chrome-ink print that flashes under stage lights; worn by people who were there and people who wish they were.</p>"
+      "print": "anarchy",
+      "description": "<p>Chromatic rock with one message in every note: random violence fixes everything. The Steel Slaughter Slammers gang wore these in the twenties, and the Kill Krashers wear them now. Don't wear one near either.</p>"
     },
     {
       "key": "tee-uma-angell",
@@ -2903,8 +2903,8 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "print": "crown",
-      "description": "<p>Merch for Uma Angell (corporate pop). Bright, clean and sold by the million, in every mall and every night market.</p>"
+      "print": "wings",
+      "description": "<p>Pre-war pop that sold out twice: once on release, and again when people started saying she was a computer construct. Her fans believe she's trapped in the Old Net. The code on the back leads nowhere. Probably.</p>"
     },
     {
       "key": "tee-unreliable-narrators",
@@ -2923,8 +2923,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for Unreliable Narrators (alternative). The print is simple. The people who know, know.</p>"
+      "print": "cassette",
+      "description": "<p>Rock for nerds, catchy and stuffed with references half the room won't get. There are three in-jokes on the shirt. You'll get one.</p>"
     },
     {
       "key": "tee-urbis",
@@ -2944,8 +2944,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "eye",
-      "description": "<p>Merch for Urbis (edm). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+      "print": "speaker",
+      "description": "<p>The hottest EDM act on the West Coast, playing every club that matters, including their own, Smash/Cut. The shirt gets you past the line there. Sometimes.</p>"
     },
     {
       "key": "tee-vengeance-word",
@@ -2965,8 +2965,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "star",
-      "description": "<p>Merch for Vengeance Word (chromatic rock). A tour shirt with a list of dates on the back, and a list of riots for some of them.</p>"
+      "print": "crosshair",
+      "description": "<p>They hated the megacorps, and their combat-zone shows kept lining up with bombings of corp property. Rumour says the singer and his twin sister blew up IEC's Berlin headquarters. Nobody's heard from them since. The shirt is just the name, which was enough.</p>"
     },
     {
       "key": "tee-watchmen",
@@ -2985,8 +2985,8 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "print": "speaker",
-      "description": "<p>Merch for Watchmen (christian rock). The print is simple. The people who know, know.</p>"
+      "print": "fist",
+      "description": "<p>Militant Catholic rock that did nearly twenty years in federal prison, came out, made one more album and was assassinated six months later. A fist on the front, with a rosary wrapped round it.</p>"
     },
     {
       "key": "tee-wet-szn",
@@ -3006,8 +3006,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "soundwave",
-      "description": "<p>Merch for Wet Szn (chipwave). The print glows faintly under club blacklight and looks like nothing in daylight.</p>"
+      "print": "wave",
+      "description": "<p>The biggest name in chipwave, out of Toronto, on a sixty-four-city tour travelling with a Folk Nation nomad clan. The tour dates run off the back and down one sleeve.</p>"
     },
     {
       "key": "tee-wirebrain",
@@ -3027,8 +3027,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "barcode",
-      "description": "<p>Merch for Wirebrain (technoise). Sold at the door of a warehouse party you'll only half remember.</p>"
+      "print": "crown",
+      "description": "<p>A Church of Elvis member who sampled the King into electronic music and was killed by his own congregation for it. Elvis's hair is on the front. Don't wear it near the church.</p>"
     },
     {
       "key": "tee-wobblehead",
@@ -3048,8 +3048,8 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "print": "alien",
-      "description": "<p>Merch for Wobblehead (chipwave). A design that loops like the music: stare at it long enough and it moves.</p>"
+      "print": "tv",
+      "description": "<p>A Korean chipwave artist who turns old game consoles into instruments. The screen on the front is from one of them.</p>"
     },
     {
       "key": "tee-xerzex",
@@ -3069,8 +3069,8 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "print": "speaker",
-      "description": "<p>Merch for Xerzex (rap). Oversized and box-fresh, the way it was sold out of a car trunk after the show.</p>"
+      "print": "mic",
+      "description": "<p>A veteran of Central America and the second corporate war, and the first rockerboy from the MetaKey to make it big. Island colours, and a small crosshair on the sleeve.</p>"
     }
   ]
 }

@@ -309,7 +309,7 @@
       },
       "formality": 1,
       "fit": "offTheRack",
-      "description": "<p>The shirt everyone owns three of. Kettle sells it in sixty colours and the algorithm stocks the forty you don't want. It survives the wash, which is more than most things in this city do.</p>"
+      "description": "<p>Kettle's best seller. They make it in sixty colours, and the store near you only ever has beige, grey and a green nobody asked for. Good for about two hundred washes.</p>"
     },
     {
       "key": "commuter-jacket",
@@ -329,7 +329,7 @@
       "formality": 1,
       "fit": "offTheRack",
       "material": "ripstop",
-      "description": "<p>A light bomber with a transit-card pocket on the sleeve and a hood that rolls into the collar. Waterproof for exactly one commute. Kettle advertises it on every train it drips on.</p>"
+      "description": "<p>A light bomber with a pocket on the sleeve for your transit card and a hood that rolls into the collar. Waterproof the first time it rains, and never quite again.</p>"
     },
     {
       "key": "straight-jeans",
@@ -349,7 +349,7 @@
       "formality": 1,
       "fit": "offTheRack",
       "material": "denim",
-      "description": "<p>Mid-blue, mid-rise, mid-everything. Nobody has ever been stopped at a door for wearing them, which is the whole appeal.</p>"
+      "description": "<p>Mid-blue, straight leg, the same cut Kettle has sold since before the war. No bouncer has ever turned anyone away for wearing them. No one has ever remembered them either.</p>"
     },
     {
       "key": "pullover-hoodie",
@@ -368,7 +368,7 @@
       "formality": 1,
       "fit": "loose",
       "material": "knit",
-      "description": "<p>Grey, heavy, a pocket in front and a hood that actually covers your head. Sold by the bale at every market stall. Nobody remembers the label because there never was one.</p>"
+      "description": "<p>Heavy grey fleece, a front pocket and a hood that actually covers your head. Market stalls sell them off a pile, three for twenty-five if you haggle.</p>"
     },
     {
       "key": "court-sneakers",
@@ -386,7 +386,7 @@
         "cool": 1
       },
       "formality": 1,
-      "description": "<p>Clean white low-tops that stay clean for about a block. Kettle sells a whitening pen at the till for a reason.</p>"
+      "description": "<p>White low-tops that look great until the first puddle. There's a whitening pen at the till, and Kettle makes more on the pens than the shoes.</p>"
     },
     {
       "key": "crew-socks",
@@ -405,7 +405,7 @@
       "formality": 1,
       "pattern": "stripes",
       "material": "knit",
-      "description": "<p>Five pairs, white with a red stripe. Four will be lost to the laundry within the month, and nobody has ever found out where they go.</p>"
+      "description": "<p>Five pairs, white with a red stripe. By the end of the month you'll have seven odd ones and no idea how that's possible.</p>"
     },
     {
       "key": "knit-beanie",
@@ -423,7 +423,7 @@
       },
       "formality": 1,
       "material": "knit",
-      "description": "<p>A ribbed cuff beanie in dark green. Warm when it's cold, and good cover on days you didn't do your hair.</p>"
+      "description": "<p>Dark green, ribbed, turned up at the cuff. Keeps your ears warm and hides the haircut your cousin gave you.</p>"
     },
     {
       "key": "canvas-tote",
@@ -441,7 +441,7 @@
         "cute": 1
       },
       "formality": 1,
-      "description": "<p>A free-with-purchase tote that now costs ten eddies. It holds groceries, a deck and a change of shirt, and advertises Kettle the whole way home.</p>"
+      "description": "<p>It used to come free when you spent fifty. Now it costs ten and still has the logo on, so you're paying to advertise them. Holds a week of groceries, or a deck and a spare shirt.</p>"
     },
     {
       "key": "basic-smartwatch",
@@ -459,7 +459,7 @@
       },
       "formality": 1,
       "material": "smart",
-      "description": "<p>Tells the time, counts your steps and pings when the rent is due. The battery lasts two days; the ads on the lock screen last forever.</p>"
+      "description": "<p>Tells the time, counts your steps and reminds you the rent is due. Turning off the lock-screen ads is nine eddies a month.</p>"
     },
     {
       "key": "clear-frames",
@@ -477,7 +477,7 @@
         "sharp": 1
       },
       "formality": 2,
-      "description": "<p>Clear acetate frames with plain lenses, for people who don't need glasses and want to look like they read. Prescription lenses cost extra and take two weeks.</p>"
+      "description": "<p>Clear frames with plain glass in them, for people who don't need glasses but want to look like they read. Real lenses take two weeks.</p>"
     },
     {
       "key": "chinos",
@@ -496,7 +496,7 @@
       },
       "formality": 2,
       "fit": "slim",
-      "description": "<p>Khaki chinos with a crease that lasts until lunch. Good enough for an interview, and good enough for the job you get instead.</p>"
+      "description": "<p>Khaki, with a crease that's gone by lunch. Fine for a job interview, and fine for the other job you take when that one says no.</p>"
     },
     {
       "key": "puffer-vest",
@@ -514,7 +514,7 @@
       },
       "formality": 1,
       "material": "ripstop",
-      "description": "<p>A quilted vest that keeps your core warm and leaves your arms free. The stuffing is recycled from something; the tag won't say what.</p>"
+      "description": "<p>Keeps your middle warm and your arms free. The filling is recycled from something, and the tag goes quiet when you ask what.</p>"
     },
     {
       "key": "track-jacket",
@@ -533,7 +533,7 @@
       },
       "formality": 1,
       "pattern": "stripes",
-      "description": "<p>Three stripes down each sleeve, because Kettle is legally allowed one more than last year. Zips to the chin for when the gym is cold or the landlord is at the door.</p>"
+      "description": "<p>Four stripes down each sleeve, one more than the lawyers would allow. Zip it to the chin when the gym is cold or the landlord knocks.</p>"
     },
     {
       "key": "joggers",
@@ -553,7 +553,7 @@
       "formality": 1,
       "fit": "loose",
       "material": "knit",
-      "description": "<p>Soft, cuffed and acceptable in public as long as nobody looks closely. Half the city wears them under the desk at work.</p>"
+      "description": "<p>Soft cuffed joggers you can nearly get away with in public. Half of any office is wearing them under the desk.</p>"
     },
     {
       "key": "racerback-top",
@@ -571,7 +571,7 @@
       },
       "formality": 1,
       "fit": "skinTight",
-      "description": "<p>A compression top with a racerback and a hidden key pocket. It holds up through a run, a fight or a long night of dancing.</p>"
+      "description": "<p>Compression top, racerback, and a little zip pocket for a key or a credchip. It stays where you put it through a run, a fight or a long night out.</p>"
     },
     {
       "key": "bike-shorts",
@@ -590,7 +590,7 @@
       "formality": 1,
       "fit": "skinTight",
       "material": "reflective",
-      "description": "<p>Black, knee-length, with a reflective strip down each side so the delivery drones see you. Probably.</p>"
+      "description": "<p>Knee-length black shorts with a reflective stripe down each leg. The delivery drones are supposed to see it.</p>"
     },
     {
       "key": "pool-slides",
@@ -607,7 +607,7 @@
         "cute": 1
       },
       "formality": 1,
-      "description": "<p>Moulded foam slides for the pool, the shower or a lazy shuffle to the corner store. Wear them with socks and somebody will say something.</p>"
+      "description": "<p>Foam slides for the pool, the shower or the walk to the corner store. Wear them with socks and expect comments.</p>"
     },
     {
       "key": "runners",
@@ -626,7 +626,7 @@
       },
       "formality": 1,
       "material": "mesh",
-      "description": "<p>Mesh trainers with a foam sole that makes running feel slightly less like punishment. Kettle says an AI designed the tread. It does look like it.</p>"
+      "description": "<p>Mesh trainers with a foam sole that makes running hurt slightly less. Kettle says an AI designed the tread. You can tell.</p>"
     },
     {
       "key": "sports-cap",
@@ -643,7 +643,7 @@
         "cool": 1
       },
       "formality": 1,
-      "description": "<p>A curved-brim cap with the logo of a team that folded decades ago. Nobody remembers the team, but the cap is still everywhere.</p>"
+      "description": "<p>The logo belongs to a team that folded before you were born. Nobody remembers the team. Everybody owns the cap.</p>"
     },
     {
       "key": "sweatbands",
@@ -662,7 +662,7 @@
       "formality": 1,
       "pattern": "stripes",
       "material": "knit",
-      "description": "<p>A matching wrist-and-head set in terry cloth. Retro, useful, and exactly what an aerobics instructor wore in an ad forty years ago.</p>"
+      "description": "<p>Terry-cloth wristband and headband, straight out of a forty-year-old workout braindance. They do actually work.</p>"
     },
     {
       "key": "gym-duffel",
@@ -679,7 +679,7 @@
         "rugged": 1
       },
       "formality": 1,
-      "description": "<p>A big zip bag with a separate pocket for wet things and a smell no amount of washing removes. Holds a change of clothes or a broken-down rifle, no questions asked.</p>"
+      "description": "<p>A big zip bag with a separate pocket for wet things and a smell that won't wash out. Fits gym kit, or a rifle broken down, and nobody at the gym asks.</p>"
     },
     {
       "key": "wireless-headphones",
@@ -697,7 +697,7 @@
       },
       "formality": 1,
       "material": "smart",
-      "description": "<p>Over-ear cans with noise cancelling good enough to drown out the trains. Round your neck, you look busy; on your ears, you are.</p>"
+      "description": "<p>Noise cancelling good enough to kill the train. Round your neck they say you're busy. Over your ears they say go away.</p>"
     },
     {
       "key": "zip-hoodie",
@@ -717,7 +717,7 @@
       "formality": 1,
       "fit": "loose",
       "material": "knit",
-      "description": "<p>A soft zip hoodie with thumb holes, made for sofas and long nights in. The zip is plastic and the hood strings went missing in the first wash.</p>"
+      "description": "<p>Soft, zip-up, thumbholes, made for the couch. The drawstrings vanish in the first wash. Every single time.</p>"
     },
     {
       "key": "muscle-tank",
@@ -735,7 +735,7 @@
       },
       "formality": 1,
       "fit": "loose",
-      "description": "<p>Cut-off sleeves and deep armholes. For the gym, the heat, or showing off chrome you paid good money for.</p>"
+      "description": "<p>Sleeves cut off, armholes down to the ribs. For the gym, a heatwave, or showing off the chrome you're still paying off.</p>"
     },
     {
       "key": "office-blazer",
@@ -754,7 +754,7 @@
       },
       "formality": 3,
       "fit": "tailored",
-      "description": "<p>A charcoal blazer cut for desk jobs and long rides, with a stretch panel in the back so you can reach the overhead rail. From across a room it passes for a suit.</p>"
+      "description": "<p>Charcoal, with a stretch panel across the back so you can hold the rail on the train. Across a room it passes for a suit. Up close it passes for Halfshift.</p>"
     },
     {
       "key": "button-down",
@@ -772,7 +772,7 @@
       },
       "formality": 3,
       "fit": "slim",
-      "description": "<p>Pale blue, button-down collar, and a pocket for a pen nobody uses. Iron it every morning or live with the consequences.</p>"
+      "description": "<p>Pale blue with a pocket for a pen. Iron it every morning, or don't, and let the whole floor know.</p>"
     },
     {
       "key": "office-slacks",
@@ -791,7 +791,7 @@
       },
       "formality": 3,
       "fit": "tailored",
-      "description": "<p>Wool-blend trousers with a hidden phone pocket at the waist and a crease that holds. Halfshift tests them on sixteen-hour shifts; the knees still give out first.</p>"
+      "description": "<p>Wool-blend trousers with a phone pocket hidden in the waistband. Halfshift tests them on sixteen-hour shifts. The knees go first, same as the people.</p>"
     },
     {
       "key": "pencil-skirt",
@@ -810,7 +810,7 @@
       },
       "formality": 3,
       "fit": "slim",
-      "description": "<p>A knee-length black pencil skirt with a back slit wide enough to run for a train. Standard office issue from the corporate tower to the strip-mall dentist.</p>"
+      "description": "<p>Black, knee-length, with a slit at the back just wide enough to run for a train. Worn in every corp tower and every strip-mall dentist's in the city.</p>"
     },
     {
       "key": "office-oxfords",
@@ -828,7 +828,7 @@
       },
       "formality": 3,
       "material": "leather",
-      "description": "<p>Polished brown lace-ups with rubber soles that don't squeak on lobby marble. The leather is real; the shine comes from a can.</p>"
+      "description": "<p>Brown lace-ups with rubber soles that don't squeak across a lobby. The leather's real. The shine comes from a can.</p>"
     },
     {
       "key": "skinny-tie",
@@ -847,7 +847,7 @@
       "formality": 3,
       "pattern": "stripes",
       "material": "silk",
-      "description": "<p>A narrow burgundy tie, clip-on for everyone who never learned the knot. Nobody can tell from more than a metre away.</p>"
+      "description": "<p>Narrow, burgundy, and it clips on, for everyone who never learned the knot. Nobody can tell unless they grab it, and then you have bigger problems.</p>"
     },
     {
       "key": "briefcase",
@@ -866,7 +866,7 @@
       },
       "formality": 3,
       "material": "leather",
-      "description": "<p>A hard-sided case with a combination lock, a slot for a deck and a padded sleeve for anything else. It says you have a meeting, even when you don't.</p>"
+      "description": "<p>Hard shell, combination lock, a slot for a deck and a padded sleeve for whatever else. Carry it and you look like you're on your way to a meeting, which gets you through more doors than a gun does.</p>"
     },
     {
       "key": "commuter-trench",
@@ -884,7 +884,7 @@
       },
       "formality": 3,
       "fit": "tailored",
-      "description": "<p>A belted beige trench that keeps acid rain off a suit. The lining is printed with a knock-off designer check; flash it and nobody looks twice.</p>"
+      "description": "<p>A belted beige trench that keeps the acid rain off a suit. The lining is a knock-off designer check, so keep it buttoned around anyone who knows the real one.</p>"
     },
     {
       "key": "dress-watch",
@@ -903,7 +903,7 @@
       },
       "formality": 3,
       "material": "chrome",
-      "description": "<p>A plain steel watch with a black face and real hands. In a city of smartwatches, a dumb one says you don't need to be reachable.</p>"
+      "description": "<p>Plain steel, black face, actual hands. No notifications, no ads and no way for anyone to reach you, which is why people who can afford better wear it.</p>"
     },
     {
       "key": "corporate-lanyard",
@@ -920,7 +920,7 @@
         "sharp": 1
       },
       "formality": 3,
-      "description": "<p>A blank ID card on a blue lanyard. Clip it on and walk briskly: guards wave through anyone who looks late for a meeting.</p>"
+      "description": "<p>A blank ID card on a blue lanyard. Clip it on, walk fast, look annoyed, and most guards wave you through. It doesn't open a single door.</p>"
     },
     {
       "key": "silk-look-blouse",
@@ -938,7 +938,7 @@
       },
       "formality": 3,
       "material": "silk",
-      "description": "<p>A cream blouse in a synthetic that drapes like silk and washes like plastic. Pin a brooch at the collar and it passes for corporate.</p>"
+      "description": "<p>Cream, drapes like silk, washes like plastic, because it is plastic. Pin something at the collar and you'll pass in most offices.</p>"
     },
     {
       "key": "office-cardigan",
@@ -956,7 +956,7 @@
       },
       "formality": 2,
       "material": "knit",
-      "description": "<p>A thin grey cardigan for the air-conditioning on the fortieth floor. It lives on the back of a desk chair until somebody steals it.</p>"
+      "description": "<p>Thin, grey, for the air conditioning on the fortieth floor. It lives on the back of a chair until somebody takes it home.</p>"
     },
     {
       "key": "statement-shades",
@@ -974,7 +974,7 @@
         "elegant": 1
       },
       "formality": 3,
-      "description": "<p>Huge black frames with gold hinges, a fair copy of a runway pair that cost forty times as much. Wear them at night and people assume you're someone.</p>"
+      "description": "<p>Huge black frames with gold hinges, copied off a runway pair that cost forty times as much. Wear them at night and people start guessing who you are.</p>"
     },
     {
       "key": "satin-slip-dress",
@@ -994,7 +994,7 @@
       "formality": 3,
       "fit": "slim",
       "material": "silk",
-      "description": "<p>A bias-cut slip dress in deep violet satin. It moves when you do and photographs well under club lights.</p>"
+      "description": "<p>Violet satin cut on the bias. It moves when you move and comes out well in every photo taken under club lights, which is most photos.</p>"
     },
     {
       "key": "bodycon-dress",
@@ -1012,7 +1012,7 @@
       },
       "formality": 3,
       "fit": "skinTight",
-      "description": "<p>A stretch-knit dress that hugs everything and forgives nothing. Club doors open a little faster for it.</p>"
+      "description": "<p>Stretch knit that holds on tight everywhere. The bouncer lifts the rope a little quicker.</p>"
     },
     {
       "key": "patent-boots",
@@ -1031,7 +1031,7 @@
       },
       "formality": 3,
       "material": "latex",
-      "description": "<p>Black patent ankle boots on a block heel you can actually walk in. Mostly.</p>"
+      "description": "<p>Black patent ankle boots on a block heel you can walk in for most of the night. The last hour is between you and your feet.</p>"
     },
     {
       "key": "faux-fur-crop",
@@ -1049,7 +1049,7 @@
       },
       "formality": 3,
       "material": "fur",
-      "description": "<p>A cropped jacket in blush synthetic fur that stops just above the waist. Warm on top, cold everywhere else, and worth it.</p>"
+      "description": "<p>Blush-pink fake fur that stops just above the waist. Your top half is warm. Your bottom half will have to cope.</p>"
     },
     {
       "key": "chain-clutch",
@@ -1067,7 +1067,7 @@
       },
       "formality": 3,
       "material": "leather",
-      "description": "<p>A small structured clutch on a gold chain strap. It holds lipstick, a credchip and a small pistol, in that order of importance.</p>"
+      "description": "<p>A little clutch on a gold chain. Room for lipstick, a credchip and a holdout pistol, if you leave the lipstick at home.</p>"
     },
     {
       "key": "big-hoops",
@@ -1085,7 +1085,7 @@
       },
       "formality": 3,
       "material": "chrome",
-      "description": "<p>Hoops big enough to put a fist through. The plating rubs off in a month; the attitude lasts.</p>"
+      "description": "<p>Gold-tone hoops you could put a fist through. The gold rubs off in a month and leaves green rings. Wear them anyway.</p>"
     },
     {
       "key": "velvet-choker",
@@ -1102,7 +1102,7 @@
         "sexy": 1
       },
       "formality": 2,
-      "description": "<p>A thin black velvet band with a small silver charm at the throat. Cheap, timeless, and not as innocent as it looks.</p>"
+      "description": "<p>A thin black velvet band with a silver charm at the throat. Cheap, never out of style, and just wide enough to cover a neural port.</p>"
     },
     {
       "key": "wide-leg-trousers",
@@ -1120,7 +1120,7 @@
       },
       "formality": 3,
       "fit": "loose",
-      "description": "<p>High-waisted cream trousers so wide they swish. They need a long stride and somebody else to do the dry cleaning.</p>"
+      "description": "<p>High-waisted cream trousers wide enough to swish when you walk. You need long legs and someone else paying for the dry cleaning.</p>"
     },
     {
       "key": "opera-gloves",
@@ -1139,7 +1139,7 @@
       "formality": 4,
       "fit": "skinTight",
       "material": "silk",
-      "description": "<p>Elbow-length black satin gloves. They hide fingerprints and chrome knuckles, and turn any outfit into an evening.</p>"
+      "description": "<p>Black satin up to the elbow. Instant evening wear, and nobody sees your chrome knuckles or leaves your prints.</p>"
     },
     {
       "key": "platform-heels",
@@ -1157,7 +1157,7 @@
         "sexy": 1
       },
       "formality": 3,
-      "description": "<p>Ten centimetres of hot-pink platform. You'll be taller than the bouncer, and you'll want to sit down by midnight.</p>"
+      "description": "<p>Hot pink, ten centimetres of platform. You'll be eye to eye with the bouncer and begging for a chair by midnight.</p>"
     },
     {
       "key": "printed-silk-scarf",
@@ -1176,7 +1176,7 @@
       "formality": 3,
       "pattern": "floral",
       "material": "silk",
-      "description": "<p>A square scarf in a gilded floral print. Wear it at the neck, in the hair or knotted to a bag strap, the way everyone did last season.</p>"
+      "description": "<p>Square, silk, a gold floral print. Round your neck, in your hair or tied to a bag strap. Last season everyone did all three.</p>"
     },
     {
       "key": "haori-jacket",
@@ -1197,7 +1197,7 @@
       "fit": "loose",
       "pattern": "floral",
       "material": "silk",
-      "description": "<p>A short kimono-cut jacket printed with red cranes, worn open over a tee. Night-market stalls sell them by the rack; the good ones have hand-sewn hems.</p>"
+      "description": "<p>A short kimono-cut jacket printed with red cranes, worn open over a tee. Night markets sell them by the rack. Check the hem: the good ones are sewn by hand.</p>"
     },
     {
       "key": "mascot-tee",
@@ -1216,7 +1216,7 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "description": "<p>An oversized tee with a pastel cartoon cat holding a knife. The cat has a name, its own show and a fan club that will fight you.</p>",
+      "description": "<p>An oversized tee with a pastel cartoon cat holding a knife. The cat has a name, its own show and fans who will fight you about it.</p>",
       "print": "cat"
     },
     {
@@ -1235,7 +1235,7 @@
       },
       "formality": 1,
       "pattern": "plaid",
-      "description": "<p>A navy plaid skirt in a school-uniform cut, from a school that never existed. Wear it with thigh-highs and platforms, or with anything.</p>"
+      "description": "<p>Navy plaid in a school-uniform cut, from a school that doesn't exist. Goes with thigh-highs and platforms, or with whatever's clean.</p>"
     },
     {
       "key": "thigh-highs",
@@ -1255,7 +1255,7 @@
       "formality": 1,
       "pattern": "stripes",
       "material": "knit",
-      "description": "<p>White over-the-knee socks with a pink stripe at the top. They slide down by the end of the night, every night.</p>"
+      "description": "<p>White, over the knee, pink stripe at the top. By midnight they're round your ankles. Every time.</p>"
     },
     {
       "key": "platform-sneakers",
@@ -1273,7 +1273,7 @@
         "flashy": 1
       },
       "formality": 1,
-      "description": "<p>Chunky white sneakers on a five-centimetre platform, with pastel panels. Tall, bright and hard to run in.</p>"
+      "description": "<p>Chunky white trainers on a five-centimetre sole, with pastel panels. You'll be taller and brighter, and you won't be outrunning anybody.</p>"
     },
     {
       "key": "hair-clips",
@@ -1290,7 +1290,7 @@
         "cute": 2
       },
       "formality": 1,
-      "description": "<p>A dozen plastic clips shaped like stars, hearts and tiny skulls. Pin them all in at once for the full effect.</p>"
+      "description": "<p>A dozen plastic clips: stars, hearts and tiny skulls. Wearing just one is not how this works.</p>"
     },
     {
       "key": "cat-ear-headphones",
@@ -1308,7 +1308,7 @@
       },
       "formality": 1,
       "material": "smart",
-      "description": "<p>Over-ear headphones with glowing cat ears that pulse to the beat. The volume is limited by law. The ears aren't.</p>"
+      "description": "<p>Headphones with glowing cat ears that pulse to the beat. The volume has a legal limit. The brightness doesn't.</p>"
     },
     {
       "key": "phone-charm",
@@ -1325,7 +1325,7 @@
         "cute": 2
       },
       "formality": 1,
-      "description": "<p>A beaded strap of tiny charms (a dumpling, a lucky cat, a skull in a bow) that clips to a phone, a bag or a belt loop. Most people have three.</p>"
+      "description": "<p>A beaded strap of tiny charms, a dumpling, a lucky cat and a skull wearing a bow, for your phone, bag or belt loop. Nobody stops at one.</p>"
     },
     {
       "key": "fanged-mask",
@@ -1343,7 +1343,7 @@
       },
       "formality": 1,
       "pattern": "graphic",
-      "description": "<p>A black cloth mask printed with a cartoon fanged grin. It filters the smog a bit, and hides your face from the cameras a bit more.</p>",
+      "description": "<p>A black cloth mask with a cartoon fanged grin on it. Filters a bit of the smog, and hides a bit of your face from the cameras.</p>",
       "print": "fangs"
     },
     {
@@ -1364,7 +1364,7 @@
       "formality": 2,
       "pattern": "graphic",
       "material": "silk",
-      "description": "<p>A reversible satin bomber with an embroidered tiger on one side and a dragon on the other. Pick which one you are tonight.</p>",
+      "description": "<p>Reversible satin: an embroidered tiger on one side, a dragon on the other. Pick who you're being tonight.</p>",
       "print": "dragon"
     },
     {
@@ -1384,7 +1384,7 @@
       },
       "formality": 2,
       "fit": "loose",
-      "description": "<p>Wide pleated trousers cut like a hakama, in black twill with an elastic waist. They swish like a swordsman's and wear like sweatpants.</p>"
+      "description": "<p>Wide pleated trousers cut like a hakama, black twill, elastic waist. They swish like a swordsman's and feel like sweatpants.</p>"
     },
     {
       "key": "heart-crop-top",
@@ -1402,7 +1402,7 @@
       },
       "formality": 1,
       "fit": "slim",
-      "description": "<p>A pastel-blue crop top with a tiny embroidered heart. It shows off a stomach, a tattoo or a cyberware port.</p>"
+      "description": "<p>Pastel blue with a tiny embroidered heart. Shows off a stomach, a tattoo or a cyberware port, whichever you've got.</p>"
     },
     {
       "key": "holo-windbreaker",
@@ -1421,7 +1421,7 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "holo",
-      "description": "<p>An iridescent shell that shifts from silver to violet to green as you pass under the neon. Smog washes off it. So does anonymity.</p>"
+      "description": "<p>An iridescent shell that goes silver, violet and green as you pass under the signs. Smog washes right off it. So does any chance of going unnoticed.</p>"
     },
     {
       "key": "led-sneakers",
@@ -1439,7 +1439,7 @@
       },
       "formality": 1,
       "material": "smart",
-      "description": "<p>High-tops with programmable LED soles that flash on every step. The default pattern is a strobe. The second pattern is worse.</p>"
+      "description": "<p>High-tops with LED soles that flash with every step. The default setting is strobe. The second setting is worse.</p>"
     },
     {
       "key": "chain-belt",
@@ -1458,7 +1458,7 @@
       },
       "formality": 1,
       "material": "chrome",
-      "description": "<p>A studded black belt with a loop of chrome chain swagged across the hip. It jingles, so everyone knows you're coming.</p>"
+      "description": "<p>Studded black leather with a loop of chrome chain across the hip. It jingles, so people hear you coming.</p>"
     },
     {
       "key": "neon-rim-shades",
@@ -1477,7 +1477,7 @@
       },
       "formality": 2,
       "material": "chrome",
-      "description": "<p>Wraparound mirrorshades with a thin glowing rim in acid green. Cheap, loud, and the first thing anyone notices about you.</p>"
+      "description": "<p>Wraparound mirrorshades with a glowing acid-green rim. Cheap and loud, and the first thing anyone remembers about you.</p>"
     },
     {
       "key": "vinyl-pants",
@@ -1497,7 +1497,7 @@
       "formality": 2,
       "fit": "skinTight",
       "material": "latex",
-      "description": "<p>Glossy black vinyl that squeaks when you sit and shines under every light. Hot in summer, and worse in a fight.</p>"
+      "description": "<p>Glossy black vinyl that squeaks every time you sit down. Hot in summer and no help at all in a fight.</p>"
     },
     {
       "key": "mesh-turtleneck",
@@ -1516,7 +1516,7 @@
       "formality": 2,
       "fit": "skinTight",
       "material": "mesh",
-      "description": "<p>A sheer black mesh turtleneck, worn alone if you're brave or under a jacket if you're not.</p>"
+      "description": "<p>Sheer black mesh up to the chin. On its own if you're brave, under a jacket if you're not.</p>"
     },
     {
       "key": "link-chain",
@@ -1534,7 +1534,7 @@
       },
       "formality": 2,
       "material": "chrome",
-      "description": "<p>A thick link chain that could moor a boat. The plating is thin; the swagger isn't.</p>"
+      "description": "<p>A gold-plated link chain thick enough to tie up a boat. The plating is thin. Wear it like it isn't.</p>"
     },
     {
       "key": "stacking-rings",
@@ -1552,7 +1552,7 @@
       },
       "formality": 2,
       "material": "chrome",
-      "description": "<p>Five chunky steel rings with coloured resin stones. Wear them all on one hand: they double as knuckles when it counts.</p>"
+      "description": "<p>Five chunky steel rings with coloured resin stones. Wear them on one hand and they work as knuckles, though the stones don't survive it.</p>"
     },
     {
       "key": "gloss-puffer",
@@ -1570,7 +1570,7 @@
       },
       "formality": 1,
       "fit": "oversized",
-      "description": "<p>A high-gloss orange puffer the size of a sleeping bag. Visible from orbit, and warm all the way down to your knees.</p>"
+      "description": "<p>Shiny orange and the size of a sleeping bag. They can see you from orbit, and your knees are warm.</p>"
     },
     {
       "key": "holo-brim-cap",
@@ -1589,7 +1589,7 @@
       },
       "formality": 1,
       "pattern": "holo",
-      "description": "<p>A black snapback with a holographic brim that throws rainbows on the ceiling. Wear it backwards and the rainbows run down your neck.</p>"
+      "description": "<p>A black snapback with a holographic brim that throws rainbows on the ceiling. Wear it backwards and they run down your neck.</p>"
     },
     {
       "key": "press-on-nails",
@@ -1607,7 +1607,7 @@
         "cute": 1
       },
       "formality": 2,
-      "description": "<p>Long coffin-shape press-ons in a neon gradient. Fifteen minutes to put on, two weeks until you lose one in a car door.</p>"
+      "description": "<p>Long coffin-shape press-ons in a neon fade. Fifteen minutes to put on. One goes in the first car door, the rest last about a week.</p>"
     },
     {
       "key": "reflective-belt-bag",
@@ -1625,7 +1625,7 @@
       },
       "formality": 1,
       "material": "reflective",
-      "description": "<p>A belt bag worn across the chest, where pickpockets can't reach it and everyone can see it. It flares white in headlights.</p>"
+      "description": "<p>A belt bag slung across the chest, where pickpockets can't get at it and everybody can see it. Headlights turn it bright white.</p>"
     },
     {
       "key": "second-life-cardigan",
@@ -1646,7 +1646,7 @@
       "formality": 1,
       "fit": "oversized",
       "material": "knit",
-      "description": "<p>A hand-knitted cardigan somebody's grandmother made for somebody else. Bin Nine darned the elbows in three colours and stitched a nine on the cuff.</p>"
+      "description": "<p>Somebody's grandmother knitted this for somebody else. Bin Nine darned the elbows in three different colours and stitched a nine on the cuff, which is how you know you overpaid.</p>"
     },
     {
       "key": "patchwork-maxi",
@@ -1666,7 +1666,7 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "floral",
-      "description": "<p>A floor-length skirt pieced together from at least six different dresses. Every panel has a story, and Bin Nine made most of them up.</p>"
+      "description": "<p>Floor-length, pieced together from at least six old dresses. Bin Nine will tell you a story about every panel. They make them up on the spot.</p>"
     },
     {
       "key": "woven-poncho",
@@ -1686,7 +1686,7 @@
       "fit": "loose",
       "pattern": "stripes",
       "material": "knit",
-      "description": "<p>A heavy striped poncho that works as a coat, a blanket and a curtain. It smells faintly of woodsmoke however often it's washed.</p>"
+      "description": "<p>A heavy striped poncho you can wear as a coat, sleep under or hang in a doorway. It smells of woodsmoke however often it's washed.</p>"
     },
     {
       "key": "felt-beret",
@@ -1703,7 +1703,7 @@
         "elegant": 1
       },
       "formality": 2,
-      "description": "<p>A wine-red felt beret, worn tilted. It says painter, poet or revolutionary, depending on how you hold your cigarette.</p>"
+      "description": "<p>Wine-red felt, worn tilted. Painter, poet or revolutionary, depending on how you hold your cigarette.</p>"
     },
     {
       "key": "leather-sandals",
@@ -1721,7 +1721,7 @@
       },
       "formality": 1,
       "material": "leather",
-      "description": "<p>Flat leather sandals with ankle straps, resoled with tyre rubber. They'll outlast you.</p>"
+      "description": "<p>Flat leather sandals with ankle straps, resoled with a cut-up tyre. They'll outlive you.</p>"
     },
     {
       "key": "brass-bangles",
@@ -1739,7 +1739,7 @@
       },
       "formality": 1,
       "material": "chrome",
-      "description": "<p>Seven thin brass bangles that clink with every gesture. Talk with your hands and they'll drown you out.</p>"
+      "description": "<p>Seven thin brass bangles. If you talk with your hands, they'll talk louder.</p>"
     },
     {
       "key": "fringed-shawl",
@@ -1759,7 +1759,7 @@
       "formality": 2,
       "pattern": "floral",
       "material": "knit",
-      "description": "<p>A big embroidered shawl with long fringes that catch on everything. Bin Nine found it in an eviction box and charged by the gram.</p>"
+      "description": "<p>A big embroidered shawl with a fringe that catches on every door handle. Bin Nine pulled it out of an eviction box and priced it by the gram.</p>"
     },
     {
       "key": "painters-smock",
@@ -1779,7 +1779,7 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "distressed",
-      "description": "<p>A loose linen smock spattered with paint by its last owner, who was apparently very bad at painting. Bin Nine calls it pre-loved art.</p>"
+      "description": "<p>Loose linen, covered in paint by its last owner, who was clearly bad at painting. Bin Nine's tag calls it pre-loved art.</p>"
     },
     {
       "key": "canvas-satchel",
@@ -1796,7 +1796,7 @@
         "rugged": 1
       },
       "formality": 1,
-      "description": "<p>A waxed canvas satchel with a leather flap and more pockets inside than out. Fits a sketchbook, a deck and lunch.</p>"
+      "description": "<p>Waxed canvas, a leather flap and more pockets inside than out. Sketchbook, deck and lunch, in that order if you're lying.</p>"
     },
     {
       "key": "bead-necklace",
@@ -1813,7 +1813,7 @@
         "cute": 1
       },
       "formality": 1,
-      "description": "<p>Long strings of glass and clay beads, knotted by hand at a market stall. The seller swears every bead came from a different country.</p>"
+      "description": "<p>Long strings of glass and clay beads, knotted at a market stall while you wait. The seller says every bead comes from a different country. Ask which.</p>"
     },
     {
       "key": "wire-glasses",
@@ -1830,7 +1830,7 @@
         "cute": 1
       },
       "formality": 2,
-      "description": "<p>Small round frames in brass wire. Plain glass, unless you pay extra, and nobody does.</p>"
+      "description": "<p>Small round frames in brass wire. Plain glass unless you pay extra, and nobody pays extra.</p>"
     },
     {
       "key": "kilo-pants",
@@ -1849,7 +1849,7 @@
       },
       "formality": 1,
       "fit": "loose",
-      "description": "<p>Loose drawstring pants sold by weight off the Bin Nine racks. This pair came in at four hundred grams, so ten eddies.</p>"
+      "description": "<p>Loose drawstring pants, sold by weight off the Bin Nine racks. This pair weighed in at four hundred grams, so ten eddies.</p>"
     },
     {
       "key": "kilo-coat",
@@ -1871,7 +1871,7 @@
       "pattern": "distressed",
       "material": "tweed",
       "condition": "worn",
-      "description": "<p>An overcoat sold by the kilo, heavy enough to cost fifty eddies. The lining is pieced from three other coats, and one pocket still holds a bus ticket from before the war.</p>"
+      "description": "<p>A heavy overcoat sold by the kilo, which is why it's fifty. The lining came from three other coats, and one pocket still has a pre-war bus ticket in it.</p>"
     },
     {
       "key": "moth-sweater",
@@ -1892,7 +1892,7 @@
       "pattern": "distressed",
       "material": "knit",
       "condition": "worn",
-      "description": "<p>A thick wool sweater with holes at the elbows and one more where the moths had dinner. Warm all the same.</p>"
+      "description": "<p>Thick wool with holes in both elbows and one more where the moths had a party. Still warm.</p>"
     },
     {
       "key": "fingerless-gloves",
@@ -1911,7 +1911,7 @@
       "formality": 1,
       "material": "knit",
       "condition": "worn",
-      "description": "<p>Knit gloves with the fingertips cut off, so you can work a deck, count change or light a fire.</p>"
+      "description": "<p>Knit gloves with the fingertips cut off, so you can work a deck, count change or light a fire in a can.</p>"
     },
     {
       "key": "long-knit-scarf",
@@ -1931,7 +1931,7 @@
       "formality": 1,
       "pattern": "stripes",
       "material": "knit",
-      "description": "<p>A two-metre striped scarf, wrapped three times and still trailing. Bin Nine stitched a nine near one end in case you lose it.</p>"
+      "description": "<p>Two metres of stripes. Wrap it three times and it still trails. Bin Nine stitched a nine near one end in case it gets away.</p>"
     },
     {
       "key": "earflap-hat",
@@ -1950,7 +1950,7 @@
       "formality": 1,
       "material": "knit",
       "condition": "worn",
-      "description": "<p>A knitted hat with earflaps and ties, pilled from years of use. Nobody looks good in it, and nobody wearing it cares.</p>"
+      "description": "<p>Knit, earflaps, ties under the chin, pilled from years of winters. Nobody looks good in it, and nobody wearing one cares.</p>"
     },
     {
       "key": "tiered-skirt",
@@ -1970,7 +1970,7 @@
       "fit": "loose",
       "pattern": "plaid",
       "condition": "worn",
-      "description": "<p>A tiered plaid skirt worn over leggings for warmth. It used to be a tablecloth, and still has the stain to prove it.</p>"
+      "description": "<p>Tiered plaid over leggings, for the warmth. It used to be a tablecloth, and it still has the gravy stain.</p>"
     },
     {
       "key": "resoled-boots",
@@ -1991,7 +1991,7 @@
       "formality": 1,
       "material": "leather",
       "condition": "worn",
-      "description": "<p>Old leather work boots, resoled twice and laced with mismatched cord. Bin Nine guarantees them for one more winter.</p>"
+      "description": "<p>Old leather work boots, resoled twice and laced with two different cords. Bin Nine guarantees them for one more winter and not a day longer.</p>"
     },
     {
       "key": "check-shopper",
@@ -2009,7 +2009,7 @@
       },
       "formality": 1,
       "pattern": "plaid",
-      "description": "<p>A woven plastic carryall in blue-and-white check, big enough to move house in. Unbreakable, and seen everywhere.</p>"
+      "description": "<p>Blue-and-white checked plastic, big enough to move house with. It won't tear, and it's in every corner of the city.</p>"
     },
     {
       "key": "thermal-leggings",
@@ -2029,7 +2029,7 @@
       "fit": "skinTight",
       "material": "knit",
       "condition": "worn",
-      "description": "<p>Grey thermal leggings worn under everything from October to April. Holes at the knees; nobody sees them.</p>"
+      "description": "<p>Grey thermals worn under everything from October to April. The knees went years ago. Nobody sees them.</p>"
     },
     {
       "key": "paste-brooch",
@@ -2048,7 +2048,7 @@
         "scrappy": 1
       },
       "formality": 1,
-      "description": "<p>A paste-jewel brooch missing two stones, from a jewellery box nobody came back for. Pinned to a ragged coat, it's the classiest thing in the room.</p>"
+      "description": "<p>Fake jewels, two missing, from a jewellery box nobody came back for. Pin it on a ragged coat and it's the classiest thing in the room.</p>"
     },
     {
       "key": "patched-denim",
@@ -2070,7 +2070,7 @@
       "pattern": "distressed",
       "material": "denim",
       "condition": "worn",
-      "description": "<p>A faded jean jacket with patches over the patches. Bin Nine found it this way and only added the nine.</p>"
+      "description": "<p>A faded jean jacket with patches on the patches. It came to Bin Nine like this. They only added the nine.</p>"
     },
     {
       "key": "taped-glasses",
@@ -2088,7 +2088,7 @@
       },
       "formality": 1,
       "condition": "damaged",
-      "description": "<p>Plastic reading glasses with a cracked lens held in with tape. They still work for small print and long stares.</p>"
+      "description": "<p>Plastic readers with one lens cracked and taped in. Fine for small print, better for a long look over the top of them.</p>"
     },
     {
       "key": "colour-bandana",
@@ -2106,7 +2106,7 @@
         "rebel": 1
       },
       "formality": 2,
-      "description": "<p>A square bandana in solid red, the cheapest way to say who you run with. Wear it on the wrong block and it says it very loudly.</p>"
+      "description": "<p>A square of solid red, the cheapest way to say who you run with. Wear it on the wrong block and it says it loudly.</p>"
     },
     {
       "key": "crew-varsity",
@@ -2125,7 +2125,7 @@
       },
       "formality": 2,
       "material": "leather",
-      "description": "<p>A wool-and-leather varsity jacket with blank chenille patches, ready for your crew's letters. Sewing them on is a promise.</p>"
+      "description": "<p>Wool body, leather sleeves, and blank chenille patches waiting for your crew's letters. Sewing them on is a promise you don't get to take back.</p>"
     },
     {
       "key": "numbered-jersey",
@@ -2144,7 +2144,7 @@
       "formality": 2,
       "fit": "oversized",
       "pattern": "stripes",
-      "description": "<p>An oversized sports jersey with a number that means something to the people who need to know. To everyone else it's just 13.</p>"
+      "description": "<p>An oversized jersey with a number that means something to the people who need to know. Everyone else just sees 13.</p>"
     },
     {
       "key": "low-cargos",
@@ -2164,7 +2164,7 @@
       "formality": 1,
       "fit": "loose",
       "material": "ripstop",
-      "description": "<p>Halfshift work cargos, two sizes too big and worn low. Six pockets, and the cops know about four of them.</p>"
+      "description": "<p>Halfshift work cargos, two sizes up and worn low. Six pockets. The cops know about four.</p>"
     },
     {
       "key": "steel-toe-hightops",
@@ -2181,7 +2181,7 @@
         "menacing": 1
       },
       "formality": 2,
-      "description": "<p>Black high-top sneakers with a steel toe hidden under the canvas. They look like basketball shoes until they kick you.</p>"
+      "description": "<p>Black canvas high-tops with a steel toe hidden inside. They look like basketball shoes right up until they hit you.</p>"
     },
     {
       "key": "wallet-chain",
@@ -2199,7 +2199,7 @@
       },
       "formality": 2,
       "material": "chrome",
-      "description": "<p>A chrome chain from belt loop to back pocket. It keeps your wallet, and tells the world you have something worth keeping.</p>"
+      "description": "<p>Chrome chain from belt loop to back pocket. It keeps your wallet on you, and tells everyone there's something in it.</p>"
     },
     {
       "key": "teeth-respirator",
@@ -2217,7 +2217,7 @@
       },
       "formality": 2,
       "pattern": "graphic",
-      "description": "<p>A half-face filter mask with a jaw of teeth painted across it. Good against smog, and good for making people cross the street.</p>",
+      "description": "<p>A half-face filter mask with a jaw full of teeth painted across it. Good against smog, better for making people cross the street.</p>",
       "print": "fangs"
     },
     {
@@ -2238,7 +2238,7 @@
       "formality": 2,
       "fit": "oversized",
       "material": "knit",
-      "description": "<p>A red hoodie with a bare panel across the back for a crew's mark. Spray it yourself, or leave it blank and let people wonder.</p>",
+      "description": "<p>A red hoodie with an empty box printed on the back for a crew's mark. Spray yours in, or leave it blank and let people wonder.</p>",
       "print": "logoBox"
     },
     {
@@ -2257,7 +2257,7 @@
       },
       "formality": 2,
       "material": "chrome",
-      "description": "<p>A four-finger ring that spells a word across the knuckles. Pick the word carefully; you'll be saying it a lot.</p>"
+      "description": "<p>One ring across four fingers, spelling a word on your knuckles. Choose the word carefully. People will be reading it up close.</p>"
     },
     {
       "key": "dog-tags",
@@ -2275,7 +2275,7 @@
       },
       "formality": 2,
       "material": "chrome",
-      "description": "<p>Two stamped steel tags on a ball chain. Real ones belonged to a soldier; these give a name, a crew and a blood type, just in case.</p>"
+      "description": "<p>Two stamped steel tags on a ball chain: name, crew, blood type. Trauma Team won't read them, but the ripperdoc might.</p>"
     },
     {
       "key": "crew-patch",
@@ -2292,7 +2292,7 @@
         "rebel": 1
       },
       "formality": 2,
-      "description": "<p>An embroidered blank, ready for a crew's symbol, in a dozen colours. Iron it on, sew it on, earn it.</p>"
+      "description": "<p>A blank embroidered patch, in a dozen colours, waiting for a crew's mark. Iron it on, sew it on, earn it.</p>"
     },
     {
       "key": "mesh-shorts",
@@ -2311,7 +2311,7 @@
       "formality": 1,
       "fit": "loose",
       "material": "mesh",
-      "description": "<p>Long mesh shorts in team colours, worn over leggings in winter and over nothing in summer.</p>"
+      "description": "<p>Long mesh shorts in team colours, over leggings in winter and over nothing in summer.</p>"
     },
     {
       "key": "graveyard-jacket",
@@ -2330,7 +2330,7 @@
       },
       "formality": 2,
       "material": "ripstop",
-      "description": "<p>Halfshift's best seller: a canvas work jacket with a reflective band across the shoulders and eleven pockets. Built for the shift after the shift, and the one after that.</p>"
+      "description": "<p>Halfshift's best seller: canvas, a reflective band across the shoulders and eleven pockets. Made for the shift after the shift, and the one after that.</p>"
     },
     {
       "key": "double-knee-pants",
@@ -2349,7 +2349,7 @@
       },
       "formality": 1,
       "material": "ripstop",
-      "description": "<p>Heavy canvas work pants with doubled knees and a hammer loop nobody uses for a hammer. Wear them in, not out.</p>"
+      "description": "<p>Heavy canvas with doubled knees and a hammer loop nobody uses for a hammer. A year to break in, ten to wear out.</p>"
     },
     {
       "key": "hi-vis-vest",
@@ -2369,7 +2369,7 @@
       "formality": 1,
       "pattern": "hazard",
       "material": "reflective",
-      "description": "<p>A hi-vis vest with reflective strips. Wear it and you can walk into almost any building site, warehouse or crash scene without a question.</p>"
+      "description": "<p>Orange with reflective stripes. Put it on and you can walk into almost any building site, warehouse or crash scene. Nobody stops a hi-vis vest.</p>"
     },
     {
       "key": "road-leather",
@@ -2389,7 +2389,7 @@
       "formality": 2,
       "material": "leather",
       "condition": "worn",
-      "description": "<p>A heavy cowhide riding jacket with zipped vents and a scuffed shoulder from somebody else's crash. Patched, oiled and good for a thousand more kilometres.</p>"
+      "description": "<p>Heavy cowhide with zipped vents and a scuffed shoulder from somebody else's crash. Patched, oiled, and good for another hundred thousand kilometres.</p>"
     },
     {
       "key": "waxed-duster",
@@ -2407,7 +2407,7 @@
       },
       "formality": 2,
       "fit": "loose",
-      "description": "<p>A long waxed duster with a split back for riding. It keeps off rain, dust and most opinions.</p>"
+      "description": "<p>A long waxed coat split up the back for riding. It keeps off rain and dust, and most of the looks you'll get in town.</p>"
     },
     {
       "key": "riding-goggles",
@@ -2425,7 +2425,7 @@
       },
       "formality": 1,
       "material": "leather",
-      "description": "<p>Leather-strapped goggles with tinted lenses for the open road. Push them up on your forehead in town so everyone knows you've been out there.</p>"
+      "description": "<p>Leather strap, tinted lenses. In town you wear them pushed up on your forehead, so everyone knows you've been out there.</p>"
     },
     {
       "key": "desert-scarf",
@@ -2443,7 +2443,7 @@
       },
       "formality": 1,
       "pattern": "stripes",
-      "description": "<p>A cotton scarf in sand and red that wraps over face and head when the dust kicks up. In town it hangs loose around the neck.</p>"
+      "description": "<p>Sand and red cotton that wraps over your face when the dust comes up. In town it just hangs round your neck, looking like it's been somewhere.</p>"
     },
     {
       "key": "riding-boots",
@@ -2462,7 +2462,7 @@
       },
       "formality": 2,
       "material": "leather",
-      "description": "<p>Tall leather boots with a slanted heel and scuffs from a hundred stirrups and footpegs. They look right on a bike and wrong almost everywhere else.</p>"
+      "description": "<p>Tall leather boots with a slanted heel, scuffed by a hundred footpegs. They look right on a bike and wrong nearly everywhere else.</p>"
     },
     {
       "key": "tool-belt",
@@ -2481,7 +2481,7 @@
       },
       "formality": 1,
       "material": "leather",
-      "description": "<p>A leather belt with loops and pouches for a multitool, a torch and a roll of tape. Halfshift throws in the tape.</p>"
+      "description": "<p>Leather, with loops and pouches for a multitool, a torch and a roll of tape. Halfshift throws in the tape, because you'll need it.</p>"
     },
     {
       "key": "work-gloves",
@@ -2500,7 +2500,7 @@
       },
       "formality": 1,
       "material": "leather",
-      "description": "<p>Split-leather gloves with a grip palm. They've handled engines, crates and at least one argument.</p>"
+      "description": "<p>Split leather with a grippy palm. They've handled engines, crates and at least one argument.</p>"
     },
     {
       "key": "rolltop-pack",
@@ -2518,7 +2518,7 @@
       },
       "formality": 1,
       "material": "ripstop",
-      "description": "<p>A waterproof rolltop pack that seals against rain and river crossings. Strap a bedroll underneath and it's a home.</p>"
+      "description": "<p>A waterproof rolltop that keeps out rain and river crossings. Strap a bedroll underneath and it's most of a home.</p>"
     },
     {
       "key": "flannel-overshirt",
@@ -2537,7 +2537,7 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "plaid",
-      "description": "<p>A heavy red check flannel worn open over a tee. It's been a shirt, a jacket, a pillow and a tourniquet.</p>"
+      "description": "<p>Heavy red check worn open over a tee. It's been a shirt, a jacket, a pillow and once a tourniquet.</p>"
     },
     {
       "key": "tee-dead-channel-choir",
@@ -2557,7 +2557,7 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "description": "<p>Industrial gospel: forty singers, one broken TV transmitter, and a sound like a cathedral being dragged down a street. The shirt is a test card with the choir's faces burned into it. Back print: the dates of a tour nobody finished.</p>",
+      "description": "<p>Forty singers and a broken TV transmitter, and it sounds like a cathedral being dragged down the street. The front is a test card with the choir's faces burned into it.</p>",
       "print": "tv"
     },
     {
@@ -2578,7 +2578,7 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "description": "<p>Night-market pop-punk with a brass section and a lead singer who plays a toy keyboard taped to her guitar. The shirt is a burning paper lantern with a smiley face. Fans buy two: one to wear, one to set on fire at the encore.</p>",
+      "description": "<p>Night-market pop-punk with a brass section and a singer who taped a toy keyboard to her guitar. A paper lantern on the front. Fans buy two: one to wear, one to burn at the encore.</p>",
       "print": "lantern"
     },
     {
@@ -2599,7 +2599,7 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "description": "<p>Glam metal in platform boots and six-metre hair. The tank shows the band's mascot, a chrome matriarch with a lightning-bolt halo, and a tour list of every venue that banned them.</p>",
+      "description": "<p>Glam metal in platform boots and two-metre hair. The tank has their mascot, a chrome mother with a lightning bolt for a halo, and the back lists every venue that banned them.</p>",
       "print": "bolt"
     },
     {
@@ -2619,7 +2619,7 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "description": "<p>Quiet, sad guitar music for the night shift. Every song is about a train, a vending machine or someone you'll never see again. The shirt is a sheet ghost holding a punch card, printed small, like the band doesn't want to bother you.</p>",
+      "description": "<p>Quiet guitar songs for the night shift, about trains, vending machines and people you'll never see again. A little sheet ghost on the chest, printed small so it doesn't bother anyone.</p>",
       "print": "ghost"
     },
     {
@@ -2639,7 +2639,7 @@
       "formality": 2,
       "fit": "oversized",
       "pattern": "graphic",
-      "description": "<p>Hardcore so fast the drummer had his wrists replaced. The front is a steel jaw biting through the band's own name. Wearing one to their shows is how you say you know the words, and the floor.</p>",
+      "description": "<p>Hardcore so fast the drummer had his wrists replaced. A steel jaw bites through the band's name. Wear it to a show and you'd better know the words.</p>",
       "print": "fangs"
     },
     {
@@ -2659,7 +2659,7 @@
       "formality": 1,
       "fit": "slim",
       "pattern": "graphic",
-      "description": "<p>An idol trio with matching pastel wigs, a sponsored energy drink and a fan club bigger than some districts. The cropped tee has all three of them winking. Official merch has a hologram tag; the night-market ones have a sticker.</p>",
+      "description": "<p>An idol trio with matching pastel wigs, an energy-drink sponsor and a fan club bigger than some districts. Official ones have a hologram tag. The night-market ones have a sticker.</p>",
       "print": "heart"
     },
     {
@@ -2680,7 +2680,7 @@
       "fit": "loose",
       "pattern": "distressed",
       "condition": "worn",
-      "description": "<p>Road songs played on steel guitar and a dashboard. Nomad families sing the choruses at camp. The shirt is a cracked highway sign with the band's name stencilled over the town that used to be on it.</p>",
+      "description": "<p>Road songs on steel guitar and a dashboard, and nomad families sing the choruses at camp. A cracked highway sign on the front, the band's name over a town that isn't there any more.</p>",
       "print": "roadSign"
     },
     {
@@ -2701,7 +2701,7 @@
       "formality": 2,
       "fit": "slim",
       "pattern": "graphic",
-      "description": "<p>Darkwave for people who dress for funerals on purpose. A heart monitor line across the chest goes flat in violet. The band only sells them at shows and only in black, so they cost more than a tee should.</p>",
+      "description": "<p>Darkwave for people who dress for funerals on purpose. A heart-monitor line runs across the chest and goes flat in violet. Sold only at shows, only in black, and priced like it.</p>",
       "print": "flatline"
     },
     {
@@ -2722,7 +2722,7 @@
       "fit": "oversized",
       "pattern": "distressed",
       "condition": "worn",
-      "description": "<p>Thirty people banging on scrap: oil drums, car doors, a fridge they call The Bass. The shirts are screen-printed by hand on donated tees, so yours might be a stained work shirt with a drum kit made of trash on the front.</p>",
+      "description": "<p>Thirty people banging on scrap, including a fridge they call The Bass. Every shirt is hand-printed on whatever got donated, so yours might be somebody's old work shirt.</p>",
       "print": "speaker"
     },
     {
@@ -2742,7 +2742,7 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "circuit",
-      "description": "<p>A techno duo who never show their faces and play from behind a wall of dead monitors. The shirt is a green circuit trace that spells the name if you look for long enough. Some say it also spells a netrunner's password.</p>"
+      "description": "<p>A techno duo who play behind a wall of dead monitors and never show their faces. The circuit pattern spells their name if you stare. Some netrunners say it spells something else too.</p>"
     },
     {
       "key": "tee-pocket-apocalypse",
@@ -2762,7 +2762,7 @@
       "formality": 1,
       "fit": "offTheRack",
       "pattern": "graphic",
-      "description": "<p>Pop-punk about skipping class during the end of the world. A cartoon mushroom cloud with a smile on the front, every song title on the back. Half the city's teenagers own one; the other half are lying.</p>",
+      "description": "<p>Pop-punk about skipping class at the end of the world. A smiling mushroom cloud on the front, every song title on the back. Half the teenagers in the city own one. The other half say they do.</p>",
       "print": "mushroomCloud"
     },
     {
@@ -2782,7 +2782,7 @@
       "formality": 1,
       "fit": "loose",
       "pattern": "graphic",
-      "description": "<p>Garage rock from a band that formed in a stairwell and still plays in them. The shirt copies the green running-man exit sign, with the man holding a guitar. Good for getting into fire doors you shouldn't.</p>",
+      "description": "<p>Garage rock from a band that formed in a stairwell and still plays in them. The front copies a green exit sign, and it's oddly good at getting you through fire doors you shouldn't.</p>",
       "print": "arrow"
     },
     {
@@ -2803,7 +2803,7 @@
       "formality": 2,
       "fit": "slim",
       "pattern": "graphic",
-      "description": "<p>A synth-pop diva with three costume changes a song and a voice that's mostly hers. The cropped tee is her silhouette in a gold spotlight. Her fans dress like her, so at her shows the merch line is the dress code.</p>",
+      "description": "<p>A synth-pop diva with three costume changes a song and a voice that's mostly her own. Her fans dress like her, so at a show the merch line is also the dress code.</p>",
       "print": "starburst"
     },
     {
@@ -2823,7 +2823,7 @@
       "formality": 1,
       "fit": "oversized",
       "pattern": "graphic",
-      "description": "<p>Lo-fi beats recorded in the back room of a corner shop, with the till and the door chime in every track. The shirt is the band's real cat, asleep on a stack of noodle cups. The cat has never been to a show.</p>",
+      "description": "<p>Lo-fi beats recorded in the back room of a corner shop, with the till and the door chime on every track. The shirt is the shop's actual cat. The cat has never been to a show.</p>",
       "print": "cat"
     },
     {
@@ -2845,7 +2845,7 @@
       "fit": "loose",
       "pattern": "distressed",
       "condition": "worn",
-      "description": "<p>Trip-hop from before most of this city was built: a slow bass, a sad trumpet, a singer who stopped recording decades ago. An original tour shirt, faded soft as tissue, with an orchid growing out of a crack in the pavement. Collectors pay more than this.</p>",
+      "description": "<p>Trip-hop from before half this city was built: slow bass, a sad trumpet and a singer who quit decades ago. An original tour shirt, worn soft as tissue. Collectors pay more than this, so don't tell them.</p>",
       "print": "rose"
     }
   ]
