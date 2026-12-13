@@ -1,0 +1,39 @@
+# Night City: Style Over All - Clothing Drops
+
+New clothing and brands for [Night City: Style Over All](https://github.com/christinophrappuccino/night-city-style-over-all),
+released in drops, so you don't have to make every piece yourself.
+
+- A **Clothing Drops** compendium with a folder per drop. Each piece is a normal Cyberpunk RED clothing item with its
+  Style Over All data filled in and an icon in its own colours. Drag it onto a sheet or stock it in a shop.
+- Each drop's **brands** are offered in GM Config → Config Data → Content packs. Import them so the clothes read with
+  their brand; **Update** appears when a newer release of a drop ships.
+
+Needs Night City: Style Over All 0.2.0 or later. Works on Foundry v12 (Cyberpunk RED 0.92) and v13 (Cyberpunk RED 0.93).
+
+## Drops
+
+| Drop | Release | Pieces | Brand |
+|---|---|---|---|
+| Hollow Saint: First Mass | 1.0.0 | 5 | Hollow Saint |
+
+## Making a drop
+
+Each drop is one file in `drops-src/` (the format is described in Style Over All's `tools/drops/drop-lib.mjs`, and
+`drops-src/hollow-saint-01.json` is a full example). Keep this repository checked out beside Style Over All in
+`Data/modules`, then in Style Over All run:
+
+```
+npm run build:drops            # check every drop and build this module (compendium, icons, content packs)
+npm run build:drops -- --check # check only
+```
+
+Close Foundry before building: its compendium can't be replaced while it's open. Never rename an item's `key` once a
+drop is released; the compendium id comes from it. Bump the drop's `release` when you change it.
+
+Release by tagging `vX.Y.Z`: GitHub Actions checks out Style Over All, builds the drops, and attaches `module.json`
+and `module.zip`. The repository variable `NCSOA_REF` picks the Style Over All branch to build with (default `main`).
+
+## Licence and fan content
+
+The code is MIT, as Style Over All. The clothing, brand names and text are original work. Cyberpunk RED and its
+setting belong to R. Talsorian Games; this is unofficial fan content.

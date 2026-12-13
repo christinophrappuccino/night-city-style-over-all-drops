@@ -1,0 +1,11 @@
+# Built by Style Over All's build (npm run build:drops in night-city-style-over-all); CI builds them for releases.
+packs/
+ncsoa-icons/
+content/
+drops.json
+scripts/drops.mjs
+.build/
+
+# OS noise
+.DS_Store
+Thumbs.db

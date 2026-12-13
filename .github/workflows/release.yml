@@ -1,0 +1,62 @@
+# release.yml — tag vX.Y.Z → build the drops with Style Over All's builder, pin module.json, attach release assets.
+#
+# The builder lives in the main module (it draws with that module's engine and garment icons), so this checks out
+# night-city-style-over-all beside the drops. Which branch: the repository variable NCSOA_REF, else main.
+# The committed module.json keeps manifest/download pointing at releases/latest; the released copy gets its version
+# and a version-pinned download URL from the tag.
+
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out Style Over All (the builder)
+        uses: actions/checkout@v4
+        with:
+          repository: christinophrappuccino/night-city-style-over-all
+          ref: ${{ vars.NCSOA_REF || 'main' }}
+          path: _ncsoa
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install the builder's tooling
+        run: npm ci --prefix _ncsoa || npm install --prefix _ncsoa
+
+      - name: Build the drops
+        run: node _ncsoa/tools/build-drop.mjs --out . --src drops-src
+
+      - name: Pin version into module.json
+        run: |
+          export VERSION="${GITHUB_REF_NAME#v}"
+          export DOWNLOAD="https://github.com/${GITHUB_REPOSITORY}/releases/download/${GITHUB_REF_NAME}/module.zip"
+          node -e "
+            const fs = require('fs');
+            const m = JSON.parse(fs.readFileSync('module.json', 'utf8'));
+            m.version = process.env.VERSION;
+            m.download = process.env.DOWNLOAD;
+            fs.writeFileSync('module.json', JSON.stringify(m, null, 2) + '\n');
+          "
+
+      - name: Zip the module
+        run: zip -r module.zip module.json README.md LICENSE scripts packs ncsoa-icons content drops.json
+
+      - name: Create the GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            module.json
+            module.zip
+          generate_release_notes: true

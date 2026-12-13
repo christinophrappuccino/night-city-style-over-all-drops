@@ -1,0 +1,53 @@
+{
+  "id": "night-city-style-over-all-drops",
+  "title": "Night City: Style Over All - Clothing Drops",
+  "description": "New clothing and brands for Night City: Style Over All, released in drops. Each drop is a folder in the Clothing Drops compendium, with garment icons in its own colours, and a content pack that adds its brands to your world (GM Config → Config Data → Content packs).",
+  "version": "0.1.0",
+  "license": "LICENSE",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "night-city-style-over-all",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.2.0"
+        }
+      }
+    ],
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "packs": [
+    {
+      "name": "clothing-drops",
+      "label": "Clothing Drops",
+      "path": "packs/clothing-drops",
+      "type": "Item",
+      "system": "cyberpunk-red-core",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "authors": [
+    {
+      "name": "Christian"
+    }
+  ],
+  "url": "https://github.com/christinophrappuccino/night-city-style-over-all-drops",
+  "manifest": "https://github.com/christinophrappuccino/night-city-style-over-all-drops/releases/latest/download/module.json",
+  "download": "https://github.com/christinophrappuccino/night-city-style-over-all-drops/releases/latest/download/module.zip"
+}
