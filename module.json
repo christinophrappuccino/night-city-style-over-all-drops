@@ -1,7 +1,7 @@
 {
   "id": "night-city-style-over-all-drops",
   "title": "Night City: Style Over All - Clothing Drops",
-  "description": "New clothing and brands for Night City: Style Over All, released in drops. Each drop is a folder in the Clothing Drops compendium, with garment icons in its own colours, and a content pack that adds its brands to your world (GM Config → Config Data → Content packs).",
+  "description": "New clothing and brands for Night City: Style Over All, released in drops. Each drop is a folder in the Clothing Drops compendium and a roll table in Clothing Drop Tables, with garment icons in its own colours, and a content pack that adds its brands to your world (GM Config → Config Data → Content packs).",
   "version": "0.1.0",
   "license": "LICENSE",
   "compatibility": {
@@ -36,6 +36,16 @@
       "path": "packs/clothing-drops",
       "type": "Item",
       "system": "cyberpunk-red-core",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "clothing-drop-tables",
+      "label": "Clothing Drop Tables",
+      "path": "packs/clothing-drop-tables",
+      "type": "RollTable",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"

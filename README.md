@@ -5,6 +5,10 @@ released in drops, so you don't have to make every piece yourself.
 
 - A **Clothing Drops** compendium with a folder per drop. Each piece is a normal Cyberpunk RED clothing item with its
   Style Over All data filled in and an icon in its own colours. Drag it onto a sheet or stock it in a shop.
+- A **Clothing Drop Tables** compendium with a roll table per drop, each result pointing at the real piece: for
+  restocks, loot or any shop module.
+- To stock a Cyberpunk RED shop with a drop: in Style Over All's GM Config → Clothing → Shops, make a shop whose
+  *Items from* includes Clothing Drops (and, if you like, only the drop's brand), then press *Stock a Cyberpunk RED shop*.
 - Each drop's **brands** are offered in GM Config → Config Data → Content packs. Import them so the clothes read with
   their brand; **Update** appears when a newer release of a drop ships.
 
