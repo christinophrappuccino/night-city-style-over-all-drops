@@ -3,8 +3,8 @@
   "version": 1,
   "id": "rockerboy-tees-01",
   "name": "Night City Merch: The Rockerboy Index",
-  "release": "1.0.0",
-  "note": "A band tee for every act in R. Talsorian's free Rockerboy Index DLC: names and genres only, every word about the shirts our own. Unofficial fan content: Cyberpunk RED, its setting and these acts belong to R. Talsorian Games. Free distribution only; never part of a paid release.",
+  "release": "1.0.1",
+  "note": "A band tee for every act in R. Talsorian's free Rockerboy Index DLC: band names and facts about them, retold in our own words, and every word about the shirts our own. Unofficial fan content: Cyberpunk RED, its setting and these acts belong to R. Talsorian Games. Free distribution only; never part of a paid release.",
   "shops": [
     {
       "id": "rockerboy-merch-stand",
@@ -748,7 +748,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "flame",
-      "description": "<p>Bratpunk that blew up after some firebug took their song Burn It Down literally. Their manager keeps the band on a short leash and the merch on a long markup.</p>"
+      "description": "<p>Bratpunk that went big the week a firebug treated Burn It Down as instructions. Their manager keeps the band on a short leash and the merch on a long markup.</p>"
     },
     {
       "key": "tee-dj-nova",
@@ -1180,7 +1180,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "skull",
-      "description": "<p>House band for the Sinful Adams, goth posers who know it and don't care. Glitter in the ink, and a skeleton in a ballgown dancing across the front.</p>"
+      "description": "<p>The Sinful Adams' own band. Goth posers, they know it, and they don't care. Glitter in the ink, and a skeleton in a ballgown dancing across the front.</p>"
     },
     {
       "key": "tee-headless",
@@ -1922,7 +1922,7 @@
       "fit": "offTheRack",
       "pattern": "graphic",
       "print": "alien",
-      "description": "<p>One song that appeared on every music player in the UK at midnight on New Year's 2020. Nobody downloaded it, nobody owns up to it, and nobody knows who made this shirt either.</p>"
+      "description": "<p>Midnight, New Year's 2020: one song showed up on every player in Britain at once. Nobody downloaded it, nobody owns up to it, and nobody knows who made this shirt either.</p>"
     },
     {
       "key": "tee-montana-blades",
@@ -1984,7 +1984,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "moon",
-      "description": "<p>Goth eurorock that broke up almost as fast as it got famous. Rico Rico still plays combat-zone clubs and still sells these out of his guitar case.</p>"
+      "description": "<p>Goth eurorock, famous for about a season and then gone. Rico Rico still plays combat-zone clubs and still sells these out of his guitar case.</p>"
     },
     {
       "key": "tee-nightingale",
@@ -2004,7 +2004,7 @@
       "fit": "slim",
       "pattern": "graphic",
       "print": "vinyl",
-      "description": "<p>A jazz violinist who runs gigs on the side, or the other way round. Best known for her duet album with Takako Aoyama. Black, quiet, and it hides a holster well.</p>"
+      "description": "<p>A jazz violinist who runs gigs on the side, or the other way round. The record people know is the one she made with Takako Aoyama. Black, quiet, and it hides a holster well.</p>"
     },
     {
       "key": "tee-nox",
@@ -2209,7 +2209,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "bolt",
-      "description": "<p>A small Night City chipwave act whose singer, Capo, splits her week between the band and her roller derby team. The sleeves are printed like skate wheels, and there's a scuff on the back that came free.</p>"
+      "description": "<p>A small Night City chipwave act. Capo sings when she isn't skating roller derby, and some weeks that isn't often. The sleeves are printed like skate wheels, and there's a scuff on the back that came free.</p>"
     },
     {
       "key": "tee-red-star-girls",
@@ -2249,7 +2249,7 @@
       "fit": "offTheRack",
       "pattern": "graphic",
       "print": "mic",
-      "description": "<p>A French rockergirl who sang her vocal cords out, hated the chrome replacement and became a Night City radio DJ instead. She was on the air when the nuke hit the city. This is the old station promo shirt.</p>"
+      "description": "<p>A French rockergirl whose voice gave out. She hated the chrome replacement and took a Night City radio job instead, and she was broadcasting the day the bomb went off downtown. This is the old station promo shirt.</p>"
     },
     {
       "key": "tee-richard-playdomann",
@@ -2352,7 +2352,7 @@
       "fit": "loose",
       "pattern": "distressed",
       "print": "wave",
-      "description": "<p>Eco-protest rock that told fans to do whatever it takes, and some fans went further than others. Organic cotton, plant-dyed, a bit scorched round the hem.</p>"
+      "description": "<p>Eco-protest rock with a no-limits chorus, and some fans took it further than others. Organic cotton, plant-dyed, a bit scorched round the hem.</p>"
     },
     {
       "key": "tee-sarah-o-conner",
@@ -2803,7 +2803,7 @@
       "fit": "slim",
       "pattern": "graphic",
       "print": "vinyl",
-      "description": "<p>A celebrated jazz pianist who owns the radio station 91.9 Royal Blue. It's the station's shirt, royal blue of course, and it smells faintly of good coffee.</p>"
+      "description": "<p>A celebrated jazz pianist, and the owner of 91.9 Royal Blue. It's the station's shirt, royal blue of course, and it smells faintly of good coffee.</p>"
     },
     {
       "key": "tee-take-your-best-shot",
@@ -3007,7 +3007,7 @@
       "fit": "loose",
       "pattern": "graphic",
       "print": "wave",
-      "description": "<p>The biggest name in chipwave, out of Toronto, on a sixty-four-city tour travelling with a Folk Nation nomad clan. The tour dates run off the back and down one sleeve.</p>"
+      "description": "<p>The biggest name in chipwave, out of Toronto, touring sixty-four cities with Folk Nation nomads as the road crew. The tour dates run off the back and down one sleeve.</p>"
     },
     {
       "key": "tee-wirebrain",
